@@ -1,6 +1,3 @@
-# Mexico-Trade-Connectivity-Index
-Constructing a municipal-level trade connectivity index in Mexico (2000–2018) using QGIS and Stata.
-
 # Mapping Municipal Global Connectivity in Mexico, 2000–2018
 
 *Preliminary Dissertation Research | Andrea Fuentes*
