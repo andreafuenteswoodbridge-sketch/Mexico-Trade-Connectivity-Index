@@ -22,7 +22,7 @@ Each combination of period and infrastructure type constitutes a separate spatia
 
 I then exported these distances into Stata, where I cleaned and merged the datasets using unique municipal identifiers, reshaped them into long format, and constructed a municipal-level panel.
 
-I normalized the distances into scores between zero and one. I then incorporated maritime ports, freight crossings, and passenger crossings into a Municipal Global Connectivity Index (MGCI) using principal component analysis (PCA).
+I normalized the distances into accessibility scores between zero and one using min-max normalization across municipalities and periods, with higher scores indicating greater connectivity. I then constructed two equally weighted measures: a baseline Municipal Global Connectivity Index (MGCI), incorporating maritime ports and freight crossings, and an extended index additionally incorporating passenger border crossings. This distinction allows me to differentiate commercial connectivity from a broader measure of international connectivity.
 
 My current specification captures changes in the availability and geographic distribution of connectivity, rather than its usage. Maintaining this dimension will allow me to eventually incorporate historical freight and passenger volumes, for which I have obtained data.
 
