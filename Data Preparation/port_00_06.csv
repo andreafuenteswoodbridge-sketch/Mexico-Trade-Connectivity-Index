@@ -1,0 +1,2479 @@
+CVEGEO,NOMGEO,HubName,HubDist
+"01005",Jes�s Mar�a,Puerto Vallarta,326.496090342715
+"01008",San Jos� de Gracia,Puerto Vallarta,331.572057848533
+"01001",Aguascalientes,Puerto Vallarta,335.488476672212
+"01004",Cos�o,Puerto Vallarta,363.283714002909
+"01011",San Francisco de los Romo,Puerto Vallarta,351.98651278985
+"01006",Pabell�n de Arteaga,Puerto Vallarta,348.777263579076
+"01003",Calvillo,Puerto Vallarta,301.797679377725
+"01010",El Llano,Puerto Vallarta,365.071850573123
+"01002",Asientos,Puerto Vallarta,373.551063128031
+"01009",Tepezal�,Puerto Vallarta,365.744996253594
+"01007",Rinc�n de Romos,Puerto Vallarta,354.111606732613
+"02003",Tecate,Santa Rosalia,685.173181762158
+"02004",Tijuana,Santa Rosalia,714.904747317268
+"02001",Ensenada,Santa Rosalia,590.72408214983
+"02006",San Quint�n,Santa Rosalia,314.915475414973
+"02007",San Felipe,Santa Rosalia,449.683743633
+"02002",Mexicali,Santa Rosalia,611.585163729442
+"02005",Playas de Rosarito,Santa Rosalia,703.76673584174
+"03002",Muleg�,Santa Rosalia,93.1878411830114
+"03009",Loreto,Isla San Marcos,149.828703896158
+"03008",Los Cabos,La Paz,115.325599661741
+"03003",La Paz,La Paz,30.7442947820895
+"03001",Comond�,Isla San Marcos,185.642347305409
+"04003",Carmen,Ciudad Del Carmen,42.1862425037451
+"04007",Palizada,Ciudad Del Carmen,41.4131873328412
+"04013",Dzitbalch�,Campeche,74.5399854148146
+"04005",Hecelchak�n,Campeche,52.9805354489028
+"04004",Champot�n,Campeche,81.6535971785472
+"04011",Candelaria,Ciudad Del Carmen,135.17645081711
+"04012",Seybaplaya,Campeche,29.2379915897789
+"04002",Campeche,Campeche,39.4578216041599
+"04006",Hopelch�n,Campeche,107.115837643132
+"04001",Calkin�,Campeche,68.9959674480133
+"04010",Calakmul,Campeche,185.547792878794
+"04009",Esc�rcega,Campeche,144.062781273993
+"04008",Tenabo,Campeche,35.7485737556579
+"05005",Candela,Altamira,568.559048963733
+"05017",Matamoros,Mazatlan,416.880469652034
+"05018",Monclova,Altamira,594.526075746209
+"05014",Jim�nez,Altamira,786.307798778063
+"05035",Torre�n,Mazatlan,388.841451813753
+"05013",Hidalgo,Altamira,633.383719359095
+"05015",Ju�rez,Altamira,640.781688154095
+"05020",M�zquiz,Mazatlan,732.932039234547
+"05024",Parras,Mazatlan,505.605365864834
+"05026",Progreso,Altamira,633.783853453219
+"05027",Ramos Arizpe,Altamira,515.597743576262
+"05025",Piedras Negras,Altamira,750.67046308317
+"05028",Sabinas,Altamira,687.80325552753
+"05030",Saltillo,Altamira,436.941411823803
+"05031",San Buenaventura,Mazatlan,681.16142089907
+"05016",Lamadrid,Mazatlan,630.405967418389
+"05004",Arteaga,Altamira,425.453319526727
+"05002",Acu�a,Topolobampo,816.093006077931
+"05032",San Juan de Sabinas,Altamira,713.526858211582
+"05033",San Pedro,Mazatlan,492.126270616385
+"05009",Francisco I. Madero,Mazatlan,475.905387047246
+"05012",Guerrero,Altamira,672.533764632606
+"05006",Casta�os,Altamira,578.675688932298
+"05003",Allende,Altamira,712.171038656013
+"05023",Ocampo,Mazatlan,635.449453953375
+"05008",Escobedo,Altamira,636.656033561525
+"05022",Nava,Altamira,721.951778619881
+"05019",Morelos,Altamira,724.47877766439
+"05007",Cuatro Ci�negas,Mazatlan,568.419986948598
+"05034",Sierra Mojada,Mazatlan,551.922335196974
+"05037",Villa Uni�n,Altamira,688.289451189354
+"05029",Sacramento,Mazatlan,626.531281627864
+"05001",Abasolo,Altamira,617.932091450149
+"05038",Zaragoza,Altamira,786.133618500792
+"05021",Nadadores,Mazatlan,647.00616473427
+"05010",Frontera,Altamira,618.818119598574
+"05011",General Cepeda,Altamira,504.95921991271
+"05036",Viesca,Mazatlan,419.458845494656
+"06006",Ixtlahuac�n,Manzanillo,67.5114231720442
+"06002",Colima,Manzanillo,72.3805419755941
+"06005",Cuauht�moc,Manzanillo,81.8047714241376
+"06008",Minatitl�n,Manzanillo,46.6141722824201
+"06001",Armer�a,Manzanillo,34.0045916436981
+"06004",Coquimatl�n,Manzanillo,45.1906421761967
+"06010",Villa de �lvarez,Manzanillo,56.858283239969
+"06003",Comala,Manzanillo,69.4098357774708
+"06007",Manzanillo,Manzanillo,11.423762069595
+"06009",Tecom�n,Manzanillo,78.9361879582346
+"07019",Comit�n de Dom�nguez,Puerto Madero,179.062849480147
+"07090",Tapalapa,Dos Bocas Terminal,134.733120235974
+"07020",La Concordia,Puerto Madero,143.718919801005
+"07021",Copainal�,Dos Bocas Terminal,148.266903229552
+"07079",San Fernando,Dos Bocas Terminal,168.255273383018
+"07109",Yajal�n,Frontera,153.074367643846
+"07108",Villaflores,Salina Cruz,196.029884040879
+"07107",Villa Corzo,Puerto Madero,173.909457220416
+"07106",Venustiano Carranza,Puerto Madero,179.758681640604
+"07104",Tzimol,Puerto Madero,159.080417831278
+"07103",Tuzant�n,Puerto Madero,48.9066506237594
+"07102",Tuxtla Chico,Puerto Madero,34.5401797623362
+"07101",Tuxtla Guti�rrez,Dos Bocas Terminal,187.662876261349
+"07120",Capit�n Luis �ngel Vidal,Puerto Madero,95.6145175559036
+"07074",Reforma,Dos Bocas Terminal,63.0056792920813
+"07075",Las Rosas,Puerto Madero,184.498104612906
+"07057",Motozintla,Puerto Madero,69.1027472316016
+"07007",Amatenango del Valle,Puerto Madero,200.955174288318
+"07111",Zinacant�n,Dos Bocas Terminal,194.951716788946
+"07054",Mazat�n,Puerto Madero,20.6321028475353
+"07076",Sabanilla,Frontera,134.378557136561
+"07081",Simojovel,Frontera,154.351731275272
+"07063",Osumacinta,Dos Bocas Terminal,170.815157652022
+"07110",San Lucas,Dos Bocas Terminal,207.138096654869
+"07051",Mapastepec,Puerto Madero,96.661235757843
+"07070",El Porvenir,Puerto Madero,83.4882699019187
+"07112",San Juan Cancuc,Frontera,179.539407656039
+"07050",La Libertad,Ciudad Del Carmen,114.29560890018
+"07022",Chalchihuit�n,Frontera,167.401931314197
+"07053",Mazapa de Madero,Puerto Madero,79.6767206054358
+"07080",Siltepec,Puerto Madero,92.6358388842103
+"07049",Larr�inzar,Dos Bocas Terminal,173.407532211287
+"07065",Palenque,Ciudad Del Carmen,131.767656464591
+"07086",Suchiapa,Dos Bocas Terminal,204.683224202165
+"07062",Ostuac�n,Dos Bocas Terminal,112.465758037188
+"07077",Salto de Agua,Frontera,130.926423476166
+"07082",Sital�,Frontera,168.643742919685
+"07024",Chanal,Puerto Madero,212.989773835474
+"07121",Rinc�n Chamula San Pedro,Dos Bocas Terminal,137.859734751798
+"07042",Ixhuat�n,Dos Bocas Terminal,128.106773480728
+"07025",Chapultenango,Dos Bocas Terminal,122.80262729357
+"07018",Coapilla,Dos Bocas Terminal,145.611303637075
+"07052",Las Margaritas,Puerto Madero,201.473195037836
+"07026",Chenalh�,Frontera,175.425509535713
+"07083",Socoltenango,Puerto Madero,155.820588192411
+"07084",Solosuchiapa,Dos Bocas Terminal,117.965838915713
+"07089",Tapachula,Puerto Madero,30.1758125335634
+"07068",Pichucalco,Dos Bocas Terminal,99.9355455708628
+"07027",Chiapa de Corzo,Dos Bocas Terminal,203.803330914836
+"07048",Ju�rez,Dos Bocas Terminal,81.2665779315091
+"07046",Jiquipilas,Salina Cruz,167.927225795409
+"07105",Uni�n Ju�rez,Puerto Madero,54.6271884417236
+"07100",Tumbal�,Frontera,142.246032751334
+"07045",Ixtapangajoya,Dos Bocas Terminal,109.975632682709
+"07114",Benem�rito de las Am�ricas,Puerto Madero,267.666433584001
+"07028",Chiapilla,Puerto Madero,207.273874009483
+"07029",Chicoas�n,Dos Bocas Terminal,159.544602912572
+"07091",Tapilula,Dos Bocas Terminal,132.472083054726
+"07073",Ray�n,Dos Bocas Terminal,139.394376104554
+"07030",Chicomuselo,Puerto Madero,121.77732022196
+"07044",Ixtapa,Dos Bocas Terminal,181.976144715814
+"07008",�ngel Albino Corzo,Puerto Madero,119.688577913224
+"07009",Arriaga,Salina Cruz,135.309586653359
+"07031",Chil�n,Ciudad Del Carmen,169.616833884586
+"07043",Ixtacomit�n,Dos Bocas Terminal,112.692820408617
+"07017",Cintalapa de Figueroa,Minatitlan,151.837815615706
+"07119",Santiago el Pinar,Dos Bocas Terminal,172.435479708794
+"07116",Marqu�s de Comillas,Puerto Madero,250.617186501126
+"07060",Ocotepec,Dos Bocas Terminal,134.278377354986
+"07058",Nicol�s Ru�z,Puerto Madero,193.103777983527
+"07041",La Independencia,Puerto Madero,180.704261309677
+"07040",Huixtla,Puerto Madero,45.1401256486205
+"07056",Mitontic,Frontera,183.791628100315
+"07039",Huitiup�n,Frontera,142.875052077962
+"07099",La Trinitaria,Puerto Madero,158.022978301978
+"07097",Tonal�,Salina Cruz,162.60149534521
+"07096",Tila,Frontera,128.928678671534
+"07118",San Andr�s Duraznal,Dos Bocas Terminal,148.227279248118
+"07122",El Parral,Puerto Madero,190.110001111436
+"07038",Huixt�n,Frontera,205.26707800112
+"07001",Acacoyagua,Puerto Madero,82.8516185383673
+"07036",La Grandeza,Puerto Madero,93.3385001846398
+"07002",Acala,Puerto Madero,208.582240757661
+"07003",Acapetahua,Puerto Madero,68.3463068465964
+"07011",Bella Vista,Puerto Madero,104.168400103607
+"07012",Berrioz�bal,Dos Bocas Terminal,173.745666829009
+"07072",Pueblo Nuevo Solistahuac�n,Dos Bocas Terminal,139.672793310857
+"07037",Huehuet�n,Puerto Madero,34.3507428288109
+"07023",Chamula,Dos Bocas Terminal,187.480808411516
+"07010",Bejucal de Ocampo,Puerto Madero,92.9420382759199
+"07004",Altamirano,Ciudad Del Carmen,218.194069739254
+"07005",Amat�n,Dos Bocas Terminal,122.056753994924
+"07035",Frontera Hidalgo,Puerto Madero,26.0932809425234
+"07032",Escuintla,Puerto Madero,74.431094864738
+"07013",Bochil,Dos Bocas Terminal,159.440061541752
+"07014",El Bosque,Dos Bocas Terminal,163.111816596696
+"07069",Pijijiapan,Puerto Madero,133.682095332144
+"07094",Teopisca,Puerto Madero,206.035595947135
+"07092",Tecpat�n,Dos Bocas Terminal,140.783135963118
+"07015",Cacahoat�n,Puerto Madero,52.6529254287518
+"07016",Catazaj�,Ciudad Del Carmen,95.4775340858947
+"07047",Jitotol,Dos Bocas Terminal,153.097807858982
+"07006",Amatenango de la Frontera,Puerto Madero,102.109111019263
+"07078",San Crist�bal de las Casas,Dos Bocas Terminal,205.319495647526
+"07033",Francisco Le�n,Dos Bocas Terminal,126.249865739577
+"07117",Montecristo de Guerrero,Puerto Madero,109.956909725611
+"07115",Maravilla Tenejapa,Puerto Madero,210.100675906608
+"07071",Villa Comaltitl�n,Puerto Madero,54.6307904288686
+"07066",Pantelh�,Frontera,164.242990967704
+"07113",Aldama,Dos Bocas Terminal,176.367372691848
+"07098",Totolapa,Puerto Madero,202.113485132344
+"07093",Tenejapa,Frontera,189.113400363521
+"07064",Oxchuc,Frontera,197.987797231876
+"07059",Ocosingo,Ciudad Del Carmen,221.03541118215
+"07061",Ocozocoautla de Espinosa,Minatitlan,166.176191188543
+"07088",Sunuapa,Dos Bocas Terminal,104.600595392912
+"07087",Suchiate,Puerto Madero,24.9228444524844
+"07085",Soyal�,Dos Bocas Terminal,168.574777811585
+"07124",Mezcalapa,Minatitlan,126.262095977718
+"07067",Pantepec,Dos Bocas Terminal,138.739799226484
+"07125",Honduras de la Sierra,Puerto Madero,96.0148963990745
+"07055",Metapa,Puerto Madero,29.9416828906748
+"07123",Emiliano Zapata,Puerto Madero,204.389167301201
+"07034",Frontera Comalapa,Puerto Madero,123.853087138741
+"08067",Valle de Zaragoza,Topolobampo,386.167791231348
+"08043",Matach�,Guaymas,329.014552489309
+"08058",San Francisco de Conchos,Topolobampo,429.371318836656
+"08056",Rosario,Topolobampo,330.948823513651
+"08054",Riva Palacio,Topolobampo,430.22372822031
+"08018",Cusihuiriachi,Topolobampo,360.808768790854
+"08007",Balleza,Topolobampo,282.784870847216
+"08001",Ahumada,Guaymas,522.87777285418
+"08041",Maguarichi,Topolobampo,270.60129955697
+"08057",San Francisco de Borja,Topolobampo,343.943482051408
+"08053",Praxedis G. Guerrero,Guaymas,607.641425985273
+"08051",Ocampo,Guaymas,267.950655607368
+"08050",Nuevo Casas Grandes,Guaymas,424.374414071058
+"08031",Guerrero,Guaymas,333.940919745245
+"08055",Rosales,Topolobampo,438.128791863064
+"08025",G�mez Far�as,Guaymas,348.438268237637
+"08023",Galeana,Guaymas,404.230239993972
+"08022",Dr. Belisario Dom�nguez,Topolobampo,371.222238161846
+"08014",Coronado,Mazatlan,403.971233882222
+"08003",Allende,Topolobampo,410.313907178267
+"08021",Delicias,Topolobampo,451.764168724861
+"08020",Ch�nipas,Topolobampo,212.795142306226
+"08017",Cuauht�moc,Guaymas,399.268717918459
+"08016",La Cruz,Topolobampo,474.143709592013
+"08015",Coyame del Sotol,Guaymas,593.254555415307
+"08052",Ojinaga,Topolobampo,612.589218410727
+"08013",Casas Grandes,Guaymas,365.446665283477
+"08012",Carich�,Topolobampo,315.761313202492
+"08011",Camargo,Topolobampo,534.416925578692
+"08010",Buenaventura,Guaymas,439.423299089707
+"08009",Bocoyna,Topolobampo,285.869234954817
+"08008",Batopilas de Manuel G�mez Mor�n,Topolobampo,202.563883254438
+"08006",Bach�niva,Guaymas,370.261905148944
+"08004",Aquiles Serd�n,Topolobampo,461.082907771024
+"08005",Ascensi�n,Guaymas,501.474442386358
+"08032",Hidalgo del Parral,Topolobampo,376.542635721733
+"08042",Manuel Benavides,Topolobampo,636.658616011267
+"08040",Madera,Guaymas,297.361685016132
+"08039",L�pez,Topolobampo,430.942683123995
+"08038",Julimes,Topolobampo,514.304371819827
+"08035",Janos,Guaymas,403.684293730767
+"08034",Ignacio Zaragoza,Guaymas,370.359505918435
+"08033",Huejotit�n,Topolobampo,340.747573446299
+"08063",Tem�sachic,Guaymas,291.407864947844
+"08061",Satev�,Topolobampo,374.20449374476
+"08062",Saucillo,Topolobampo,455.830231820887
+"08030",Guazapares,Topolobampo,213.562187603612
+"08028",Guadalupe,Guaymas,605.341638395797
+"08027",Guachochi,Topolobampo,249.909594502939
+"08026",Gran Morelos,Topolobampo,388.446079043644
+"08019",Chihuahua,Topolobampo,469.675170561103
+"08064",El Tule,Topolobampo,319.488984149613
+"08024",Santa Isabel,Topolobampo,404.559099169699
+"08037",Ju�rez,Guaymas,575.080265795854
+"08059",San Francisco del Oro,Topolobampo,342.743780613932
+"08066",Uruachi,Guaymas,237.384699604306
+"08065",Urique,Topolobampo,210.44281383839
+"08060",Santa B�rbara,Topolobampo,354.258354290665
+"08044",Matamoros,Topolobampo,375.569821222125
+"08045",Meoqui,Topolobampo,467.027518191049
+"08046",Morelos,Topolobampo,171.803482306874
+"08047",Moris,Guaymas,215.889388435697
+"08048",Namiquipa,Guaymas,399.647104578354
+"08029",Guadalupe y Calvo,Topolobampo,213.250549424035
+"08036",Jim�nez,Mazatlan,476.052321692083
+"08049",Nonoava,Topolobampo,311.850241201105
+"08002",Aldama,Topolobampo,516.271423713014
+"09012",Tlalpan,Veracruz,323.160230509637
+"09009",Milpa Alta,Veracruz,306.779954560246
+"09015",Cuauht�moc,Veracruz,317.95694085355
+"09007",Iztapalapa,Veracruz,307.748603052804
+"09008",La Magdalena Contreras,Veracruz,329.718625125903
+"09010",�lvaro Obreg�n,Veracruz,327.640990382631
+"09003",Coyoac�n,Veracruz,317.473199608523
+"09016",Miguel Hidalgo,Veracruz,323.748338068002
+"09004",Cuajimalpa de Morelos,Veracruz,334.328085689387
+"09006",Iztacalco,Veracruz,311.967857863103
+"09011",Tl�huac,Veracruz,301.817607436043
+"09013",Xochimilco,Veracruz,310.972095149161
+"09005",Gustavo A. Madero,Veracruz,315.167448418566
+"09002",Azcapotzalco,Veracruz,321.897292738013
+"09017",Venustiano Carranza,Veracruz,312.089565272346
+"09014",Benito Ju�rez,Veracruz,318.869764549004
+"10006",General Sim�n Bol�var,Mazatlan,369.142834245078
+"10008",Guadalupe Victoria,Mazatlan,273.971949982928
+"10009",Guanacev�,Topolobampo,304.012425863202
+"10010",Hidalgo,Mazatlan,358.755717461
+"10029",San Luis del Cordero,Mazatlan,322.46387122027
+"10031",Santa Clara,Mazatlan,337.968824491497
+"10011",Ind�,Mazatlan,314.730526638219
+"10038",Vicente Guerrero,Mazatlan,258.726892762856
+"10030",San Pedro del Gallo,Mazatlan,337.431570957307
+"10023",Pueblo Nuevo,Mazatlan,115.104950779717
+"10025",San Bernardo,Mazatlan,339.007180024168
+"10032",Santiago Papasquiaro,Mazatlan,210.975779553888
+"10027",San Juan de Guadalupe,Mazatlan,409.242736399947
+"10007",G�mez Palacio,Mazatlan,407.897806081684
+"10015",Nazas,Mazatlan,328.384566202281
+"10035",Tepehuanes,Mazatlan,251.846536534864
+"10022",Poanas,Mazatlan,260.106554805098
+"10028",San Juan del R�o,Mazatlan,266.272320491336
+"10017",Ocampo,Topolobampo,353.107483683546
+"10001",Canatl�n,Mazatlan,209.378073315403
+"10005",Durango,Mazatlan,181.811485964183
+"10037",Topia,Mazatlan,228.497184843359
+"10033",S�chil,Mazatlan,233.330425505806
+"10036",Tlahualilo,Mazatlan,448.340505624361
+"10012",Lerdo,Mazatlan,374.742060565185
+"10014",Mezquital,Mazatlan,192.406554418214
+"10026",San Dimas,Mazatlan,133.193818889962
+"10019",Ot�ez,Mazatlan,173.332672411382
+"10034",Tamazula,Mazatlan,195.686192672706
+"10013",Mapim�,Mazatlan,399.946121911534
+"10016",Nombre de Dios,Mazatlan,235.301214430569
+"10018",El Oro,Mazatlan,287.293082396483
+"10020",P�nuco de Coronado,Mazatlan,254.389718806592
+"10002",Canelas,Mazatlan,207.458610473926
+"10039",Nuevo Ideal,Mazatlan,230.063382955173
+"10021",Pe��n Blanco,Mazatlan,295.424746365151
+"10003",Coneto de Comonfort,Mazatlan,262.330665577938
+"10024",Rodeo,Mazatlan,290.438260097749
+"10004",Cuencam�,Mazatlan,322.22208737864
+"11019",Jer�cuaro,Lazaro Cardenas,305.394433428431
+"11020",Le�n,Lazaro Cardenas,357.866736573122
+"11021",Morole�n,Lazaro Cardenas,257.121184949141
+"11023",P�njamo,Lazaro Cardenas,275.700435056623
+"11038",Tarandacuao,Lazaro Cardenas,286.884149851605
+"11039",Tarimoro,Lazaro Cardenas,301.533008181478
+"11040",Tierra Blanca,Tampico,270.872900124293
+"11041",Uriangato,Lazaro Cardenas,264.508741395487
+"11002",Ac�mbaro,Lazaro Cardenas,277.864625812147
+"11012",Cuer�maro,Lazaro Cardenas,301.46375181056
+"11013",Doctor Mora,Tampico,284.132651062978
+"11014",Dolores Hidalgo Cuna de la Independencia Nacional,Tampico,338.887995833179
+"11022",Ocampo,Tampico,379.269665828914
+"11024",Pueblo Nuevo,Lazaro Cardenas,301.765888688104
+"11030",San Felipe,Tampico,356.891172279202
+"11036",Santiago Maravat�o,Lazaro Cardenas,275.64980181225
+"11007",Celaya,Lazaro Cardenas,322.662181412985
+"11027",Salamanca,Lazaro Cardenas,316.007088223718
+"11035",Santa Cruz de Juventino Rosas,Lazaro Cardenas,327.459283744866
+"11011",Cortazar,Lazaro Cardenas,304.95369895929
+"11031",San Francisco del Rinc�n,Lazaro Cardenas,332.893318800544
+"11025",Pur�sima del Rinc�n,Manzanillo,325.037307554084
+"11026",Romita,Lazaro Cardenas,325.763237407687
+"11028",Salvatierra,Lazaro Cardenas,284.108289393137
+"11029",San Diego de la Uni�n,Tampico,319.767232899988
+"11032",San Jos� Iturbide,Tampico,293.701478148388
+"11033",San Luis de la Paz,Tampico,284.616975095801
+"11034",Santa Catarina,Tampico,256.928854471313
+"11037",Silao de la Victoria,Lazaro Cardenas,344.005406185922
+"11042",Valle de Santiago,Lazaro Cardenas,286.588002027961
+"11043",Victoria,Tampico,260.443694204161
+"11045",Xich�,Tampico,238.251641150347
+"11044",Villagr�n,Lazaro Cardenas,314.016206496939
+"11046",Yuriria,Lazaro Cardenas,268.014066560271
+"11001",Abasolo,Lazaro Cardenas,295.323484885155
+"11003",San Miguel de Allende,Tampico,329.941439891155
+"11004",Apaseo el Alto,Lazaro Cardenas,322.415819506088
+"11005",Apaseo el Grande,Lazaro Cardenas,334.537021825512
+"11006",Atarjea,Tampico,226.456366513197
+"11008",Manuel Doblado,Lazaro Cardenas,309.1636276163
+"11009",Comonfort,Lazaro Cardenas,342.785292455231
+"11010",Coroneo,Lazaro Cardenas,314.815833949722
+"11015",Guanajuato,Lazaro Cardenas,355.170049532205
+"11016",Huan�maro,Lazaro Cardenas,278.435162525681
+"11017",Irapuato,Lazaro Cardenas,317.515016391543
+"11018",Jaral del Progreso,Lazaro Cardenas,292.965322104425
+"12033",Huamuxtitl�n,Veracruz,297.595042246458
+"12031",General Canuto A. Neri,Lazaro Cardenas,225.316256316089
+"12083",�uu Savi,Lazaro Cardenas,357.682888318677
+"12082",Las Vigas,Lazaro Cardenas,338.544502150372
+"12073",Zir�ndaro,Lazaro Cardenas,110.220673674732
+"12065",Tlalixtaquilla de Maldonado,Veracruz,300.525645308335
+"12047",Pedro Ascencio Alquisiras,Lazaro Cardenas,252.221505437539
+"12054",San Miguel Totolapan,Lazaro Cardenas,196.154917566532
+"12053",San Marcos,Lazaro Cardenas,315.447673844846
+"12066",Tlapa de Comonfort,Veracruz,318.843096823032
+"12048",Petatl�n,Lazaro Cardenas,112.205793046486
+"12007",Arcelia,Lazaro Cardenas,211.273414470674
+"12012",Ayutla de los Libres,Lazaro Cardenas,340.618508660865
+"12006",Apaxtla,Lazaro Cardenas,232.12526337687
+"12010",Atlixtac,Veracruz,347.123447563349
+"12011",Atoyac de �lvarez,Lazaro Cardenas,204.71882731454
+"12032",General Heliodoro Castillo,Lazaro Cardenas,227.887457411109
+"12028",Chilapa de �lvarez,Lazaro Cardenas,327.117743797812
+"12029",Chilpancingo de los Bravo,Lazaro Cardenas,268.781685656186
+"12004",Alcozauca de Guerrero,Veracruz,310.624972652572
+"12068",La Uni�n de Isidoro Montes de Oca,Lazaro Cardenas,34.2967969832752
+"12039",Juan R. Escudero,Lazaro Cardenas,299.114291734056
+"12038",Zihuatanejo de Azueta,Lazaro Cardenas,78.6138202620514
+"12043",Metlat�noc,Veracruz,334.346716097927
+"12030",Florencio Villarreal,Lazaro Cardenas,350.374719534357
+"12064",Tlalchapa,Lazaro Cardenas,191.207663762864
+"12067",Tlapehuala,Lazaro Cardenas,185.362261972074
+"12001",Acapulco de Ju�rez,Lazaro Cardenas,282.033349827683
+"12019",Copalillo,Lazaro Cardenas,329.967506724762
+"12045",Olinal�,Veracruz,314.820519474872
+"12008",Atenango del R�o,Lazaro Cardenas,328.710939032367
+"12009",Atlamajalcingo del Monte,Veracruz,335.74027969457
+"12046",Ometepec,Salina Cruz,341.175200821805
+"12036",Igualapa,Salina Cruz,358.579465701027
+"12044",Mochitl�n,Lazaro Cardenas,303.973354411965
+"12042",M�rtir de Cuilapan,Lazaro Cardenas,297.903314855095
+"12040",Leonardo Bravo,Lazaro Cardenas,253.594353688368
+"12076",Acatepec,Lazaro Cardenas,348.982828278319
+"12075",Eduardo Neri,Lazaro Cardenas,271.386141538802
+"12074",Zitlala,Lazaro Cardenas,316.691427340978
+"12072",Zapotitl�n Tablas,Veracruz,352.670098338841
+"12071",Xochistlahuaca,Salina Cruz,325.135147699755
+"12070",Xochihuehuetl�n,Veracruz,288.917828605004
+"12069",Xalpatl�huac,Veracruz,321.237029822569
+"12052",San Luis Acatl�n,Veracruz,377.97445350629
+"12041",Malinaltepec,Veracruz,351.265829699735
+"12062",Tlacoachistlahuaca,Veracruz,337.827282510996
+"12023",Cuajinicuilapa,Salina Cruz,355.392354167204
+"12013",Azoy�,Salina Cruz,364.596523092115
+"12024",Cual�c,Veracruz,313.093683384177
+"12027",Cutzamala de Pinz�n,Lazaro Cardenas,182.417294250184
+"12037",Ixcateopan de Cuauht�moc,Lazaro Cardenas,260.685748326687
+"12055",Taxco de Alarc�n,Lazaro Cardenas,279.389549021182
+"12025",Cuautepec,Lazaro Cardenas,366.045923354415
+"12026",Cuetzala del Progreso,Lazaro Cardenas,249.937025515344
+"12059",Tepecoacuilco de Trujano,Lazaro Cardenas,286.223548013905
+"12077",Marquelia,Salina Cruz,382.256770591728
+"12078",Cochoapa el Grande,Veracruz,335.780440832345
+"12061",Tixtla de Guerrero,Lazaro Cardenas,299.128346277101
+"12018",Copala,Lazaro Cardenas,374.04140504351
+"12056",Tecoanapa,Lazaro Cardenas,322.768130181293
+"12003",Ajuchitl�n del Progreso,Lazaro Cardenas,165.160057064801
+"12002",Ahuacuotzingo,Veracruz,338.015670554115
+"12035",Iguala de la Independencia,Lazaro Cardenas,275.501259459228
+"12016",Coahuayutla de Jos� Mar�a Izazaga,Lazaro Cardenas,67.0436944352893
+"12017",Cocula,Lazaro Cardenas,260.66203763361
+"12020",Copanatoyac,Veracruz,334.647862094346
+"12057",T�cpan de Galeana,Lazaro Cardenas,161.804077836607
+"12021",Coyuca de Ben�tez,Lazaro Cardenas,240.298310730813
+"12022",Coyuca de Catal�n,Lazaro Cardenas,131.979040874246
+"12060",Tetipac,Lazaro Cardenas,275.415089350109
+"12063",Tlacoapa,Veracruz,355.350594606215
+"12058",Teloloapan,Lazaro Cardenas,242.959273811871
+"12051",Quechultenango,Lazaro Cardenas,323.778121847884
+"12050",Pungarabato,Lazaro Cardenas,170.781273638494
+"12081",Iliatenco,Veracruz,356.281702723638
+"12080",Juchit�n,Salina Cruz,374.506323306889
+"12005",Alpoyeca,Veracruz,304.636015128071
+"12014",Benito Ju�rez,Lazaro Cardenas,206.642756695165
+"12015",Buenavista de Cu�llar,Lazaro Cardenas,296.304331652071
+"12049",Pilcaya,Lazaro Cardenas,283.638468279523
+"12079",Jos� Joaqu�n de Herrera,Lazaro Cardenas,340.732505725113
+"12034",Huitzuco de los Figueroa,Lazaro Cardenas,310.115438774655
+"12085",San Nicol�s,Salina Cruz,357.912184434739
+"12084",Santa Cruz del Rinc�n,Veracruz,368.75869874629
+"13004",Agua Blanca de Iturbide,Tampico,211.918687562621
+"13010",Atitalaquia,Tampico,277.659801757064
+"13081",Zacualtip�n de �ngeles,Tampico,188.767941809825
+"13034",Lolotla,Tampico,164.821038790651
+"13080",Yahualica,Tampico,153.617077858421
+"13079",Xochicoatl�n,Tampico,176.623592398059
+"13041",Mixquiahuala de Ju�rez,Tampico,259.40808432992
+"13032",Jaltoc�n,Tampico,136.628424906007
+"13019",Chilcuautla,Tampico,254.286847381449
+"13082",Zapotl�n de Ju�rez,Tampico,266.805612139774
+"13050",Progreso de Obreg�n,Tampico,250.776028131212
+"13083",Zempoala,Tampico,267.379618753835
+"13018",Chapulhuac�n,Tampico,164.568192897531
+"13035",Metepec,Tampico,222.447495609656
+"13036",San Agust�n Metzquititl�n,Tampico,202.488107423511
+"13037",Metztitl�n,Tampico,207.335958693359
+"13020",Eloxochitl�n,Tampico,194.208570444857
+"13022",Epazoyucan,Tampico,254.988720346046
+"13023",Francisco I. Madero,Tampico,252.979033307783
+"13052",San Agust�n Tlaxiaca,Tampico,259.960616031131
+"13024",Huasca de Ocampo,Tampico,231.335120234938
+"13009",El Arenal,Tampico,245.224059133735
+"13038",Mineral del Chico,Tampico,239.166044162667
+"13071",Tlahuiltepa,Tampico,188.328393937691
+"13064",Tepetitl�n,Tampico,274.665683662543
+"13053",San Bartolo Tutotepec,Tampico,196.463271920764
+"13008",Apan,Veracruz,249.73239831572
+"13007",Almoloya,Veracruz,238.001254660792
+"13068",Tianguistengo,Tampico,174.000587842644
+"13069",Tizayuca,Tampico,285.403903152057
+"13076",Tula de Allende,Tampico,285.304503262016
+"13078",Xochiatipan,Tampico,156.660018381582
+"13074",Tlaxcoapan,Tampico,274.217099933617
+"13051",Mineral de la Reforma,Tampico,254.848008821462
+"13030",Ixmiquilpan,Tampico,232.229581774097
+"13031",Jacala de Ledezma,Tampico,191.412923533181
+"13029",Huichapan,Tampico,276.782821645208
+"13070",Tlahuelilpan,Tampico,270.221763577135
+"13025",Huautla,Tampico,136.298082124511
+"13054",San Salvador,Tampico,244.621011941046
+"13055",Santiago de Anaya,Tampico,230.910055334556
+"13006",Alfajayucan,Tampico,256.179791314864
+"13048",Pachuca de Soto,Tampico,252.696539770988
+"13026",Huazalingo,Tampico,149.590181306244
+"13027",Huehuetla,Tampico,189.618525403659
+"13028",Huejutla de Reyes,Tampico,134.972116176936
+"13043",Nicol�s Flores,Tampico,208.48591926214
+"13065",Tetepango,Tampico,268.307969336247
+"13063",Tepeji del R�o de Ocampo,Tampico,299.724508605132
+"13033",Ju�rez Hidalgo,Tampico,183.301462991096
+"13013",Atotonilco de Tula,Tampico,285.989055257742
+"13014",Calnali,Tampico,161.387021061948
+"13015",Cardonal,Tampico,217.690252926676
+"13016",Cuautepec de Hinojosa,Veracruz,241.532425638982
+"13021",Emiliano Zapata,Veracruz,264.014094003156
+"13005",Ajacuba,Tampico,264.052027958571
+"13017",Chapantongo,Tampico,272.965527114876
+"13066",Villa de Tezontepec,Tampico,273.018175912669
+"13067",Tezontepec de Aldama,Tampico,269.898852786014
+"13044",Nopala de Villagr�n,Tampico,288.764252655942
+"13045",Omitl�n de Ju�rez,Tampico,239.40023837367
+"13046",San Felipe Orizatl�n,Tampico,129.172921251678
+"13039",Mineral del Monte,Tampico,244.161448352872
+"13047",Pacula,Tampico,201.636974856052
+"13049",Pisaflores,Tampico,159.078351444219
+"13077",Tulancingo de Bravo,Tampico,237.137089739086
+"13062",Tepehuac�n de Guerrero,Tampico,162.382670023917
+"13003",Actopan,Tampico,235.853502599958
+"13002",Acaxochitl�n,Tampico,230.321459014115
+"13001",Acatl�n,Tampico,230.408272620186
+"13061",Tepeapulco,Veracruz,257.072951784886
+"13058",Tasquillo,Tampico,242.609345126182
+"13073",Tlanchinol,Tampico,154.135555803316
+"13072",Tlanalapa,Veracruz,266.958840107159
+"13059",Tecozautla,Tampico,260.815000921319
+"13060",Tenango de Doria,Tampico,210.466541497677
+"13012",Atotonilco el Grande,Tampico,222.612459740011
+"13011",Atlapexco,Tampico,141.383986274619
+"13040",La Misi�n,Tampico,177.826502776173
+"13042",Molango de Escamilla,Tampico,176.919338704224
+"13056",Santiago Tulantepec de Lugo Guerrero,Tampico,247.585941115984
+"13057",Singuilucan,Tampico,255.299066534615
+"13084",Zimap�n,Tampico,224.504208485255
+"13075",Tolcayuca,Tampico,273.424584432654
+"14122",Zapotitl�n de Vadillo,Manzanillo,78.1029990793279
+"14019",Bola�os,Puerto Vallarta,197.253313021356
+"14065",Pihuamo,Manzanillo,98.9449089198573
+"14101",Tonal�,Manzanillo,208.668212714053
+"14076",San Mart�n de Bola�os,Puerto Vallarta,188.275892426228
+"14023",Zapotl�n el Grande,Manzanillo,111.915304761408
+"14074",San Juli�n,Manzanillo,311.828652503009
+"14073",San Juan de los Lagos,Puerto Vallarta,317.486271930876
+"14062",Mixtl�n,Puerto Vallarta,85.6939896991214
+"14113",San Gabriel,Manzanillo,94.9756538014222
+"14087",Tecalitl�n,Manzanillo,119.853217103167
+"14014",Atoyac,Manzanillo,137.347382353842
+"14015",Autl�n de Navarro,Manzanillo,76.7617059298287
+"14097",Tlajomulco de Z��iga,Manzanillo,184.085601982164
+"14055",Magdalena,Puerto Vallarta,132.688371288939
+"14063",Ocotl�n,Manzanillo,223.874679038741
+"14086",Tapalpa,Manzanillo,115.038862442866
+"14043",La Huerta,Manzanillo,77.0947117540268
+"14116",Villa Hidalgo,Puerto Vallarta,301.050191194191
+"14012",Atenguillo,Puerto Vallarta,80.8698507331242
+"14117",Ca�adas de Obreg�n,Puerto Vallarta,273.610815624082
+"14118",Yahualica de Gonz�lez Gallo,Puerto Vallarta,249.526486845152
+"14017",Ayutla,Puerto Vallarta,107.130988894631
+"14119",Zacoalco de Torres,Manzanillo,152.800739419712
+"14120",Zapopan,Puerto Vallarta,185.683098611186
+"14121",Zapotiltic,Manzanillo,120.051279899558
+"14123",Zapotl�n del Rey,Manzanillo,213.699550891726
+"14069",Quitupan,Manzanillo,173.53012666286
+"14112",Valle de Ju�rez,Manzanillo,165.745111102143
+"14111",Valle de Guadalupe,Puerto Vallarta,276.384955173561
+"14079",G�mez Far�as,Manzanillo,129.959284860318
+"14078",San Miguel el Alto,Manzanillo,295.499209030919
+"14077",San Mart�n Hidalgo,Puerto Vallarta,143.182674020146
+"14075",San Marcos,Puerto Vallarta,110.200877468342
+"14098",San Pedro Tlaquepaque,Manzanillo,198.547069348704
+"14105",Tototl�n,Manzanillo,233.484478430559
+"14104",Totatiche,Puerto Vallarta,237.718468424882
+"14103",Tonila,Manzanillo,92.4221574118332
+"14024",Cocula,Puerto Vallarta,152.508579384045
+"14102",Tonaya,Manzanillo,96.3409519344614
+"14100",Tomatl�n,Puerto Vallarta,71.3338437836526
+"14099",Tolim�n,Manzanillo,68.8871105675177
+"14093",Tepatitl�n de Morelos,Manzanillo,257.054596241869
+"14124",Zapotlanejo,Manzanillo,220.145393359705
+"14115",Villa Guerrero,Puerto Vallarta,226.523640962048
+"14021",Casimiro Castillo,Manzanillo,63.2957906138687
+"14070",El Salto,Manzanillo,199.423038689839
+"14020",Cabo Corrientes,Puerto Vallarta,33.6927192081165
+"14018",La Barca,Manzanillo,237.69784341273
+"14051",Juanacatl�n,Manzanillo,201.120680781533
+"14044",Ixtlahuac�n de los Membrillos,Manzanillo,188.627161202756
+"14039",Guadalajara,Puerto Vallarta,201.33390374635
+"14022",Cihuatl�n,Manzanillo,40.2281830800527
+"14016",Ayotl�n,Manzanillo,261.056073435932
+"14080",San Sebasti�n del Oeste,Puerto Vallarta,52.7883050663582
+"14125",San Ignacio Cerro Gordo,Manzanillo,268.240632883088
+"14072",San Diego de Alejandr�a,Manzanillo,320.556806839531
+"14066",Poncitl�n,Manzanillo,201.203494733361
+"14110",Uni�n de Tula,Manzanillo,104.566990178442
+"14092",Teocuitatl�n de Corona,Manzanillo,155.187021653913
+"14091",Teocaltiche,Puerto Vallarta,297.665078567045
+"14002",Acatl�n de Ju�rez,Manzanillo,169.368048454633
+"14003",Ahualulco de Mercado,Puerto Vallarta,139.11622176255
+"14005",Amatit�n,Puerto Vallarta,163.43063335508
+"14109",Uni�n de San Antonio,Manzanillo,336.332043444421
+"14108",Tuxpan,Manzanillo,102.064299088416
+"14088",Tecolotl�n,Puerto Vallarta,135.569140182115
+"14090",Tenamaxtl�n,Manzanillo,122.450610231847
+"14071",San Crist�bal de la Barranca,Puerto Vallarta,189.967585842485
+"14068",Villa Purificaci�n,Manzanillo,94.0467447413601
+"14067",Puerto Vallarta,Puerto Vallarta,15.1681368750949
+"14114",Villa Corona,Manzanillo,161.40428710493
+"14107",Tuxcueca,Manzanillo,165.69385863843
+"14106",Tuxcacuesco,Manzanillo,75.9565742193453
+"14025",Colotl�n,Puerto Vallarta,262.344744749718
+"14027",Cuautitl�n de Garc�a Barrag�n,Manzanillo,42.6916540634392
+"14028",Cuautla,Puerto Vallarta,91.8671686239452
+"14011",Atengo,Puerto Vallarta,108.724457787103
+"14064",Ojuelos de Jalisco,Puerto Vallarta,391.704181277196
+"14032",Chiquilistl�n,Manzanillo,123.106846613015
+"14030",Chapala,Manzanillo,178.745761666036
+"14029",Cuqu�o,Puerto Vallarta,235.956192934933
+"14094",Tequila,Puerto Vallarta,164.049485611792
+"14095",Teuchitl�n,Puerto Vallarta,149.627725863435
+"14096",Tizap�n el Alto,Manzanillo,176.345884382255
+"14061",Mezquitic,Puerto Vallarta,221.357925762891
+"14060",Mexticac�n,Puerto Vallarta,271.033069593
+"14059",Mazamitla,Manzanillo,160.611116268541
+"14058",Mascota,Puerto Vallarta,47.3700261832853
+"14057",La Manzanilla de la Paz,Manzanillo,166.314670709
+"14056",Santa Mar�a del Oro,Manzanillo,164.159688690266
+"14054",El Lim�n,Manzanillo,90.4380685999397
+"14085",Tamazula de Gordiano,Manzanillo,138.771167728297
+"14084",Talpa de Allende,Puerto Vallarta,47.9829575539997
+"14053",Lagos de Moreno,Puerto Vallarta,365.160715781824
+"14052",Juchitl�n,Manzanillo,114.984967325296
+"14050",Jocotepec,Manzanillo,168.788985342858
+"14031",Chimaltit�n,Puerto Vallarta,207.155605007846
+"14049",Jilotl�n de los Dolores,Manzanillo,154.116044798082
+"14048",Jes�s Mar�a,Manzanillo,289.401099754562
+"14047",Jamay,Manzanillo,218.621447846043
+"14046",Jalostotitl�n,Puerto Vallarta,295.870228361226
+"14045",Ixtlahuac�n del R�o,Puerto Vallarta,214.601644989367
+"14042",Huejuquilla el Alto,Puerto Vallarta,258.811175079253
+"14041",Huej�car,Puerto Vallarta,282.644697024732
+"14040",Hostotipaquillo,Puerto Vallarta,133.249578703076
+"14038",Guachinango,Puerto Vallarta,88.351237487733
+"14037",El Grullo,Manzanillo,84.1127423998807
+"14036",Etzatl�n,Puerto Vallarta,119.903753943696
+"14035",Encarnaci�n de D�az,Puerto Vallarta,336.015282251262
+"14034",Ejutla,Manzanillo,98.6052403119457
+"14033",Degollado,Manzanillo,273.256548927727
+"14010",Atemajac de Brizuela,Manzanillo,138.632656707313
+"14013",Atotonilco el Alto,Manzanillo,249.298928939876
+"14089",Techaluta de Montenegro,Manzanillo,139.168105385792
+"14026",Concepci�n de Buenos Aires,Manzanillo,153.327142850549
+"14083",Tala,Puerto Vallarta,165.164920858947
+"14082",Sayula,Manzanillo,117.567869395293
+"14081",Santa Mar�a de los �ngeles,Puerto Vallarta,277.893078499455
+"14009",El Arenal,Puerto Vallarta,166.118595888596
+"14008",Arandas,Manzanillo,284.004801284145
+"14007",San Juanito de Escobedo,Puerto Vallarta,132.95879580162
+"14006",Ameca,Puerto Vallarta,123.943701897858
+"14004",Amacueca,Manzanillo,127.924543461131
+"14001",Acatic,Manzanillo,240.779031109042
+"15021",Coatepec Harinas,Lazaro Cardenas,274.02403624965
+"15011",Atenco,Veracruz,299.626884577536
+"15004",Almoloya de Alquisiras,Lazaro Cardenas,262.639537302839
+"15002",Acolman,Veracruz,296.569951944324
+"15034",Ecatzingo,Veracruz,275.16896361365
+"15030",Chiconcuac,Veracruz,292.959500878259
+"15068",Ozumba,Veracruz,282.298946129258
+"15082",Tejupilco,Lazaro Cardenas,231.175390376734
+"15028",Chiautla,Veracruz,291.866567217224
+"15019",Capulhuac,Lazaro Cardenas,318.677187766952
+"15118",Zinacantepec,Lazaro Cardenas,287.42103722598
+"15094",Tepetlixpa,Veracruz,285.719129695399
+"15074",San Felipe del Progreso,Lazaro Cardenas,298.753563987453
+"15036",Hueypoxtla,Tampico,278.22444772778
+"15041",Ixtapan del Oro,Lazaro Cardenas,247.424406040198
+"15085",Temascalcingo,Lazaro Cardenas,314.228234595808
+"15096",Tequixquiac,Tampico,288.618421485932
+"15104",Tlalnepantla de Baz,Veracruz,321.279394698615
+"15076",San Mateo Atenco,Lazaro Cardenas,313.956174074163
+"15010",Apaxco,Tampico,280.707643696569
+"15023",Coyotepec,Tampico,303.387717992222
+"15025",Chalco,Veracruz,283.790034625363
+"15103",Tlalmanalco,Veracruz,273.279908389513
+"15100",Tezoyuca,Veracruz,297.16885691981
+"15040",Ixtapan de la Sal,Lazaro Cardenas,280.624668001538
+"15107",Tonatico,Lazaro Cardenas,283.280839272834
+"15052",Malinalco,Lazaro Cardenas,302.099366094225
+"15109",Tultitl�n,Tampico,316.140408630513
+"15012",Atizap�n,Lazaro Cardenas,313.294346955819
+"15014",Atlacomulco,Lazaro Cardenas,320.849645180535
+"15003",Aculco,Tampico,309.551382301649
+"15015",Atlautla,Veracruz,272.49865473469
+"15016",Axapusco,Veracruz,278.749292321892
+"15005",Almoloya de Ju�rez,Lazaro Cardenas,295.532791629346
+"15024",Cuautitl�n,Tampico,308.911136614093
+"15008",Amatepec,Lazaro Cardenas,218.160002992654
+"15007",Amanalco,Lazaro Cardenas,272.23236917714
+"15120",Zumpango,Tampico,294.529538465218
+"15042",Ixtlahuaca,Lazaro Cardenas,309.041563137496
+"15084",Temascalapa,Tampico,285.627277509695
+"15047",Jiquipilco,Lazaro Cardenas,323.027898534025
+"15022",Cocotitl�n,Veracruz,286.624210420382
+"15020",Coacalco de Berrioz�bal,Tampico,314.280936016033
+"15062",Ocoyoacac,Lazaro Cardenas,326.221226678594
+"15050",Juchitepec,Veracruz,291.714961750593
+"15061",Nopaltepec,Veracruz,279.553372164648
+"15101",Tianguistenco,Lazaro Cardenas,319.124796828351
+"15057",Naucalpan de Ju�rez,Veracruz,333.325769617965
+"15105",Tlatlaya,Lazaro Cardenas,212.982601962265
+"15106",Toluca,Lazaro Cardenas,303.868950021732
+"15116",Zacazonapan,Lazaro Cardenas,237.233546661239
+"15097",Texcaltitl�n,Lazaro Cardenas,260.206862431874
+"15079",Soyaniquilpan de Ju�rez,Tampico,294.489680299509
+"15119",Zumpahuac�n,Lazaro Cardenas,292.296302665753
+"15081",Tec�mac,Tampico,301.396582785405
+"15035",Huehuetoca,Tampico,301.80255630835
+"15064",El Oro,Lazaro Cardenas,301.420442510659
+"15083",Temamatla,Veracruz,289.261637319208
+"15102",Timilpan,Tampico,320.960593246068
+"15087",Temoaya,Lazaro Cardenas,320.425398848685
+"15066",Otzoloapan,Lazaro Cardenas,234.291221531718
+"15108",Tultepec,Tampico,309.676032120694
+"15089",Tenango del Aire,Veracruz,287.90786709212
+"15051",Lerma,Lazaro Cardenas,324.166348756907
+"15046",Jilotzingo,Tampico,339.415825830636
+"15037",Huixquilucan,Veracruz,337.58217446729
+"15038",Isidro Fabela,Tampico,337.187255386075
+"15039",Ixtapaluca,Veracruz,278.564808356422
+"15017",Ayapango,Veracruz,282.347832714572
+"15069",Papalotla,Veracruz,288.969098880121
+"15065",Otumba,Veracruz,278.197260236769
+"15048",Jocotitl�n,Lazaro Cardenas,316.186811848856
+"15121",Cuautitl�n Izcalli,Tampico,317.265556137989
+"15080",Sultepec,Lazaro Cardenas,246.660319262813
+"15071",Polotitl�n,Tampico,300.46947632686
+"15075",San Mart�n de las Pir�mides,Veracruz,289.156213007087
+"15072",Ray�n,Lazaro Cardenas,305.175673698015
+"15056",Morelos,Tampico,330.215430112696
+"15067",Otzolotepec,Lazaro Cardenas,324.871479675605
+"15088",Tenancingo,Lazaro Cardenas,297.268731526242
+"15070",La Paz,Veracruz,296.249766275059
+"15078",Santo Tom�s,Lazaro Cardenas,240.613319023368
+"15111",Villa de Allende,Lazaro Cardenas,267.814148580531
+"15112",Villa del Carb�n,Tampico,323.160328896819
+"15091",Teoloyucan,Tampico,303.57575936859
+"15113",Villa Guerrero,Lazaro Cardenas,286.064824155471
+"15006",Almoloya del R�o,Lazaro Cardenas,313.267696870411
+"15123",Luvianos,Lazaro Cardenas,216.817238034241
+"15099",Texcoco,Veracruz,284.708958093359
+"15060",Nicol�s Romero,Tampico,327.869736426124
+"15122",Valle de Chalco Solidaridad,Veracruz,296.088557057225
+"15044",Jaltenco,Tampico,302.355630985833
+"15110",Valle de Bravo,Lazaro Cardenas,256.061874376258
+"15045",Jilotepec,Tampico,302.48014648671
+"15098",Texcalyacac,Lazaro Cardenas,310.516064256613
+"15115",Xonacatl�n,Lazaro Cardenas,329.783929303602
+"15117",Zacualpan,Lazaro Cardenas,263.459500762359
+"15124",San Jos� del Rinc�n,Lazaro Cardenas,283.084047019151
+"15029",Chicoloapan,Veracruz,289.318666440158
+"15058",Nezahualc�yotl,Veracruz,304.650164155594
+"15092",Teotihuac�n,Veracruz,292.440766762172
+"15077",San Sim�n de Guerrero,Lazaro Cardenas,253.042731285882
+"15055",Mexicaltzingo,Lazaro Cardenas,307.19673361973
+"15054",Metepec,Lazaro Cardenas,308.563890561752
+"15049",Joquicingo,Lazaro Cardenas,306.918939088881
+"15026",Chapa de Mota,Tampico,317.370638164683
+"15001",Acambay de Ru�z Casta�eda,Tampico,324.188717118034
+"15059",Nextlalpan,Tampico,302.611913069353
+"15086",Temascaltepec,Lazaro Cardenas,261.949900441464
+"15053",Melchor Ocampo,Tampico,307.243231195367
+"15090",Tenango del Valle,Lazaro Cardenas,296.444243821847
+"15032",Donato Guerra,Lazaro Cardenas,259.176223678169
+"15125",Tonanitla,Tampico,306.792949432783
+"15114",Villa Victoria,Lazaro Cardenas,283.772064117951
+"15093",Tepetlaoxtoc,Veracruz,279.526223915475
+"15063",Ocuilan,Lazaro Cardenas,315.891117377872
+"15073",San Antonio la Isla,Lazaro Cardenas,308.113135883187
+"15033",Ecatepec de Morelos,Veracruz,308.441631089084
+"15013",Atizap�n de Zaragoza,Tampico,328.084254179047
+"15027",Chapultepec,Lazaro Cardenas,310.066707077166
+"15018",Calimaya,Lazaro Cardenas,299.276330178507
+"15009",Amecameca,Veracruz,271.853440001862
+"15031",Chimalhuac�n,Veracruz,296.694857746386
+"15043",Xalatlaco,Lazaro Cardenas,326.23602998876
+"15095",Tepotzotl�n,Tampico,313.838645466661
+"16074",Cojumatl�n de R�gules,Manzanillo,191.219019356823
+"16090",Tingambato,Lazaro Cardenas,178.094702687369
+"16002",Aguililla,Lazaro Cardenas,112.602854515468
+"16003",�lvaro Obreg�n,Lazaro Cardenas,246.311570437538
+"16004",Angamacutiro,Lazaro Cardenas,248.471818564062
+"16005",Angangueo,Lazaro Cardenas,272.07614999333
+"16006",Apatzing�n,Lazaro Cardenas,114.465769653557
+"16007",Aporo,Lazaro Cardenas,267.345238652247
+"16008",Aquila,Lazaro Cardenas,123.142688113673
+"16009",Ario,Lazaro Cardenas,143.807863782223
+"16096",Tumbiscat�o,Lazaro Cardenas,77.3438499880392
+"16097",Turicato,Lazaro Cardenas,135.670506395927
+"16106",Yur�cuaro,Manzanillo,259.772840205297
+"16107",Zacapu,Lazaro Cardenas,212.315884483401
+"16108",Zamora,Lazaro Cardenas,232.640940994764
+"16109",Zin�paro,Lazaro Cardenas,249.498982650493
+"16110",Zinap�cuaro,Lazaro Cardenas,260.11574211443
+"16010",Arteaga,Lazaro Cardenas,48.9426981404462
+"16011",Brise�as,Manzanillo,223.791419830179
+"16098",Tuxpan,Lazaro Cardenas,253.154173267088
+"16031",Epitacio Huerta,Lazaro Cardenas,314.811128847163
+"16032",Erongar�cuaro,Lazaro Cardenas,192.385964310903
+"16077",San Lucas,Lazaro Cardenas,164.205079122191
+"16099",Tuzantla,Lazaro Cardenas,216.934899912342
+"16001",Acuitzio,Lazaro Cardenas,190.726262108435
+"16043",Jacona,Lazaro Cardenas,222.117997171373
+"16044",Jim�nez,Lazaro Cardenas,225.972997826844
+"16045",Jiquilpan,Manzanillo,193.560139205607
+"16012",Buenavista,Lazaro Cardenas,147.361195411317
+"16013",Car�cuaro,Lazaro Cardenas,165.50312400336
+"16021",Charapan,Lazaro Cardenas,194.817407875621
+"16020",Cuitzeo,Lazaro Cardenas,252.377033383416
+"16019",Cotija,Manzanillo,187.068842656882
+"16018",Cop�ndaro,Lazaro Cardenas,241.021457991744
+"16087",Taretan,Lazaro Cardenas,157.152020009443
+"16086",Tanhuato,Manzanillo,246.602242444519
+"16072",Quer�ndaro,Lazaro Cardenas,242.374542694194
+"16067",Penjamillo,Lazaro Cardenas,241.943849958616
+"16022",Charo,Lazaro Cardenas,227.347057328713
+"16079",Salvador Escalante,Lazaro Cardenas,168.029029345361
+"16078",Santa Ana Maya,Lazaro Cardenas,261.610997461438
+"16075",Los Reyes,Lazaro Cardenas,191.850861731584
+"16076",Sahuayo,Manzanillo,197.102049901911
+"16033",Gabriel Zamora,Lazaro Cardenas,136.683397953814
+"16035",La Huacana,Lazaro Cardenas,103.856774574569
+"16036",Huandacareo,Lazaro Cardenas,246.777226309623
+"16037",Huaniqueo,Lazaro Cardenas,228.006308521779
+"16038",Huetamo,Lazaro Cardenas,137.686037768342
+"16039",Huiramba,Lazaro Cardenas,191.061671089174
+"16040",Indaparapeo,Lazaro Cardenas,240.422849511336
+"16041",Irimbo,Lazaro Cardenas,266.50250003066
+"16042",Ixtl�n,Manzanillo,234.632089723678
+"16049",Madero,Lazaro Cardenas,188.097649541294
+"16050",Maravat�o,Lazaro Cardenas,283.531863906018
+"16051",Marcos Castellanos,Manzanillo,179.341468472089
+"16052",L�zaro C�rdenas,Lazaro Cardenas,27.9872306097409
+"16053",Morelia,Lazaro Cardenas,213.449339959049
+"16014",Coahuayana,Manzanillo,81.3332572643453
+"16015",Coalcom�n de V�zquez Pallares,Lazaro Cardenas,127.5218908375
+"16016",Coeneo,Lazaro Cardenas,213.793578788514
+"16017",Contepec,Lazaro Cardenas,304.732340721212
+"16083",Tanc�taro,Lazaro Cardenas,155.881994954513
+"16082",Tac�mbaro,Lazaro Cardenas,164.570931735364
+"16081",Susupuato,Lazaro Cardenas,232.145505336475
+"16056",Nahuatzen,Lazaro Cardenas,191.883530740825
+"16080",Senguio,Lazaro Cardenas,277.90228748102
+"16057",Nocup�taro,Lazaro Cardenas,162.994306355183
+"16034",Hidalgo,Lazaro Cardenas,243.271942046967
+"16058",Nuevo Parangaricutiro,Lazaro Cardenas,163.28213231352
+"16059",Nuevo Urecho,Lazaro Cardenas,139.394063106981
+"16060",Numar�n,Lazaro Cardenas,257.43538260304
+"16062",Pajacuar�n,Manzanillo,223.599850308276
+"16063",Panind�cuaro,Lazaro Cardenas,232.518064450813
+"16064",Par�cuaro,Lazaro Cardenas,125.017737734829
+"16105",Vista Hermosa,Manzanillo,235.872726832927
+"16065",Paracho,Lazaro Cardenas,190.740383849326
+"16089",Tepalcatepec,Lazaro Cardenas,145.302038282923
+"16061",Ocampo,Lazaro Cardenas,265.51620605332
+"16055",M�gica,Lazaro Cardenas,114.950430453911
+"16054",Morelos,Lazaro Cardenas,240.055637699401
+"16030",Ecuandureo,Lazaro Cardenas,246.116645634606
+"16029",Churumuco,Lazaro Cardenas,101.909012957865
+"16028",Churintzio,Lazaro Cardenas,243.210004416227
+"16027",Chuc�ndiro,Lazaro Cardenas,233.289386562678
+"16026",Chinicuila,Manzanillo,100.745354489447
+"16025",Chilchota,Lazaro Cardenas,208.214415965485
+"16024",Cher�n,Lazaro Cardenas,200.254764039019
+"16023",Chavinda,Manzanillo,224.980939360151
+"16066",P�tzcuaro,Lazaro Cardenas,182.882240111311
+"16068",Perib�n,Lazaro Cardenas,175.501155031005
+"16069",La Piedad,Lazaro Cardenas,262.779560948434
+"16070",Pur�pero,Lazaro Cardenas,219.65092254171
+"16071",Puru�ndiro,Lazaro Cardenas,250.748256135674
+"16073",Quiroga,Lazaro Cardenas,205.945902221108
+"16091",Ting�ind�n,Manzanillo,207.455488766757
+"16113",Jos� Sixto Verduzco,Lazaro Cardenas,264.832103371624
+"16112",Zit�cuaro,Lazaro Cardenas,254.863955004854
+"16085",Tanganc�cuaro,Lazaro Cardenas,214.832605490907
+"16088",Tar�mbaro,Lazaro Cardenas,234.000368371917
+"16092",Tiquicheo de Nicol�s Romero,Lazaro Cardenas,190.909299056829
+"16093",Tlalpujahua,Lazaro Cardenas,290.581543090527
+"16111",Ziracuaretiro,Lazaro Cardenas,167.7163071099
+"16101",Tzitzio,Lazaro Cardenas,212.044276357921
+"16100",Tzintzuntzan,Lazaro Cardenas,196.659756584852
+"16095",Tocumbo,Manzanillo,192.688662249898
+"16084",Tangamandapio,Manzanillo,216.588186981785
+"16102",Uruapan,Lazaro Cardenas,167.287919226247
+"16103",Venustiano Carranza,Manzanillo,211.236915529341
+"16104",Villamar,Manzanillo,209.509074615168
+"16094",Tlazazalca,Lazaro Cardenas,229.688336754522
+"16047",Jungapeo,Lazaro Cardenas,240.386483401654
+"16046",Ju�rez,Lazaro Cardenas,234.678260409712
+"16048",Lagunillas,Lazaro Cardenas,198.710868987784
+"17002",Atlatlahucan,Veracruz,292.084853588249
+"17006",Cuautla,Veracruz,300.634688994342
+"17028",Xochitepec,Lazaro Cardenas,323.116176956543
+"17022",Tetela del Volc�n,Veracruz,273.27577314078
+"17009",Huitzilac,Veracruz,326.875305379906
+"17016",Ocuituco,Veracruz,280.923725297465
+"17008",Emiliano Zapata,Veracruz,323.70221984383
+"17003",Axochiapan,Veracruz,285.886482992655
+"17036",Hueyapan,Veracruz,271.78243734793
+"17035",Xoxocotla,Lazaro Cardenas,319.64308849012
+"17025",Tlaquiltenango,Veracruz,319.535114723104
+"17001",Amacuzac,Lazaro Cardenas,302.823965999244
+"17020",Tepoztl�n,Veracruz,313.652828276206
+"17034",Coatetelco,Lazaro Cardenas,314.533429743866
+"17027",Totolapan,Veracruz,293.85886887743
+"17030",Yecapixtla,Veracruz,289.27853048349
+"17026",Tlayacapan,Veracruz,300.303828390681
+"17031",Zacatepec,Lazaro Cardenas,323.403705860019
+"17021",Tetecala,Lazaro Cardenas,303.055653457116
+"17019",Tepalcingo,Veracruz,299.012965514134
+"17023",Tlalnepantla,Veracruz,301.120666921782
+"17017",Puente de Ixtla,Lazaro Cardenas,311.222935570984
+"17015",Miacatl�n,Lazaro Cardenas,311.641488012308
+"17013",Jonacatepec de Leandro Valle,Veracruz,288.061103055087
+"17011",Jiutepec,Veracruz,321.173455088261
+"17010",Jantetelco,Veracruz,282.945752378821
+"17018",Temixco,Lazaro Cardenas,321.979563117635
+"17029",Yautepec,Veracruz,309.415067273596
+"17012",Jojutla,Lazaro Cardenas,319.569541698276
+"17024",Tlaltizap�n de Zapata,Veracruz,318.072320369296
+"17007",Cuernavaca,Lazaro Cardenas,326.304089385399
+"17005",Coatl�n del R�o,Lazaro Cardenas,300.87730876618
+"17004",Ayala,Veracruz,304.4407553974
+"17014",Mazatepec,Lazaro Cardenas,307.630202860093
+"17032",Zacualpan de Amilpas,Veracruz,279.316054292985
+"17033",Temoac,Veracruz,284.029756361145
+"18001",Acaponeta,Mazatlan,144.05070541764
+"18009",Del Nayar,Puerto Vallarta,178.95485263007
+"18010",Rosamorada,Puerto Vallarta,166.287679014447
+"18011",Ru�z,Puerto Vallarta,155.413370966265
+"18017",Tepic,Puerto Vallarta,120.123820735547
+"18018",Tuxpan,Puerto Vallarta,149.326374367242
+"18019",La Yesca,Puerto Vallarta,154.782223611785
+"18004",Compostela,Puerto Vallarta,61.0489453944086
+"18013",San Pedro Lagunillas,Puerto Vallarta,80.8447480798849
+"18008",Xalisco,Puerto Vallarta,91.9722101922806
+"18005",Huajicori,Mazatlan,128.556510594732
+"18006",Ixtl�n del R�o,Puerto Vallarta,110.034470257551
+"18007",Jala,Puerto Vallarta,109.949336394506
+"18014",Santa Mar�a del Oro,Puerto Vallarta,107.952925626438
+"18015",Santiago Ixcuintla,Puerto Vallarta,137.135787180104
+"18016",Tecuala,Mazatlan,132.737360705774
+"18003",Amatl�n de Ca�as,Puerto Vallarta,93.7064055704494
+"18012",San Blas,Puerto Vallarta,107.813068839209
+"18020",Bah�a de Banderas,Puerto Vallarta,25.5921387171257
+"18002",Ahuacatl�n,Puerto Vallarta,85.8549249822226
+"19029",Hualahuises,Altamira,324.717944512045
+"19048",Santa Catarina,Altamira,434.725920129503
+"19044",Sabinas Hidalgo,Altamira,509.549917768379
+"19042",Los Ramones,Altamira,393.046636033819
+"19023",General Trevi�o,Altamira,443.66854542534
+"19022",General Ter�n,Altamira,347.842894231788
+"19047",Hidalgo,Altamira,470.667745023839
+"19049",Santiago,Altamira,402.896533490525
+"19009",Cadereyta Jim�nez,Altamira,396.936172144537
+"19032",Lampazos de Naranjo,Altamira,568.656877113876
+"19031",Ju�rez,Altamira,416.648775037759
+"19027",Los Herreras,Altamira,412.074196274145
+"19020",General Bravo,Altamira,381.466808777773
+"19041",Pesquer�a,Altamira,420.235838909435
+"19040",Par�s,Altamira,487.527842075697
+"19039",Monterrey,Altamira,430.359723764783
+"19046",San Nicol�s de los Garza,Altamira,436.27418634116
+"19019",San Pedro Garza Garc�a,Altamira,434.166345482616
+"19037",Mina,Altamira,515.775922231465
+"19010",El Carmen,Altamira,456.1975204291
+"19021",General Escobedo,Altamira,448.941541211474
+"19012",Ci�nega de Flores,Altamira,453.894459615766
+"19002",Agualeguas,Altamira,462.512800608989
+"19005",An�huac,Altamira,581.283866693312
+"19024",General Zaragoza,Altamira,249.187988042614
+"19026",Guadalupe,Altamira,426.787639248867
+"19003",Los Aldamas,Altamira,424.958472960026
+"19004",Allende,Altamira,382.973422735389
+"19025",General Zuazua,Altamira,445.001504886256
+"19015",Doctor Coss,Altamira,403.754773681388
+"19007",Aramberri,Altamira,283.846873071119
+"19018",Garc�a,Altamira,466.045996922146
+"19051",Villaldama,Altamira,508.967718574441
+"19006",Apodaca,Altamira,436.760871280506
+"19011",Cerralvo,Altamira,439.877412465939
+"19001",Abasolo,Altamira,462.614803344317
+"19017",Galeana,Altamira,361.759646059122
+"19016",Doctor Gonz�lez,Altamira,422.418283810149
+"19050",Vallecillo,Altamira,505.233568009357
+"19034",Mar�n,Altamira,432.700361877738
+"19035",Melchor Ocampo,Altamira,428.729362707001
+"19028",Higueras,Altamira,449.583941124303
+"19033",Linares,Altamira,313.29214619718
+"19036",Mier y Noriega,Altamira,258.568612025964
+"19043",Rayones,Altamira,368.358313549027
+"19014",Doctor Arroyo,Altamira,294.056421756476
+"19038",Montemorelos,Altamira,354.260611054851
+"19008",Bustamante,Altamira,529.652419035013
+"19013",China,Altamira,351.012403668832
+"19045",Salinas Victoria,Altamira,475.660140350603
+"19030",Iturbide,Altamira,313.988914940317
+"20125",San Carlos Yautepec,Salina Cruz,85.970274299299
+"20481",Santiago Nuyo�,Salina Cruz,288.543805351183
+"20517",Santo Domingo Tepuxtepec,Salina Cruz,126.338536524808
+"20524",Santo Domingo Yodohino,Veracruz,239.682660621311
+"20378",Santa Cruz Mixtepec,Salina Cruz,194.71485942433
+"20054",Magdalena Zahuatl�n,Veracruz,231.157480505053
+"20542",Taniche,Salina Cruz,173.53393160445
+"20237",San Marcos Arteaga,Veracruz,247.324791559935
+"20489",Santiago Tetepec,Salina Cruz,265.539890328693
+"20544",Teococuilco de Marcos P�rez,Salina Cruz,202.734210209666
+"20490",Santiago Texcalcingo,Veracruz,140.837152881908
+"20333",San Pedro Totol�pam,Salina Cruz,122.87950562063
+"20334",Villa de Tututepec,Salina Cruz,250.215302712899
+"20562",Magdalena Yodocono de Porfirio D�az,Veracruz,241.740795469082
+"20133",San Esteban Atatlahuca,Salina Cruz,284.325163951397
+"20134",San Felipe Jalapa de D�az,Veracruz,132.103492355493
+"20138",San Francisco Cajonos,Salina Cruz,159.666773381182
+"20149",San Francisco Sola,Salina Cruz,186.283282766791
+"20161",San Jer�nimo Sosola,Veracruz,221.846483051551
+"20159",San Jer�nimo Coatl�n,Salina Cruz,189.281783545615
+"20437",Santa Mar�a Tlahuitoltepec,Salina Cruz,138.896464992945
+"20441",Santa Mar�a Xadani,Salina Cruz,28.6154500966898
+"20446",Santa Mar�a Yucuhiti,Salina Cruz,293.942242535622
+"20447",Santa Mar�a Zacatepec,Salina Cruz,303.818339236479
+"20469",Santiago Juxtlahuaca,Veracruz,298.441512030273
+"20511",Santo Domingo Nuxa�,Salina Cruz,228.191872859703
+"20513",Santo Domingo Petapa,Salina Cruz,76.0929764093232
+"20278",San Miguel Soyaltepec,Veracruz,109.721261351319
+"20457",Santiago Camotl�n,Minatitlan,172.917682744433
+"20163",San Jer�nimo Tec�atl,Veracruz,143.024662918224
+"20166",San Jos� Chiltepec,Veracruz,142.273291021122
+"20506",Santo Domingo Albarradas,Salina Cruz,147.111140751974
+"20482",Santiago Pinotepa Nacional,Salina Cruz,312.636942337737
+"20508",Santo Domingo Chihuit�n,Salina Cruz,51.3463554469557
+"20205",San Juan Lalana,Minatitlan,135.822720057619
+"20271",San Miguel Mixtepec,Salina Cruz,197.766771551057
+"20329",San Pedro Teozacoalco,Salina Cruz,239.673372520699
+"20330",San Pedro Teutila,Veracruz,143.744834852254
+"20246",San Mateo Cajonos,Salina Cruz,152.39492624742
+"20277",Villa Sola de Vega,Salina Cruz,202.20001759883
+"20545",Teotitl�n de Flores Mag�n,Veracruz,159.03923153644
+"20546",Teotitl�n del Valle,Salina Cruz,171.566986057012
+"20547",Teotongo,Veracruz,218.703596713368
+"20170",San Jos� Lachiguiri,Salina Cruz,124.060737740177
+"20230",San Lorenzo Victoria,Veracruz,272.669989415154
+"20168",San Jos� Estancia Grande,Salina Cruz,327.516625099196
+"20184",San Juan Bautista Tuxtepec,Veracruz,129.742217290229
+"20185",San Juan Cacahuatepec,Salina Cruz,320.8733576886
+"20404",Santa Mar�a Chacho�pam,Veracruz,216.586962167006
+"20407",Santa Mar�a Chimalapa,Minatitlan,107.484794547494
+"20186",San Juan Cieneguilla,Veracruz,269.712763752553
+"20214",San Juan Quiotepec,Veracruz,177.945526507722
+"20220",San Juan Tepeuxila,Veracruz,174.76504145813
+"20227",San Lorenzo Cacaotepec,Salina Cruz,201.512794866361
+"20261",San Miguel Amatitl�n,Veracruz,246.532628668095
+"20552",Tlacotepec Plumas,Veracruz,204.173298441011
+"20262",San Miguel Amatl�n,Salina Cruz,176.177876441158
+"20266",San Miguel del Puerto,Salina Cruz,98.9836952049777
+"20550",San Jer�nimo Tlacochahuaya,Salina Cruz,171.39916391196
+"20253",San Mateo Pi�as,Salina Cruz,123.741511356239
+"20254",San Mateo R�o Hondo,Salina Cruz,141.832405298365
+"20272",San Miguel Panixtlahuaca,Salina Cruz,235.42396672726
+"20273",San Miguel Peras,Salina Cruz,210.994354570189
+"20275",San Miguel Quetzaltepec,Salina Cruz,108.855097795866
+"20551",Tlacolula de Matamoros,Salina Cruz,146.396326222168
+"20357",Santa Ana Tavela,Salina Cruz,87.6398507272186
+"20502",Santiago Zacatepec,Salina Cruz,135.162616669457
+"20553",Tlalixtac de Cabrera,Salina Cruz,182.676300752298
+"20265",San Miguel Chimalapa,Salina Cruz,100.08543416865
+"20493",Santiago Tillo,Veracruz,228.824025190685
+"20318",San Pedro Mixtepec,Salina Cruz,201.495698117143
+"20327",San Pedro Tapanatepec,Salina Cruz,106.030779587946
+"20554",Totontepec Villa de Morelos,Salina Cruz,148.020861970271
+"20555",Trinidad Zaachila,Salina Cruz,189.773941593871
+"20556",La Trinidad Vista Hermosa,Veracruz,213.722634229728
+"20018",Concepci�n Buenavista,Veracruz,192.431746652643
+"20036",Guevea de Humboldt,Salina Cruz,77.0755329514139
+"20338",Villa de Etla,Salina Cruz,204.527356768018
+"20344",San Sebasti�n Coatl�n,Salina Cruz,178.978509644258
+"20366",Santa Catarina Loxicha,Salina Cruz,162.809299820637
+"20377",Santa Cruz Itundujia,Salina Cruz,272.178521186729
+"20451",Santiago Apoala,Veracruz,201.669623536195
+"20005",Asunci�n Ixtaltepec,Salina Cruz,60.6598203665529
+"20558",Valerio Trujano,Veracruz,182.697513675294
+"20561",Yaxe,Salina Cruz,146.1557176215
+"20056",M�rtires de Tacubaya,Salina Cruz,327.109128870811
+"20563",Yogana,Salina Cruz,173.463668385425
+"20497",Santiago Yaitepec,Salina Cruz,217.967906935674
+"20549","Heroica Villa Tezoatl�n de Segura y Luna, Cuna de la Independencia de Oaxaca",Veracruz,255.527869621499
+"20564",Yutanduchi de Guerrero,Salina Cruz,245.333638180035
+"20565",Villa de Zaachila,Salina Cruz,188.319746660512
+"20099",San Andr�s Tepetlapa,Veracruz,292.799960759824
+"20491",Santiago Textitl�n,Salina Cruz,233.450840109109
+"20031",Tamazul�pam del Esp�ritu Santo,Salina Cruz,130.302310144094
+"20279",San Miguel Suchixtepec,Salina Cruz,134.951391655777
+"20401",Santa Mar�a Colotepec,Salina Cruz,187.378860792659
+"20367",Santa Catarina Mechoac�n,Salina Cruz,282.766483086063
+"20500",Santiago Yosond�a,Salina Cruz,260.116821967066
+"20503",Santiago Zoochila,Salina Cruz,161.512842361171
+"20379",Santa Cruz Nundaco,Veracruz,281.696967550593
+"20494",Santiago Tlazoyaltepec,Salina Cruz,211.641110480425
+"20499",Santiago Yolom�catl,Veracruz,244.69450483831
+"20058",Mazatl�n Villa de Flores,Veracruz,153.375053128344
+"20059",Miahuatl�n de Porfirio D�az,Salina Cruz,155.884288223947
+"20177",San Juan Bautista Cuicatl�n,Veracruz,184.030503767012
+"20359",Santa Ana Yareni,Salina Cruz,203.716776819447
+"20364",Santa Catarina Juquila,Salina Cruz,224.181731301336
+"20569",Santa In�s de Zaragoza,Veracruz,238.259868585471
+"20570",Zimatl�n de �lvarez,Salina Cruz,207.349303275114
+"20567",Zapotitl�n Lagunas,Veracruz,286.328628928675
+"20057",Mat�as Romero Avenda�o,Minatitlan,93.0703532161289
+"20423",Santa Mar�a Nduayaco,Veracruz,245.498294802174
+"20112",San Baltazar Chichic�pam,Salina Cruz,154.570751488085
+"20510",Santo Domingo Ixcatl�n,Salina Cruz,261.314093306123
+"20371",Santa Catarina Ticu�,Salina Cruz,268.051577071842
+"20424",Santa Mar�a Ozolotepec,Salina Cruz,123.155808687806
+"20406",Santa Mar�a Chilchotla,Veracruz,119.392703484638
+"20410",Santa Mar�a Ecatepec,Salina Cruz,71.4933611902448
+"20435",Santa Mar�a Tepantlali,Salina Cruz,120.967493469396
+"20417",Santa Mar�a Jacatepec,Veracruz,149.443164841207
+"20422",Santa Mar�a Nativitas,Veracruz,213.592655025997
+"20439",Santa Mar�a Tonameca,Salina Cruz,164.509292937996
+"20450",Santiago Amoltepec,Salina Cruz,253.190952861878
+"20075",Reforma de Pineda,Salina Cruz,84.3968002625618
+"20501",Santiago Yucuyachi,Veracruz,281.842919408148
+"20504",Nuevo Zoqui�pam,Salina Cruz,196.130986915995
+"20505",Santo Domingo Ingenio,Salina Cruz,67.7679749449637
+"20251",San Mateo Nej�pam,Veracruz,296.614633765382
+"20459",Villa de Santiago Chazumba,Veracruz,200.604336413302
+"20477",Santiago Minas,Salina Cruz,222.887580889914
+"20484",Santiago Tamazola,Veracruz,274.932956892808
+"20485",Santiago Tapextla,Salina Cruz,349.622959929186
+"20492",Santiago Tilantongo,Veracruz,255.26573301997
+"20495",Santiago Xanica,Salina Cruz,110.445910559068
+"20534",San Vicente Coatl�n,Salina Cruz,176.088419802877
+"20537",Silacayo�pam,Veracruz,279.396153965058
+"20543",Tataltepec de Vald�s,Salina Cruz,250.120234885338
+"20548",Tepelmeme Villa de Morelos,Veracruz,180.640998573637
+"20463",Santiago Huauclilla,Veracruz,212.851390622737
+"20467",Santiago Jamiltepec,Salina Cruz,276.487308585901
+"20559",San Juan Bautista Valle Nacional,Veracruz,156.71264067938
+"20169",San Jos� Independencia,Veracruz,117.319224630422
+"20117",San Bartolom� Loxicha,Salina Cruz,168.190552735463
+"20512",Santo Domingo Ozolotepec,Salina Cruz,119.182605076559
+"20514",Santo Domingo Roayaga,Salina Cruz,158.936662315148
+"20118",San Bartolom� Quialana,Salina Cruz,160.580314372252
+"20518",Santo Domingo Tlatay�pam,Veracruz,236.43358028152
+"20440",Santa Mar�a Totolapilla,Salina Cruz,67.2083688441706
+"20568",Zapotitl�n Palmas,Veracruz,231.379034750991
+"20521",Santo Domingo Tonaltepec,Veracruz,218.393900465966
+"20001",Abejones,Veracruz,196.508684268893
+"20256",San Mateo Tlapiltepec,Veracruz,206.335021803317
+"20003",Asunci�n Cacalotepec,Salina Cruz,123.392479717715
+"20263",San Miguel Coatl�n,Salina Cruz,158.293111168741
+"20004",Asunci�n Cuyotepeji,Veracruz,213.305653472058
+"20007",Asunci�n Ocotl�n,Salina Cruz,175.777422596835
+"20267",San Miguel del R�o,Salina Cruz,194.878827188135
+"20011",Calihual�,Veracruz,289.379966242626
+"20027",Chiquihuitl�n de Benito Ju�rez,Veracruz,148.604051617544
+"20030",El Espinal,Salina Cruz,37.4141887087998
+"20519",Santo Domingo Tomaltepec,Salina Cruz,179.058901399546
+"20034",Guadalupe de Ram�rez,Veracruz,267.597364759569
+"20013",Ci�nega de Zimatl�n,Salina Cruz,185.558776538913
+"20460",Santiago Cho�pam,Minatitlan,152.836761874023
+"20044",Loma Bonita,Veracruz,135.181254585733
+"20017",La Compa��a,Salina Cruz,182.256391533776
+"20507",Santo Domingo Armenta,Salina Cruz,338.778243307258
+"20049",Magdalena Ocotl�n,Salina Cruz,172.552372890257
+"20520",Santo Domingo Tonal�,Veracruz,257.980985126137
+"20019",Concepci�n P�palo,Veracruz,165.936315780059
+"20022",Cosoltepec,Veracruz,211.647789342651
+"20024",Cuyamecalco Villa de Zaragoza,Veracruz,156.497873921679
+"20025",Chahuites,Salina Cruz,107.078839867817
+"20026",Chalcatongo de Hidalgo,Salina Cruz,267.94809663105
+"20029",Eloxochitl�n de Flores Mag�n,Veracruz,135.681192996411
+"20032",Fresnillo de Trujano,Veracruz,253.278320386261
+"20515",Santo Domingo Tehuantepec,Salina Cruz,21.3726884366146
+"20516",Santo Domingo Teojomulco,Salina Cruz,226.489415146151
+"20033",Guadalupe Etla,Salina Cruz,204.226909097784
+"20050",Magdalena Pe�asco,Veracruz,263.845372566155
+"20035",Guelatao de Ju�rez,Salina Cruz,187.961165345566
+"20051",Magdalena Teitipac,Salina Cruz,165.55602687145
+"20536",San Vicente Nu��,Veracruz,239.409981023666
+"20047",Santa Magdalena Jicotl�n,Veracruz,209.910502875807
+"20037",Mesones Hidalgo,Salina Cruz,311.364368444845
+"20040",Huautepec,Veracruz,142.419742526106
+"20041",Huautla de Jim�nez,Veracruz,136.358524138485
+"20042",Ixtl�n de Ju�rez,Veracruz,190.017842445017
+"20045",Magdalena Apasco,Salina Cruz,209.694122859625
+"20053",Magdalena Tlacotepec,Salina Cruz,38.5001470758105
+"20046",Magdalena Jaltepec,Veracruz,244.549873587472
+"20523",Santo Domingo Yanhuitl�n,Veracruz,224.787554285147
+"20048",Magdalena Mixtepec,Salina Cruz,199.476491551994
+"20522",Santo Domingo Xagac�a,Salina Cruz,157.505784804209
+"20456",Santiago Cacaloxtepec,Veracruz,234.589365601889
+"20060",Mixistl�n de la Reforma,Salina Cruz,146.681064573608
+"20061",Monjas,Salina Cruz,154.653367722676
+"20062",Natividad,Salina Cruz,181.318802456645
+"20063",Nazareno Etla,Salina Cruz,206.906413335862
+"20065",Ixpantepec Nieves,Veracruz,273.411900657882
+"20069",La Pe,Salina Cruz,177.606991211237
+"20070",Pinotepa de Don Luis,Salina Cruz,296.799624625728
+"20071",Pluma Hidalgo,Salina Cruz,134.216676474301
+"20096",San Andr�s Sinaxtla,Veracruz,226.163562437217
+"20072",San Jos� del Progreso,Salina Cruz,166.175309310674
+"20097",San Andr�s Solaga,Salina Cruz,164.318100301584
+"20098",San Andr�s Teotil�lpam,Veracruz,147.396102681051
+"20074",Santa Catarina Quioquitani,Salina Cruz,115.498462744811
+"20076",La Reforma,Salina Cruz,289.42192631941
+"20190",San Juan Cotzoc�n,Minatitlan,116.409711785713
+"20078",Rojas de Cuauht�moc,Salina Cruz,179.004970573434
+"20077",Reyes Etla,Salina Cruz,207.727039228853
+"20081",San Agust�n Atenango,Veracruz,265.361833229035
+"20094",San Andr�s Nuxi�o,Salina Cruz,231.160846766772
+"20080",San Agust�n Amatengo,Salina Cruz,176.661922239258
+"20084",San Agust�n Etla,Salina Cruz,198.325934505332
+"20082",San Agust�n Chayuco,Salina Cruz,280.112359513879
+"20086",San Agust�n Tlacotepec,Veracruz,265.462618258686
+"20083",San Agust�n de las Juntas,Salina Cruz,182.966720893828
+"20092",San Andr�s Ixtlahuaca,Salina Cruz,203.237433149792
+"20087",San Agust�n Yatareni,Salina Cruz,187.478632737226
+"20089",San Andr�s Dinicuiti,Veracruz,233.694320353038
+"20090",San Andr�s Huaxpaltepec,Salina Cruz,291.159594479538
+"20091",San Andr�s Huay�pam,Salina Cruz,189.229531420365
+"20095",San Andr�s Paxtl�n,Salina Cruz,141.769116917995
+"20100",San Andr�s Ya�,Salina Cruz,159.211702076478
+"20101",San Andr�s Zabache,Salina Cruz,183.797408874137
+"20102",San Andr�s Zautla,Salina Cruz,213.720856021057
+"20233",San Lucas Quiavin�,Salina Cruz,155.321973636974
+"20103",San Antonino Castillo Velasco,Salina Cruz,174.714503166022
+"20104",San Antonino el Alto,Salina Cruz,210.371511163553
+"20105",San Antonino Monte Verde,Veracruz,252.218109367596
+"20107",San Antonio de la Cal,Salina Cruz,185.326961973057
+"20108",San Antonio Huitepec,Salina Cruz,223.54327674705
+"20109",San Antonio Nanahuat�pam,Veracruz,159.501231921129
+"20110",San Antonio Sinicahua,Veracruz,273.024992899739
+"20111",San Antonio Tepetlapa,Salina Cruz,307.073377742858
+"20527",Santos Reyes P�palo,Veracruz,174.26587447188
+"20116",San Bartolom� Ayautla,Veracruz,139.550340414306
+"20114",San Baltazar Yatzachi el Bajo,Salina Cruz,158.797797789683
+"20172",San Juan Achiutla,Veracruz,250.651094107175
+"20115",San Bartolo Coyotepec,Salina Cruz,181.185283056034
+"20413",Santa Mar�a Huatulco,Salina Cruz,116.952408228512
+"20119",San Bartolom� Yucua�e,Veracruz,259.434235447381
+"20120",San Bartolom� Zoogocho,Salina Cruz,163.177799831227
+"20121",San Bartolo Soyaltepec,Veracruz,218.048535494979
+"20014",Ciudad Ixtepec,Salina Cruz,51.9036694911867
+"20015",Coatecas Altas,Salina Cruz,158.160113223154
+"20123",San Bernardo Mixtepec,Salina Cruz,198.074984164562
+"20122",San Bartolo Yautepec,Salina Cruz,82.9131197886431
+"20528",Santos Reyes Tepejillo,Veracruz,274.924501712837
+"20124",Heroica Villa de San Blas Atempa,Salina Cruz,21.9274150238749
+"20129",San Crist�bal Suchixtlahuaca,Veracruz,209.948183190397
+"20206",San Juan de los Cu�s,Veracruz,159.692169315093
+"20126",San Crist�bal Amatl�n,Salina Cruz,127.42497038715
+"20020",Constancia del Rosario,Veracruz,309.001516476102
+"20127",San Crist�bal Amoltepec,Veracruz,261.706814728949
+"20128",San Crist�bal Lachirioag,Salina Cruz,167.320464884887
+"20529",Santos Reyes Yucun�,Veracruz,253.132220193556
+"20131",San Dionisio Ocotepec,Salina Cruz,135.898743218185
+"20130",San Dionisio del Mar,Salina Cruz,52.6326510615291
+"20152",San Francisco Tlapancingo,Veracruz,295.093747478473
+"20153",San Gabriel Mixtepec,Salina Cruz,197.813723663053
+"20132",San Dionisio Ocotl�n,Salina Cruz,169.151838414668
+"20135",San Felipe Tejal�pam,Salina Cruz,206.965240887837
+"20136",San Felipe Usila,Veracruz,157.739873729971
+"20137",San Francisco Cahuacu�,Salina Cruz,243.738173396668
+"20139",San Francisco Chapulapa,Veracruz,157.163811069882
+"20142",San Francisco Huehuetl�n,Veracruz,139.78683346143
+"20140",San Francisco Chind�a,Veracruz,233.525163355915
+"20141",San Francisco del Mar,Salina Cruz,78.3789253439987
+"20160",San Jer�nimo Silacayoapilla,Veracruz,239.519066584997
+"20143",San Francisco Ixhuat�n,Salina Cruz,76.2615525789206
+"20144",San Francisco Jaltepetongo,Veracruz,238.037187795511
+"20145",San Francisco Lachigol�,Salina Cruz,176.737297911391
+"20531",Santo Tom�s Mazaltepec,Salina Cruz,212.408992492822
+"20146",San Francisco Logueche,Salina Cruz,128.201012649878
+"20147",San Francisco Nuxa�o,Veracruz,239.672068791489
+"20148",San Francisco Ozolotepec,Salina Cruz,107.479787725237
+"20150",San Francisco Telixtlahuaca,Veracruz,219.075441492274
+"20151",San Francisco Teopan,Veracruz,207.787833306621
+"20157",San Jacinto Amilpas,Salina Cruz,195.378406164904
+"20248",San Mateo del Mar,Salina Cruz,17.170611866461
+"20158",San Jacinto Tlacotepec,Salina Cruz,234.418400199985
+"20162",San Jer�nimo Taviche,Salina Cruz,158.075949753988
+"20164",San Jorge Nuchita,Veracruz,265.996302104736
+"20176",San Juan Bautista Coixtlahuaca,Veracruz,202.572580735918
+"20165",San Jos� Ayuquila,Veracruz,238.076227891908
+"20167",San Jos� del Pe�asco,Salina Cruz,138.84426239267
+"20530",Santo Tom�s Jalieza,Salina Cruz,171.915393674924
+"20187",San Juan Coatz�spam,Veracruz,141.121627575157
+"20171",San Jos� Tenango,Veracruz,128.109041407804
+"20188",San Juan Colorado,Salina Cruz,291.922845138218
+"20173",San Juan Atepec,Veracruz,195.766425818077
+"20174",�nimas Trujano,Salina Cruz,185.55374402242
+"20191",San Juan Chicomez�chil,Salina Cruz,185.997397708497
+"20196",San Juan Evangelista Analco,Salina Cruz,197.590975368233
+"20178",San Juan Bautista Guelache,Salina Cruz,204.222137430413
+"20197",San Juan Guelav�a,Salina Cruz,167.602136111616
+"20180",San Juan Bautista Lo de Soto,Salina Cruz,338.116155735417
+"20204",San Juan Lajarcia,Salina Cruz,85.6726288230748
+"20181",San Juan Bautista Suchitepec,Veracruz,207.453284164913
+"20480",Santiago Nundiche,Veracruz,264.755589420702
+"20182",San Juan Bautista Tlacoatzintepec,Veracruz,154.670859980175
+"20183",San Juan Bautista Tlachichilco,Veracruz,291.923138718176
+"20189",San Juan Comaltepec,Salina Cruz,151.831376187136
+"20192",San Juan Chilateca,Salina Cruz,173.341310892497
+"20193",San Juan del Estado,Salina Cruz,211.925562138788
+"20464",Santiago Ihuitl�n Plumas,Veracruz,201.455399350203
+"20194",San Juan del R�o,Salina Cruz,130.269739098628
+"20195",San Juan Diuxi,Veracruz,250.834501158342
+"20199",San Juan Ihualtepec,Veracruz,277.740865235224
+"20200",San Juan Juquila Mixes,Salina Cruz,107.610057389606
+"20201",San Juan Juquila Vijanos,Salina Cruz,173.793644643235
+"20202",San Juan Lachao,Salina Cruz,205.041602440775
+"20203",San Juan Lachigalla,Salina Cruz,150.49453859528
+"20210",San Juan �um�,Veracruz,260.636715237558
+"20208",San Juan Mixtepec,Veracruz,275.068599829558
+"20209",San Juan Mixtepec,Salina Cruz,119.353589989801
+"20566",San Mateo Yucutindoo,Salina Cruz,242.715996626696
+"20215",San Juan Sayultepec,Veracruz,229.317556287699
+"20218",San Juan Teita,Salina Cruz,258.398338526614
+"20284",San Miguel Tilqui�pam,Salina Cruz,160.516407807642
+"20216",San Juan Taba�,Salina Cruz,167.469035798895
+"20217",San Juan Tamazola,Salina Cruz,235.079464428892
+"20219",San Juan Teitipac,Salina Cruz,169.557035685726
+"20221",San Juan Teposcolula,Veracruz,224.112604850112
+"20222",San Juan Yae�,Salina Cruz,182.128864465468
+"20223",San Juan Yatzona,Salina Cruz,172.945407293504
+"20541",Tanetze de Zaragoza,Salina Cruz,178.202491180775
+"20498",Santiago Yaveo,Minatitlan,106.00701664667
+"20224",San Juan Yucuita,Veracruz,220.999535866613
+"20225",San Lorenzo,Salina Cruz,287.481883987096
+"20016",Coicoy�n de las Flores,Veracruz,311.132093192341
+"20226",San Lorenzo Albarradas,Salina Cruz,136.799537948808
+"20228",San Lorenzo Cuaunecuiltitla,Veracruz,136.716467464456
+"20229",San Lorenzo Texmel�can,Salina Cruz,215.958986242503
+"20231",San Lucas Camotl�n,Salina Cruz,100.076339031854
+"20232",San Lucas Ojitl�n,Veracruz,131.28449643497
+"20234",San Lucas Zoqui�pam,Veracruz,145.981416253178
+"20235",San Luis Amatl�n,Salina Cruz,140.306666647711
+"20236",San Marcial Ozolotepec,Salina Cruz,129.556086184857
+"20239",San Mart�n Huamel�lpam,Veracruz,253.363924286135
+"20240",San Mart�n Itunyoso,Veracruz,285.21598868945
+"20241",San Mart�n Lachil�,Salina Cruz,183.578583376775
+"20242",San Mart�n Peras,Veracruz,302.075669846135
+"20243",San Mart�n Tilcajete,Salina Cruz,177.546646657419
+"20244",San Mart�n Toxpalan,Veracruz,153.603340219163
+"20249",San Mateo Yoloxochitl�n,Veracruz,140.562868795923
+"20525",Santo Domingo Zanatepec,Salina Cruz,98.4027960888547
+"20526",Santos Reyes Nopala,Salina Cruz,212.898119026202
+"20245",San Mart�n Zacatepec,Veracruz,255.557766254385
+"20269",San Miguel el Grande,Salina Cruz,276.809952016091
+"20247",Capul�lpam de M�ndez,Salina Cruz,182.16062723067
+"20250",San Mateo Etlatongo,Veracruz,230.134343676457
+"20255",San Mateo Sindihui,Salina Cruz,249.53150658063
+"20252",San Mateo Pe�asco,Salina Cruz,267.671372096612
+"20257",San Melchor Betaza,Salina Cruz,156.670724982109
+"20258",San Miguel Achiutla,Veracruz,252.987425901623
+"20259",San Miguel Ahuehuetitl�n,Veracruz,286.61072060385
+"20260",San Miguel Alo�pam,Veracruz,204.585188766502
+"20268",San Miguel Ejutla,Salina Cruz,170.896375038496
+"20276",San Miguel Santa Flor,Veracruz,158.099196172641
+"20281",San Miguel Tecomatl�n,Veracruz,235.822867877481
+"20274",San Miguel Piedras,Salina Cruz,233.300085300342
+"20532",Santo Tom�s Ocotepec,Veracruz,289.342344030764
+"20280",Villa Talea de Castro,Salina Cruz,172.507981785722
+"20533",Santo Tom�s Tamazulapan,Salina Cruz,147.83737167498
+"20368",Santa Catarina Minas,Salina Cruz,165.93163583963
+"20282",San Miguel Tenango,Salina Cruz,37.8871702437469
+"20052",Magdalena Tequisistl�n,Salina Cruz,52.6312596511652
+"20283",San Miguel Tequixtepec,Veracruz,196.866191361919
+"20535",San Vicente Lachix�o,Salina Cruz,203.571612693308
+"20286",San Miguel Tlacotepec,Veracruz,277.908652656246
+"20285",San Miguel Tlacamama,Salina Cruz,312.280250018982
+"20288",San Miguel Yotao,Salina Cruz,179.493007836521
+"20289",San Nicol�s,Salina Cruz,167.653691499408
+"20290",San Nicol�s Hidalgo,Veracruz,263.459586048212
+"20292",San Pablo Cuatro Venados,Salina Cruz,201.69488846291
+"20380",Santa Cruz Papalutla,Salina Cruz,171.397252378376
+"20294",San Pablo Huitzo,Salina Cruz,218.744618757811
+"20043",Heroica Ciudad de Juchit�n de Zaragoza,Salina Cruz,37.2974186598142
+"20295",San Pablo Huixtepec,Salina Cruz,186.062149242868
+"20538",Sitio de Xitlapehua,Salina Cruz,144.701380040861
+"20296",San Pablo Macuiltianguis,Veracruz,190.239190702802
+"20297",San Pablo Tijaltepec,Salina Cruz,259.62741674617
+"20304",San Pedro Coxcaltepec C�ntaros,Veracruz,212.5545751868
+"20299",San Pablo Yaganiza,Salina Cruz,151.738607150136
+"20300",San Pedro Amuzgos,Salina Cruz,313.136473384979
+"20308",San Pedro Huilotepec,Salina Cruz,10.127805825922
+"20301",San Pedro Ap�stol,Salina Cruz,175.72503264688
+"20311",San Pedro Jaltepetongo,Veracruz,192.242771599673
+"20302",San Pedro Atoyac,Salina Cruz,298.469476617479
+"20303",San Pedro Cajonos,Salina Cruz,158.123205892488
+"20305",San Pedro Comitancillo,Salina Cruz,33.0554198598514
+"20321",San Pedro Nopala,Veracruz,216.539253486741
+"20332",San Pedro Topiltepec,Veracruz,232.456347314351
+"20307",San Pedro Huamelula,Salina Cruz,65.8666532348494
+"20312",San Pedro Jicay�n,Salina Cruz,305.556759781084
+"20313",San Pedro Jocotipac,Veracruz,187.744368061048
+"20314",San Pedro Juchatengo,Salina Cruz,204.783190260321
+"20079",Salina Cruz,Salina Cruz,3.62844521161433
+"20331",San Pedro Tida�,Veracruz,245.350179518538
+"20315",San Pedro M�rtir,Salina Cruz,173.050187931551
+"20316",San Pedro M�rtir Quiechapa,Salina Cruz,116.651331440997
+"20207",San Juan Mazatl�n,Salina Cruz,109.392314744688
+"20317",San Pedro M�rtir Yucuxaco,Veracruz,251.01199708764
+"20356",Santa Ana del Valle,Salina Cruz,164.243308321521
+"20319",San Pedro Mixtepec,Salina Cruz,108.107050104448
+"20320",San Pedro Molinos,Salina Cruz,271.504520012494
+"20322",San Pedro Ocopetatillo,Veracruz,139.272736445279
+"20323",San Pedro Ocotepec,Salina Cruz,112.31717995518
+"20325",San Pedro Quiatoni,Salina Cruz,111.158951110656
+"20326",San Pedro Sochi�pam,Veracruz,161.927503013369
+"20328",San Pedro Taviche,Salina Cruz,151.960969706583
+"20335",San Pedro Yaneri,Salina Cruz,187.548956622122
+"20336",San Pedro Y�lox,Veracruz,177.21467810744
+"20339",San Pedro y San Pablo Teposcolula,Veracruz,236.931009704899
+"20340",San Pedro y San Pablo Tequixtepec,Veracruz,206.594546831315
+"20341",San Pedro Yucunama,Veracruz,229.207583041112
+"20342",San Raymundo Jalpan,Salina Cruz,188.871553293422
+"20343",San Sebasti�n Abasolo,Salina Cruz,174.997217371896
+"20345",San Sebasti�n Ixcapa,Salina Cruz,317.648006558016
+"20346",San Sebasti�n Nicananduta,Veracruz,247.191552624131
+"20347",San Sebasti�n R�o Hondo,Salina Cruz,130.890980846304
+"20539",Soledad Etla,Salina Cruz,205.416437923781
+"20211",San Juan Ozolotepec,Salina Cruz,108.105521816559
+"20212",San Juan Petlapa,Minatitlan,161.845280363863
+"20213",San Juan Quiahije,Salina Cruz,231.161491101587
+"20348",San Sebasti�n Tecomaxtlahuaca,Veracruz,291.732719522891
+"20349",San Sebasti�n Teitipac,Salina Cruz,175.939220225568
+"20540",Villa de Tamazul�pam del Progreso,Veracruz,226.457324498442
+"20350",San Sebasti�n Tutla,Salina Cruz,185.429562091311
+"20352",San Sim�n Zahuatl�n,Veracruz,248.163991049489
+"20353",Santa Ana,Salina Cruz,164.634757667068
+"20354",Santa Ana Ateixtlahuaca,Veracruz,134.150609820681
+"20355",Santa Ana Cuauht�moc,Veracruz,151.368043240443
+"20358",Santa Ana Tlapacoyan,Salina Cruz,188.551892088109
+"20360",Santa Ana Zegache,Salina Cruz,179.561737595766
+"20361",Santa Catalina Quier�,Salina Cruz,112.813144371543
+"20362",Santa Catarina Cuixtla,Salina Cruz,155.478427962945
+"20363",Santa Catarina Ixtepeji,Salina Cruz,187.085052749616
+"20369",Santa Catarina Quian�,Salina Cruz,181.764365587315
+"20370",Santa Catarina Tayata,Veracruz,255.164880765284
+"20381",Santa Cruz Tacache de Mina,Veracruz,263.205258662064
+"20372",Santa Catarina Yosonot�,Salina Cruz,279.805236326949
+"20373",Santa Catarina Zapoquila,Veracruz,198.993877865133
+"20374",Santa Cruz Acatepec,Veracruz,139.893720778516
+"20293",San Pablo Etla,Salina Cruz,197.333779817231
+"20375",Santa Cruz Amilpas,Salina Cruz,186.108690011877
+"20376",Santa Cruz de Bravo,Veracruz,284.478239406045
+"20382",Santa Cruz Tacahua,Salina Cruz,255.40035294078
+"20383",Santa Cruz Tayata,Veracruz,252.453067440768
+"20384",Santa Cruz Xitla,Salina Cruz,159.135884254266
+"20386",Santa Cruz Zenzontepec,Salina Cruz,246.445643008973
+"20387",Santa Gertrudis,Salina Cruz,183.226628256598
+"20179",San Juan Bautista Jayacatl�n,Veracruz,207.514529604836
+"20388",Santa In�s del Monte,Salina Cruz,195.382729294167
+"20390",Santa Luc�a del Camino,Salina Cruz,187.604319512163
+"20408",Santa Mar�a del Rosario,Veracruz,257.74558425874
+"20391",Santa Luc�a Miahuatl�n,Salina Cruz,151.934857845751
+"20418",Santa Mar�a Jalapa del Marqu�s,Salina Cruz,48.4890267732184
+"20392",Santa Luc�a Monteverde,Salina Cruz,283.595705653534
+"20393",Santa Luc�a Ocotl�n,Salina Cruz,168.5615034692
+"20394",Santa Mar�a Alotepec,Salina Cruz,122.293117746511
+"20395",Santa Mar�a Apazco,Veracruz,201.022015448847
+"20396",Santa Mar�a la Asunci�n,Veracruz,141.214221326477
+"20397",Heroica Ciudad de Tlaxiaco,Veracruz,273.193127425688
+"20398",Ayoquezco de Aldama,Salina Cruz,189.358019166014
+"20399",Santa Mar�a Atzompa,Salina Cruz,197.610086924033
+"20400",Santa Mar�a Camotl�n,Veracruz,217.53836155679
+"20402",Santa Mar�a Cortijo,Salina Cruz,333.928586915232
+"20154",San Ildefonso Amatl�n,Salina Cruz,134.725527179429
+"20155",San Ildefonso Sola,Salina Cruz,193.409558627268
+"20156",San Ildefonso Villa Alta,Salina Cruz,166.812399404487
+"20403",Santa Mar�a Coyotepec,Salina Cruz,184.101629585567
+"20419",Santa Mar�a Jaltianguis,Salina Cruz,194.893840280793
+"20405",Villa de Chilapa de D�az,Veracruz,238.498469434001
+"20409",Santa Mar�a del Tule,Salina Cruz,180.380034027773
+"20264",San Miguel Chicahua,Veracruz,207.313374122935
+"20411",Santa Mar�a Guelac�,Salina Cruz,176.325408377125
+"20106",San Antonio Acutla,Veracruz,216.130347046972
+"20198",San Juan Guichicovi,Salina Cruz,98.6458564107222
+"20365",Santa Catarina Lachatao,Salina Cruz,178.243677226536
+"20002",Acatl�n de P�rez Figueroa,Veracruz,93.1983598531865
+"20006",Asunci�n Nochixtl�n,Veracruz,222.628976544131
+"20008",Asunci�n Tlacolulita,Salina Cruz,60.8989132634904
+"20009",Ayotzintepec,Veracruz,164.446800011691
+"20010",El Barrio de la Soledad,Salina Cruz,70.8001275034079
+"20055",Mariscala de Ju�rez,Veracruz,259.315223795772
+"20412",Santa Mar�a Guienagati,Salina Cruz,65.1295918879186
+"20414",Santa Mar�a Huazolotitl�n,Salina Cruz,291.578821338079
+"20415",Santa Mar�a Ipalapa,Salina Cruz,303.01162056706
+"20287",San Miguel Tulancingo,Veracruz,211.77233347747
+"20291",San Pablo Coatl�n,Salina Cruz,170.044924293725
+"20298",San Pablo Villa de Mitla,Salina Cruz,146.747049303961
+"20385",Santa Cruz Xoxocotl�n,Salina Cruz,189.99552369138
+"20416",Santa Mar�a Ixcatl�n,Veracruz,184.469073429017
+"20420",Santa Mar�a Lachix�o,Salina Cruz,206.494275893471
+"20023",Cuil�pam de Guerrero,Salina Cruz,194.557293957364
+"20306",San Pedro el Alto,Salina Cruz,137.072309412195
+"20310",San Pedro Ixtlahuaca,Salina Cruz,198.929611851774
+"20421",Santa Mar�a Mixtequilla,Salina Cruz,29.6702324438965
+"20309",San Pedro Ixcatl�n,Veracruz,123.36543524775
+"20324",San Pedro Pochutla,Salina Cruz,136.397433035939
+"20337",San Pedro y San Pablo Ayutla,Salina Cruz,137.508454090764
+"20351",San Sim�n Almolongas,Salina Cruz,165.221206825736
+"20425",Santa Mar�a P�palo,Veracruz,168.763993850783
+"20426",Santa Mar�a Pe�oles,Salina Cruz,218.620917511818
+"20427",Santa Mar�a Petapa,Salina Cruz,80.6172596712275
+"20428",Santa Mar�a Quiegolani,Salina Cruz,92.3451234062513
+"20432",Santa Mar�a Temaxcalapa,Salina Cruz,168.622241371374
+"20429",Santa Mar�a Sola,Salina Cruz,200.314958688854
+"20430",Santa Mar�a Tataltepec,Salina Cruz,257.656229018926
+"20431",Santa Mar�a Tecomavaca,Veracruz,171.530424174091
+"20021",Cosolapa,Veracruz,88.3923186397839
+"20175",San Juan Bautista Atatlahuca,Veracruz,190.538942978412
+"20270",San Miguel Huautla,Veracruz,192.46721881906
+"20433",Santa Mar�a Temaxcaltepec,Salina Cruz,211.861084664861
+"20436",Santa Mar�a Texcatitl�n,Veracruz,190.089302515753
+"20452",Santiago Ap�stol,Salina Cruz,177.334103101419
+"20442",Santa Mar�a Yalina,Salina Cruz,169.132228472752
+"20438",Santa Mar�a Tlalixtac,Veracruz,155.217959980919
+"20434",Santa Mar�a Teopoxco,Veracruz,143.913177481182
+"20444",Santa Mar�a Yolotepec,Salina Cruz,253.94786302836
+"20443",Santa Mar�a Yaves�a,Salina Cruz,172.627956193325
+"20445",Santa Mar�a Yosoy�a,Salina Cruz,266.551927700796
+"20448",Santa Mar�a Zaniza,Salina Cruz,236.567004243675
+"20449",Santa Mar�a Zoquitl�n,Salina Cruz,132.366405905602
+"20462",Santiago Huajolotitl�n,Veracruz,225.576172429018
+"20453",Santiago Astata,Salina Cruz,48.8121420222934
+"20454",Santiago Atitl�n,Salina Cruz,128.497496405387
+"20455",Santiago Ayuquililla,Veracruz,240.532288368094
+"20458",Santiago Comaltepec,Veracruz,177.494291886514
+"20461",Santiago del R�o,Veracruz,285.70286152452
+"20465",Santiago Ixcuintepec,Salina Cruz,93.5741394580938
+"20466",Santiago Ixtayutla,Salina Cruz,270.07694108856
+"20468",Santiago Jocotepec,Minatitlan,150.814755077762
+"20470",Santiago Lachiguiri,Salina Cruz,75.6592278284978
+"20471",Santiago Lalopa,Salina Cruz,177.804983244973
+"20472",Santiago Laollaga,Salina Cruz,50.9307213924774
+"20473",Santiago Laxopa,Salina Cruz,165.861486265615
+"20474",Santiago Llano Grande,Salina Cruz,328.967752249454
+"20475",Santiago Matatl�n,Salina Cruz,149.757689882996
+"20476",Santiago Miltepec,Veracruz,214.969357243359
+"20389",Santa In�s Yatzeche,Salina Cruz,180.854354750544
+"20478",Santiago Nacaltepec,Veracruz,203.014638123859
+"20479",Santiago Nejapilla,Veracruz,236.672846446409
+"20012",Candelaria Loxicha,Salina Cruz,145.17783780545
+"20028",Heroica Ciudad de Ejutla de Crespo,Salina Cruz,170.371349505794
+"20039",Heroica Ciudad de Huajuapan de Le�n,Veracruz,230.477913168302
+"20064",Nejapa de Madero,Salina Cruz,84.3611065529535
+"20066",Santiago Niltepec,Salina Cruz,76.1709985423487
+"20067",Oaxaca de Ju�rez,Salina Cruz,192.76189868834
+"20068",Ocotl�n de Morelos,Salina Cruz,173.522652406281
+"20073",Putla Villa de Guerrero,Salina Cruz,301.823999503129
+"20085",San Agust�n Loxicha,Salina Cruz,153.477858304973
+"20088",San Andr�s Cabecera Nueva,Salina Cruz,286.799781464344
+"20483",Santiago Suchilquitongo,Salina Cruz,217.158880118502
+"20486",Villa Tej�pam de la Uni�n,Veracruz,220.396119703257
+"20093",San Andr�s Lagunas,Veracruz,231.376402411223
+"20113",San Baltazar Loxicha,Salina Cruz,171.371289128089
+"20487",Santiago Tenango,Salina Cruz,228.522273273322
+"20488",Santiago Tepetlapa,Veracruz,205.188821705443
+"20496",Santiago Xiacu�,Salina Cruz,176.579611064325
+"20509",Santo Domingo de Morelos,Salina Cruz,157.894202695564
+"20557",Uni�n Hidalgo,Salina Cruz,53.6794414283726
+"20560",Villa D�az Ordaz,Salina Cruz,159.953644207331
+"20038",Villa Hidalgo Yal�lag,Salina Cruz,151.967898901264
+"20238",Heroico San Mart�n de los Cansecos,Salina Cruz,171.763631499432
+"21180",Tlahuapan,Veracruz,258.361289700004
+"21080",Atlequizayan,Veracruz,180.820273651647
+"21087",Jolalpan,Veracruz,309.57693874185
+"21088",Jonotla,Veracruz,175.532963584357
+"21081",Ixcamilpa de Guerrero,Veracruz,301.180558504452
+"21083",Ixtacamaxtitl�n,Veracruz,187.162727353367
+"21197",Xicotepec,Tampico,209.301485767186
+"21193",Tzicatlacoyan,Veracruz,205.367433899032
+"21192",Tuzamapan de Galeana,Veracruz,177.434939128802
+"21215",Zongozotla,Veracruz,191.137828744809
+"21191",Tulcingo,Veracruz,274.760122742717
+"21216",Zoquiapan,Veracruz,176.418062323122
+"21199",Xiutetelco,Veracruz,141.182654049528
+"21198",Xicotl�n,Veracruz,287.587262620037
+"21178",Tlacuilotepec,Tampico,204.05103724077
+"21105",Ocotepec,Veracruz,166.546633856582
+"21132",San Mart�n Texmelucan,Veracruz,241.441979491486
+"21143",San Salvador el Verde,Veracruz,255.357577749334
+"21176",Tilapa,Veracruz,261.90096571805
+"21174",Teziutl�n,Veracruz,148.105191979806
+"21171",Tepeyahualco de Cuauht�moc,Veracruz,187.633538928542
+"21103",Nicol�s Bravo,Veracruz,141.804256272556
+"21102",Nealtican,Veracruz,243.914596679637
+"21142",San Salvador el Seco,Veracruz,155.811593006098
+"21101",Nauzontla,Veracruz,174.530173620563
+"21100",Naupan,Tampico,219.64669339155
+"21099",Ca�ada Morelos,Veracruz,145.822819340893
+"21098",Molcaxac,Veracruz,192.131022732035
+"21001",Acajete,Veracruz,190.337148062821
+"21182",Tlanepantla,Veracruz,188.304851956901
+"21201",Xochiltepec,Veracruz,239.745296989082
+"21110",Palmar de Bravo,Veracruz,153.057184559155
+"21109",Pahuatl�n,Tampico,214.805104392813
+"21067",Guadalupe Victoria,Veracruz,131.70621137425
+"21147",Santa In�s Ahuatempan,Veracruz,220.381410874634
+"21204",Yaon�huac,Veracruz,158.799878002813
+"21108",Oriental,Veracruz,153.083445876051
+"21066",Guadalupe,Veracruz,248.166539489406
+"21167",Tepetzintla,Veracruz,198.599603347653
+"21166",Tepeojuma,Veracruz,247.730896149498
+"21065",General Felipe �ngeles,Veracruz,162.644831137418
+"21181",Tlaltenango,Veracruz,232.443136301014
+"21064",Francisco Z. Mena,Tampico,166.8590103734
+"21148",Santa Isabel Cholula,Veracruz,238.297164416365
+"21063",Esperanza,Veracruz,135.00444402649
+"21217",Zoquitl�n,Veracruz,127.433411236243
+"21207",Zacapoaxtla,Veracruz,168.349608309978
+"21214",Zinacatepec,Veracruz,150.052846313146
+"21059",Chinantla,Veracruz,250.393030228946
+"21058",Chilchotla,Veracruz,113.766515656269
+"21057",Honey,Tampico,220.043374836737
+"21056",Chila de la Sal,Veracruz,273.027522130273
+"21107",Olintla,Veracruz,190.35103145192
+"21106",Ocoyucan,Veracruz,231.964750094317
+"21055",Chila,Veracruz,229.760795438695
+"21200",Xochiapulco,Veracruz,174.290596466423
+"21051",Chietla,Veracruz,273.536857032993
+"21050",Chichiquila,Veracruz,98.5148644502695
+"21096",Mazapiltepec de Ju�rez,Veracruz,164.031091030774
+"21095",La Magdalena Tlatlauquitepec,Veracruz,213.482552109206
+"21094",Libres,Veracruz,164.830712044263
+"21093",Lafragua,Veracruz,122.334488052526
+"21092",Juan N. M�ndez,Veracruz,184.727141077865
+"21091",Juan Galindo,Tampico,221.073284876595
+"21208",Zacatl�n,Veracruz,213.271269499737
+"21090",Juan C. Bonilla,Veracruz,232.865915850819
+"21037",Coyotepec,Veracruz,197.901909901239
+"21035",Coxcatl�n,Veracruz,148.080271832941
+"21034",Coronango,Veracruz,227.146806500424
+"21033",Cohuecan,Veracruz,276.811163729478
+"21032",Cohetzala,Veracruz,301.538388365043
+"21031",Coatzingo,Veracruz,225.086653026312
+"21030",Coatepec,Veracruz,192.472541001992
+"21029",Caxhuacan,Veracruz,182.255535077635
+"21028",Camocuautla,Veracruz,193.190347164274
+"21020",Atoyatempan,Veracruz,191.985733459855
+"21077",Hueytlalpan,Veracruz,187.546657568304
+"21074",Huejotzingo,Veracruz,243.555911805886
+"21022",Atzitzihuac�n,Veracruz,263.837718541201
+"21025",Ayotoxco de Guerrero,Veracruz,165.73998680839
+"21177",Tlacotepec de Benito Ju�rez,Veracruz,168.664972084212
+"21075",Hueyapan,Veracruz,155.186991563921
+"21078",Huitzilan de Serd�n,Veracruz,185.098560201276
+"21079",Huitziltepec,Veracruz,187.996282344783
+"21187",Tlaxco,Tampico,202.04909823273
+"21188",Tochimilco,Veracruz,262.709646587432
+"21189",Tochtepec,Veracruz,182.399937903161
+"21190",Totoltepec de Guerrero,Veracruz,206.896199889909
+"21194",Venustiano Carranza,Tampico,190.061056298291
+"21184",Tlapacoya,Veracruz,206.301914234881
+"21185",Tlapanal�,Veracruz,259.302792007218
+"21082",Ixcaquixtla,Veracruz,196.031165186977
+"21085",Iz�car de Matamoros,Veracruz,255.77763292474
+"21104",Nopalucan,Veracruz,178.785639403507
+"21122",San Felipe Teotlalcingo,Veracruz,251.618612714063
+"21123",San Felipe Tepatl�n,Veracruz,200.619564992704
+"21012",Aljojuca,Veracruz,145.998961242979
+"21013",Altepexi,Veracruz,154.464667329705
+"21007",Ahuatl�n,Veracruz,236.7815960127
+"21011",Albino Zertuche,Veracruz,286.740339940276
+"21018",Atexcal,Veracruz,187.783822590017
+"21054",Chignautla,Veracruz,149.12241368017
+"21127",San Jer�nimo Xayacatl�n,Veracruz,218.794029111008
+"21129",San Jos� Miahuatl�n,Veracruz,162.599979463968
+"21130",San Juan Atenco,Veracruz,150.208817580859
+"21213",Zihuateutla,Tampico,212.432610182805
+"21124",San Gabriel Chilac,Veracruz,164.066775554637
+"21169",Tepexi de Rodr�guez,Veracruz,205.436954156504
+"21159",Teopantl�n,Veracruz,228.978075547466
+"21156",Tehuac�n,Veracruz,160.628673007871
+"21155",Tecomatl�n,Veracruz,262.845419440711
+"21154",Tecamachalco,Veracruz,172.390226120238
+"21172",Tetela de Ocampo,Veracruz,186.459857447149
+"21179",Tlachichuca,Veracruz,128.409690688951
+"21153",Tecali de Herrera,Veracruz,196.23125465797
+"21151",Santo Tom�s Hueyotlipan,Veracruz,185.557661270735
+"21121",San Diego la Mesa Tochimiltzingo,Veracruz,236.821937805529
+"21202",Xochitl�n de Vicente Su�rez,Veracruz,179.267119875938
+"21203",Xochitl�n Todos Santos,Veracruz,181.985141348794
+"21073",Huehuetl�n el Chico,Veracruz,288.544549947504
+"21097",Mixtla,Veracruz,187.88834702774
+"21036",Coyomeapan,Veracruz,134.263502915572
+"21044",Cuyoaco,Veracruz,157.491970899948
+"21060",Domingo Arenas,Veracruz,242.865782201918
+"21061",Eloxochitl�n,Veracruz,113.481659608759
+"21062",Epatl�n,Veracruz,244.9842001094
+"21068",Hermenegildo Galeana,Veracruz,195.901582035885
+"21072",Huehuetla,Veracruz,185.070851084191
+"21160",Teotlalco,Veracruz,296.97380107928
+"21161",Tepanco de L�pez,Veracruz,164.85719599224
+"21024",Axutla,Veracruz,263.568578576959
+"21186",Tlatlauquitepec,Veracruz,160.030225308196
+"21170",Tepeyahualco,Veracruz,143.131458207596
+"21196",Xayacatl�n de Bravo,Veracruz,216.725042712593
+"21117",Rafael Lara Grajales,Veracruz,177.066771560095
+"21017",Atempan,Veracruz,153.047841233135
+"21019",Atlixco,Veracruz,246.353212065898
+"21173",Teteles de �vila Castillo,Veracruz,155.966247093574
+"21175",Tianguismanalco,Veracruz,247.833676788754
+"21052",Chigmecatitl�n,Veracruz,211.859459301
+"21069",Huaquechula,Veracruz,255.512159039054
+"21168",Tepexco,Veracruz,272.505228379802
+"21157",Tehuitzingo,Veracruz,247.29932601091
+"21162",Tepango de Rodr�guez,Veracruz,194.95290839992
+"21209",Zapotitl�n,Veracruz,178.525813610222
+"21118",Los Reyes de Ju�rez,Veracruz,179.848358496436
+"21119",San Andr�s Cholula,Veracruz,227.733167856313
+"21120",San Antonio Ca�ada,Veracruz,143.170348861151
+"21125",San Gregorio Atzompa,Veracruz,233.730856702397
+"21126",San Jer�nimo Tecuanipan,Veracruz,238.535565493695
+"21128",San Jos� Chiapa,Veracruz,167.84484407923
+"21158",Tenampulco,Veracruz,172.258603744058
+"21053",Chignahuapan,Veracruz,221.038899415251
+"21002",Acateno,Veracruz,152.811947722295
+"21003",Acatl�n,Veracruz,237.929340544871
+"21004",Acatzingo,Veracruz,172.758775018726
+"21005",Acteopan,Veracruz,272.477679088055
+"21006",Ahuacatl�n,Veracruz,203.663331128132
+"21008",Ahuazotepec,Veracruz,230.447167515187
+"21133",San Mart�n Totoltepec,Veracruz,241.620441506292
+"21134",San Mat�as Tlalancaleca,Veracruz,249.604638193748
+"21135",San Miguel Ixitl�n,Veracruz,217.080153786674
+"21137",San Nicol�s Buenos Aires,Veracruz,143.479555697351
+"21138",San Nicol�s de los Ranchos,Veracruz,256.368635326158
+"21139",San Pablo Anicano,Veracruz,241.830985531698
+"21140",San Pedro Cholula,Veracruz,232.907076675385
+"21141",San Pedro Yeloixtlahuaca,Veracruz,238.999787172105
+"21205",Yehualtepec,Veracruz,169.578921837471
+"21023",Atzitzintla,Veracruz,126.68617723581
+"21116",Quimixtl�n,Veracruz,103.224604107218
+"21115",Quecholac,Veracruz,160.4279155384
+"21114",Puebla,Veracruz,216.017016602248
+"21144",San Salvador Huixcolotla,Veracruz,175.143692385353
+"21145",San Sebasti�n Tlacotepec,Veracruz,116.719380340656
+"21146",Santa Catarina Tlaltempan,Veracruz,214.942740904806
+"21149",Santiago Miahuatl�n,Veracruz,153.65368127952
+"21150",Huehuetl�n el Grande,Veracruz,218.662367740196
+"21010",Ajalpan,Veracruz,135.516236504096
+"21014",Amixtl�n,Veracruz,198.898646292466
+"21015",Amozoc,Veracruz,202.880749782345
+"21016",Aquixtla,Veracruz,198.995361130916
+"21021",Atzala,Veracruz,263.862513441435
+"21026",Calpan,Veracruz,246.675167251123
+"21027",Caltepec,Veracruz,184.621470656347
+"21165",Tepemaxalco,Veracruz,268.117439292783
+"21152",Soltepec,Veracruz,169.873835378395
+"21206",Zacapala,Veracruz,213.536159619006
+"21211",Zaragoza,Veracruz,162.407020320551
+"21212",Zautla,Veracruz,172.356456989267
+"21163",Tepatlaxco de Hidalgo,Veracruz,196.812113600315
+"21049",Chiconcuautla,Veracruz,215.922148568567
+"21048",Chiautzingo,Veracruz,250.29762169716
+"21047",Chiautla,Veracruz,279.545143244164
+"21195",Vicente Guerrero,Veracruz,133.067051659447
+"21164",Tepeaca,Veracruz,184.568071220029
+"21046",Chapulco,Veracruz,147.494050397859
+"21210",Zapotitl�n de M�ndez,Veracruz,186.230912704001
+"21136",San Miguel Xoxtla,Veracruz,228.574014509052
+"21045",Chalchicomula de Sesma,Veracruz,138.634957356821
+"21043",Cuetzalan del Progreso,Veracruz,170.208669129304
+"21084",Ixtepec,Veracruz,183.533634984972
+"21086",Jalpan,Tampico,194.928484000014
+"21042",Cuayuca de Andrade,Veracruz,232.201220651183
+"21113",Piaxtla,Veracruz,255.545996935511
+"21131",San Juan Atzompa,Veracruz,206.041598868253
+"21089",Jopala,Veracruz,205.283654598011
+"21041",Cuautlancingo,Veracruz,223.486924414933
+"21040",Cuautinch�n,Veracruz,202.91862071747
+"21039",Cuautempan,Veracruz,191.15123938284
+"21038",Cuapiaxtla de Madero,Veracruz,180.870389255084
+"21112",Petlalcingo,Veracruz,225.935037665266
+"21009",Ahuehuetitla,Veracruz,242.072389532311
+"21076",Hueytamalco,Veracruz,153.923195585511
+"21183",Tlaola,Veracruz,214.85363140827
+"21071",Huauchinango,Tampico,227.83994424981
+"21070",Huatlatlauca,Veracruz,211.619070365474
+"21111",Pantepec,Tampico,183.997227518559
+"22002",Pinal de Amoles,Tampico,214.649403938746
+"22010",Landa de Matamoros,Tampico,173.406358006602
+"22006",Corregidora,Tampico,328.694035865759
+"22003",Arroyo Seco,Tampico,203.578906814793
+"22011",El Marqu�s,Tampico,299.900328650141
+"22012",Pedro Escobedo,Tampico,307.436373357154
+"22015",San Joaqu�n,Tampico,219.103009106512
+"22016",San Juan del R�o,Tampico,301.446936525801
+"22017",Tequisquiapan,Tampico,284.236972515353
+"22018",Tolim�n,Tampico,257.955840333778
+"22007",Ezequiel Montes,Tampico,270.373050153772
+"22001",Amealco de Bonfil,Tampico,323.735402556626
+"22014",Quer�taro,Tampico,314.58901723059
+"22005",Col�n,Tampico,282.245599279947
+"22004",Cadereyta de Montes,Tampico,243.557776256415
+"22013",Pe�amiller,Tampico,238.002526529941
+"22008",Huimilpan,Tampico,323.676901507383
+"22009",Jalpan de Serra,Tampico,177.903341487974
+"23001",Cozumel,San Miguel De Cozumel,8.50591587993869
+"23003",Isla Mujeres,Puerto Morelos,58.1259586150979
+"23002",Felipe Carrillo Puerto,Punta Venado,138.50518432796
+"23005",Benito Ju�rez,Puerto Morelos,25.9661928762804
+"23004",Oth�n P. Blanco,Campeche,264.572932481962
+"23011",Puerto Morelos,Puerto Morelos,27.4237628037088
+"23008",Solidaridad,Punta Venado,27.8659760540553
+"23010",Bacalar,Punta Venado,229.062893717594
+"23007",L�zaro C�rdenas,Puerto Morelos,56.8428047878168
+"23006",Jos� Mar�a Morelos,Campeche,183.273732846462
+"23009",Tulum,Punta Venado,62.6856362430408
+"24050",Villa de Reyes,Tampico,324.09311878662
+"24052",Villa Ju�rez,Tampico,240.379043054922
+"24053",Axtla de Terrazas,Tampico,135.666443057195
+"24054",Xilitla,Tampico,151.058762539343
+"24055",Zaragoza,Tampico,290.856295399136
+"24048",Villa de la Paz,Altamira,325.321927149205
+"24015",Charcas,Altamira,345.492237435974
+"24013",Ciudad Valles,Tampico,123.996521060916
+"24009",Cerro de San Pedro,Tampico,300.204741859072
+"24043",Tierra Nueva,Tampico,278.567638311042
+"24042",Tanqui�n de Escobedo,Tampico,106.548468507014
+"24012",Tancanhuitz,Tampico,130.18750564827
+"24011",Ciudad Fern�ndez,Tampico,242.959914032595
+"24010",Ciudad del Ma�z,Tampico,192.248335982737
+"24008",Cerritos,Tampico,249.633465652065
+"24007",Cedral,Altamira,330.490683342431
+"24035",Soledad de Graciano S�nchez,Tampico,308.123476554955
+"24041",Tanlaj�s,Tampico,113.181922862032
+"24040",Tamu�n,Tampico,90.6323846232173
+"24039",Tampamol�n Corona,Tampico,118.75283584116
+"24038",Tampac�n,Tampico,126.840834706714
+"24037",Tamazunchale,Tampico,143.819693156369
+"24036",Tamasopo,Tampico,156.890622716719
+"24006",Catorce,Altamira,352.868260195697
+"24028",San Luis Potos�,Tampico,320.594599636044
+"24031",Santa Catarina,Tampico,173.609733011248
+"24030",San Nicol�s Tolentino,Tampico,267.249033443318
+"24029",San Mart�n Chalchicuautla,Tampico,119.3411284797
+"24026",San Antonio,Tampico,119.90029006452
+"24005",C�rdenas,Tampico,188.368820295268
+"24024",Rioverde,Tampico,225.487853349339
+"24023",Ray�n,Tampico,185.855837836869
+"24022",Moctezuma,Altamira,342.567238713771
+"24021",Mexquitic de Carmona,Tampico,339.195337624034
+"24017",Guadalc�zar,Altamira,255.703080214153
+"24016",Ebano,Tampico,66.7776737012024
+"24014",Coxcatl�n,Tampico,132.561557724021
+"24033",Santo Domingo,Altamira,404.574052559124
+"24001",Ahualulco del Sonido 13,Tampico,349.842777990154
+"24057",Matlapa,Tampico,140.471145831511
+"24051",Villa Hidalgo,Altamira,290.90233680396
+"24058",El Naranjo,Altamira,155.994227089782
+"24032",Santa Mar�a del R�o,Tampico,281.953276947887
+"24027",San Ciro de Acosta,Tampico,221.330425185292
+"24025",Salinas,Altamira,390.040419496389
+"24056",Villa de Arista,Altamira,304.462981044432
+"24047",Villa de Guadalupe,Altamira,305.177281098064
+"24059",Villa de Pozos,Tampico,305.436164843252
+"24034",San Vicente Tancuayalab,Tampico,88.4946285304194
+"24002",Alaquines,Tampico,181.25594660298
+"24003",Aquism�n,Tampico,139.722637325317
+"24004",Armadillo de los Infante,Tampico,285.723962858233
+"24046",Villa de Arriaga,Tampico,352.600003117572
+"24018",Huehuetl�n,Tampico,138.437606274793
+"24019",Lagunillas,Tampico,192.003003916756
+"24020",Matehuala,Altamira,302.915498588034
+"24044",Vanegas,Altamira,361.548871389567
+"24045",Venado,Altamira,336.97830272777
+"24049",Villa de Ramos,Altamira,420.710823445101
+"25010",El Fuerte,Topolobampo,82.9922701323251
+"25008",Elota,Mazatlan,102.997917849529
+"25016",San Ignacio,Mazatlan,83.6804326828966
+"25018",Navolato,Topolobampo,163.291894454898
+"25003",Badiraguato,Topolobampo,167.830088148517
+"25014",Rosario,Mazatlan,64.6049672650925
+"25001",Ahome,Topolobampo,38.3359288629548
+"25002",Angostura,Topolobampo,105.816151690375
+"25020",Juan Jos� R�os,Topolobampo,23.4021945451147
+"25019",Eldorado,Mazatlan,162.743876991079
+"25009",Escuinapa,Mazatlan,91.63562884428
+"25004",Concordia,Mazatlan,49.5005936075478
+"25005",Cosal�,Mazatlan,147.177358151865
+"25012",Mazatl�n,Mazatlan,31.7707234343234
+"25007",Choix,Topolobampo,143.384200350525
+"25013",Mocorito,Topolobampo,132.141298954369
+"25015",Salvador Alvarado,Topolobampo,101.607756050537
+"25006",Culiac�n,Mazatlan,184.768853963997
+"25017",Sinaloa,Topolobampo,104.402820797232
+"25011",Guasave,Topolobampo,52.7895904684788
+"26066",Ures,Guaymas,168.103085974611
+"26038",Moctezuma,Guaymas,232.123408474331
+"26033",Huatabampo,Topolobampo,120.949371878593
+"26056",San Miguel de Horcasitas,Guaymas,171.77039247304
+"26031",Huachinera,Guaymas,312.756021708357
+"26032",Hu�sabas,Guaymas,272.891909816166
+"26070",General Plutarco El�as Calles,Guaymas,463.438326607054
+"26064",Trincheras,Guaymas,273.268106089089
+"26062",Suaqui Grande,Guaymas,114.05213802611
+"26052",Sahuaripa,Guaymas,223.923507623717
+"26051",Rosario,Guaymas,157.782801319061
+"26037",Mazat�n,Guaymas,134.79464092842
+"26021",La Colorada,Guaymas,103.721534815176
+"26041",Nacozari de Garc�a,Guaymas,317.322670281479
+"26043",Nogales,Guaymas,363.913325550258
+"26034",Hu�pac,Guaymas,232.593396173587
+"26016",Benjam�n Hill,Guaymas,251.417496201385
+"26014",Bavi�cora,Guaymas,204.663066910501
+"26015",Bavispe,Guaymas,352.268260729476
+"26069",Y�cora,Guaymas,199.59463894187
+"26009",Bacanora,Guaymas,184.972327450009
+"26029",Guaymas,Guaymas,38.0198564020952
+"26002",Agua Prieta,Guaymas,390.681911974676
+"26057",San Pedro de la Cueva,Guaymas,192.88131478156
+"26055",San Luis R�o Colorado,Santa Rosalia,556.356476266465
+"26024",Divisaderos,Guaymas,240.953366907612
+"26023",Cumpas,Guaymas,261.630904018728
+"26001",Aconchi,Guaymas,219.055833835749
+"26003",�lamos,Topolobampo,161.825495677785
+"26030",Hermosillo,Guaymas,134.286451694556
+"26022",Cucurpe,Guaymas,277.921496063205
+"26025",Empalme,Guaymas,26.4269797514323
+"26027",Fronteras,Guaymas,347.519561380479
+"26005",Arivechi,Guaymas,211.370891866781
+"26006",Arizpe,Guaymas,285.365504815232
+"26035",Imuris,Guaymas,325.26719634783
+"26068",Villa Pesqueira,Guaymas,159.351726923299
+"26046",Oquitoa,Guaymas,323.383305250356
+"26026",Etchojoa,Guaymas,157.210057815732
+"26049",Quiriego,Guaymas,157.499900550512
+"26071",Benito Ju�rez,Guaymas,138.338420342143
+"26004",Altar,Guaymas,374.215552961314
+"26063",Tepache,Guaymas,219.406964163868
+"26028",Granados,Guaymas,257.483687762345
+"26048",Puerto Pe�asco,Guaymas,461.727736416834
+"26017",Caborca,Guaymas,358.754646165306
+"26012",B�cum,Guaymas,77.0730838930439
+"26044",�navas,Guaymas,152.170321698429
+"26036",Magdalena,Guaymas,312.146663149623
+"26013",Ban�michi,Guaymas,245.804249560967
+"26010",Bacerac,Guaymas,334.718411296464
+"26050",Ray�n,Guaymas,206.790421501923
+"26072",San Ignacio R�o Muerto,Guaymas,84.0048545983337
+"26061",Soyopa,Guaymas,160.419229824953
+"26011",Bacoachi,Guaymas,318.452370277264
+"26018",Cajeme,Guaymas,102.351169777492
+"26047",Pitiquito,Guaymas,253.061570540625
+"26019",Cananea,Guaymas,346.841673920721
+"26020",Carb�,Guaymas,200.404368533239
+"26053",San Felipe de Jes�s,Guaymas,224.635381353077
+"26042",Navojoa,Topolobampo,167.141714926238
+"26008",Bacad�huachi,Guaymas,278.413934454248
+"26060",S�ric,Guaymas,376.615872857116
+"26039",Naco,Guaymas,378.801276217167
+"26059",Santa Cruz,Guaymas,364.803255361211
+"26040",N�cori Chico,Guaymas,277.33627364493
+"26067",Villa Hidalgo,Guaymas,299.535220069118
+"26065",Tubutama,Guaymas,336.361138974898
+"26007",Atil,Guaymas,327.103735116899
+"26045",Opodepe,Guaymas,234.342979968158
+"26054",San Javier,Guaymas,137.134182974599
+"26058",Santa Ana,Guaymas,281.312018476239
+"27006",Cunduac�n,Dos Bocas Terminal,39.4898231810096
+"27001",Balanc�n,Ciudad Del Carmen,108.896831238432
+"27016",Teapa,Dos Bocas Terminal,93.9262932940778
+"27015",Tacotalpa,Frontera,111.592706929394
+"27014",Para�so,Dos Bocas Terminal,6.00066760768639
+"27012",Macuspana,Frontera,78.8416100626827
+"27002",C�rdenas,Dos Bocas Terminal,53.9886358379665
+"27003",Centla,Frontera,20.1480481430921
+"27004",Centro,Dos Bocas Terminal,60.2174785145875
+"27005",Comalcalco,Dos Bocas Terminal,20.5777962875252
+"27007",Emiliano Zapata,Ciudad Del Carmen,104.722672691022
+"27008",Huimanguillo,Coatzacoalcos,83.9864071935495
+"27009",Jalapa,Frontera,86.4254154142135
+"27010",Jalpa de M�ndez,Dos Bocas Terminal,28.1146474793362
+"27011",Jonuta,Ciudad Del Carmen,67.9756314152625
+"27013",Nacajuca,Dos Bocas Terminal,39.2610760852622
+"27017",Tenosique,Ciudad Del Carmen,146.731115024493
+"28003",Altamira,Altamira,24.784490064571
+"28041",Victoria,Altamira,190.414395967317
+"28010",Cruillas,Altamira,245.10276743004
+"28024",Mier,Altamira,458.253685127975
+"28015",Gustavo D�az Ordaz,Altamira,412.509543382642
+"28025",Miguel Alem�n,Altamira,433.889630928182
+"28040",Valle Hermoso,Altamira,356.344641931492
+"28023",M�ndez,Altamira,309.413489461994
+"28031",Palmillas,Altamira,196.474298616274
+"28039",Tula,Altamira,204.250738022902
+"28038",Tampico,Tampico,7.73064130636922
+"28037",Soto la Marina,Altamira,145.212534489847
+"28007",Camargo,Altamira,422.448856512357
+"28005",Burgos,Altamira,289.257577087883
+"28032",Reynosa,Altamira,372.284282826577
+"28033",R�o Bravo,Altamira,361.677715419003
+"28029",Ocampo,Altamira,157.455220025619
+"28030",Padilla,Altamira,198.614711637333
+"28034",San Carlos,Altamira,248.815649436085
+"28035",San Fernando,Altamira,266.868038045195
+"28022",Matamoros,Altamira,347.989101041204
+"28036",San Nicol�s,Altamira,255.811371280107
+"28028",Nuevo Morelos,Altamira,139.353873776467
+"28021",El Mante,Altamira,101.600988802607
+"28011",G�mez Far�as,Altamira,148.246992602938
+"28012",Gonz�lez,Altamira,79.8071479011149
+"28027",Nuevo Laredo,Altamira,582.848460855019
+"28013",G��mez,Altamira,200.353049592432
+"28004",Antiguo Morelos,Altamira,126.813430787702
+"28006",Bustamante,Altamira,227.570913398914
+"28016",Hidalgo,Altamira,245.869613915234
+"28019",Llera,Altamira,135.31708585299
+"28017",Jaumave,Altamira,194.436599375634
+"28020",Mainero,Altamira,291.503659242793
+"28008",Casas,Altamira,140.864362037977
+"28043",Xicot�ncatl,Altamira,125.242756374048
+"28042",Villagr�n,Altamira,276.955290379934
+"28014",Guerrero,Altamira,516.750499316681
+"28009",Ciudad Madero,Tampico,8.00153620906908
+"28026",Miquihuana,Altamira,233.865111847076
+"28001",Abasolo,Altamira,187.739541881576
+"28002",Aldama,Altamira,60.5184418315427
+"28018",Jim�nez,Altamira,208.587680175639
+"29019",Tepetitla de Lardiz�bal,Veracruz,236.303922944869
+"29045",Benito Ju�rez,Veracruz,243.039903563298
+"29047",L�zaro C�rdenas,Veracruz,198.598413231081
+"29033",Tlaxcala,Veracruz,221.457789867579
+"29059",Santa Cruz Quilehtla,Veracruz,217.819933256033
+"29004",Atltzayanca,Veracruz,175.99555324881
+"29054",San Lorenzo Axocomanitla,Veracruz,223.757543213694
+"29042",Xicohtzinco,Veracruz,221.701134034684
+"29044",Zacatelco,Veracruz,223.696537052192
+"29053",San Juan Huactzinco,Veracruz,223.017880134197
+"29008",Cuapiaxtla,Veracruz,172.095401501064
+"29029",Tepeyanco,Veracruz,220.347570559076
+"29046",Emiliano Zapata,Veracruz,192.570693466449
+"29025",San Pablo del Monte,Veracruz,211.174829937093
+"29058",Santa Catarina Ayometla,Veracruz,219.072769473377
+"29014",Hueyotlipan,Veracruz,234.279974420106
+"29028",Teolocholco,Veracruz,208.523754442148
+"29040",Xaltocan,Veracruz,222.809238760924
+"29060",Santa Isabel Xiloxoxtla,Veracruz,218.101494920302
+"29015",Ixtacuixtla de Mariano Matamoros,Veracruz,237.135805027633
+"29057",Santa Apolonia Teacalco,Veracruz,229.296003722975
+"29056",Santa Ana Nopalucan,Veracruz,231.532370372608
+"29051",San Jer�nimo Zacualpan,Veracruz,224.117244990327
+"29041",Papalotla de Xicoht�ncatl,Veracruz,217.005833733928
+"29038",Tzompantepec,Veracruz,206.131359527888
+"29023",Nat�vitas,Veracruz,231.224628653016
+"29020",Sanct�rum de L�zaro C�rdenas,Veracruz,246.431560531331
+"29017",Mazatecochco de Jos� Mar�a Morelos,Veracruz,213.596643347044
+"29022",Acuamanala de Miguel Hidalgo,Veracruz,214.235982860009
+"29001",Amaxac de Guerrero,Veracruz,216.132487592665
+"29006",Calpulalpan,Veracruz,261.081276541683
+"29016",Ixtenco,Veracruz,187.062095745677
+"29049",San Dami�n Tex�loc,Veracruz,227.840118611484
+"29043",Yauhquemehcan,Veracruz,216.026403073001
+"29013",Huamantla,Veracruz,190.039755524631
+"29002",Apetatitl�n de Antonio Carvajal,Veracruz,217.330205918676
+"29005",Apizaco,Veracruz,210.986677830821
+"29018",Contla de Juan Cuamatzi,Veracruz,210.67797274498
+"29003",Atlangatepec,Veracruz,218.697852699254
+"29011",Mu�oz de Domingo Arenas,Veracruz,223.241286667787
+"29009",Cuaxomulco,Veracruz,206.490193457532
+"29010",Chiautempan,Veracruz,210.252621107114
+"29007",El Carmen Tequexquitla,Veracruz,162.68707966224
+"29021",Nanacamilpa de Mariano Arista,Veracruz,256.497479915484
+"29012",Espa�ita,Veracruz,243.577209527268
+"29031",Tetla de la Solidaridad,Veracruz,206.539783163135
+"29032",Tetlatlahuca,Veracruz,226.54490936414
+"29034",Tlaxco,Veracruz,219.654533821014
+"29035",Tocatl�n,Veracruz,198.993877890182
+"29030",Terrenate,Veracruz,191.846580821112
+"29026",Santa Cruz Tlaxcala,Veracruz,210.623132202358
+"29050",San Francisco Tetlanohcan,Veracruz,205.15191284421
+"29052",San Jos� Teacalco,Veracruz,201.480481349378
+"29027",Tenancingo,Veracruz,216.626406718945
+"29055",San Lucas Tecopilco,Veracruz,225.304828308825
+"29024",Panotla,Veracruz,226.712957746548
+"29037",Ziltlalt�pec de Trinidad S�nchez Santos,Veracruz,188.601623277295
+"29048",La Magdalena Tlaltelulco,Veracruz,216.560277691591
+"29039",Xaloztoc,Veracruz,200.675340928333
+"29036",Totolac,Veracruz,222.863989212585
+"30162",Tenampa,Veracruz,74.7073099520247
+"30169",Jos� Azueta,Minatitlan,120.829663472198
+"30185",Tlilapan,Veracruz,109.066125021544
+"30187",Tonay�n,Veracruz,101.021684423393
+"30188",Totutla,Veracruz,80.3639166568381
+"30189",Tuxpan,Tampico,149.557498330436
+"30190",Tuxtilla,Veracruz,115.167952870266
+"30078",Ixcatepec,Tampico,109.470500658268
+"30191",Ursulo Galv�n,Veracruz,37.4920943447435
+"30079",Ixhuac�n de los Reyes,Veracruz,102.447120652094
+"30192",Vega de Alatorre,Veracruz,100.778196146832
+"30194",Villa Aldama,Veracruz,122.966998247742
+"30031",Carrillo Puerto,Veracruz,63.4946129070431
+"30195",Xoxocotla,Veracruz,125.388820090381
+"30199",Zaragoza,Minatitlan,8.09884326032308
+"30206",Nanchital de L�zaro C�rdenas del R�o,Coatzacoalcos,10.019093391114
+"30210",Uxpanapa,Minatitlan,72.4561208997242
+"30211",San Rafael,Veracruz,139.287675611684
+"30212",Santiago Sochiapan,Minatitlan,118.665626333186
+"30103",Mecatl�n,Veracruz,194.478220196729
+"30141",San Andr�s Tuxtla,Coatzacoalcos,92.1159412910622
+"30140",San Andr�s Tenejapan,Veracruz,111.597354139019
+"30138",R�o Blanco,Veracruz,114.127784130352
+"30136",Rafael Lucio,Veracruz,99.7791612820892
+"30131",Poza Rica de Hidalgo,Tampico,191.953032811024
+"30116",Oluta,Minatitlan,32.672885451634
+"30109",Misantla,Veracruz,115.549609010906
+"30107",Las Minas,Veracruz,120.438076258856
+"30203",Zozocolco de Hidalgo,Veracruz,181.730272453682
+"30205",El Higo,Tampico,77.0173874452078
+"30071",Huatusco,Veracruz,85.111238501934
+"30069",Guti�rrez Zamora,Veracruz,171.747274428026
+"30098",Magdalena,Veracruz,107.401410985685
+"30075",Ignacio de la Llave,Veracruz,61.8176679669458
+"30074",Huiloapan de Cuauht�moc,Veracruz,113.466039282727
+"30073",Hueyapan de Ocampo,Minatitlan,68.8682935289523
+"30072",Huayacocotla,Tampico,198.176356277497
+"30149",Soteapan,Minatitlan,50.1985472915657
+"30150",Tamal�n,Tampico,81.1887345446436
+"30148",Soledad de Doblado,Veracruz,37.5785369488497
+"30147",Soledad Atzompa,Veracruz,123.59942469116
+"30146",Sochiapa,Veracruz,83.0330318721214
+"30145",Soconusco,Minatitlan,28.938887900298
+"30004",Actopan,Veracruz,56.5063066107557
+"30070",Hidalgotitl�n,Minatitlan,37.7919966647184
+"30068",Fort�n,Veracruz,96.0170216822593
+"30067",Filomeno Mata,Veracruz,198.318848600335
+"30066",Espinal,Veracruz,186.040505374352
+"30065",Emiliano Zapata,Veracruz,68.2316859408423
+"30064",Chumatl�n,Veracruz,189.690067872276
+"30173",Tezonapa,Veracruz,96.4491419834545
+"30209",Tatahuicapan de Ju�rez,Coatzacoalcos,45.9833180539775
+"30032",Catemaco,Coatzacoalcos,71.6978430731568
+"30040",Coatzintla,Veracruz,200.256944622066
+"30039",Coatzacoalcos,Coatzacoalcos,2.80903635749875
+"30038",Coatepec,Veracruz,88.1404546530553
+"30037",Coahuitl�n,Veracruz,202.914745346784
+"30036",Coacoatzintla,Veracruz,100.647691315164
+"30035",Citlalt�petl,Tampico,96.7922308547629
+"30034",Cerro Azul,Tampico,114.415300464349
+"30033",Cazones de Herrera,Tampico,176.90118134342
+"30030",Camerino Z. Mendoza,Veracruz,117.553761733516
+"30029",Calcahualco,Veracruz,110.340354820459
+"30028",Boca del R�o,Veracruz,9.23014464628519
+"30027",Benito Ju�rez,Tampico,158.069051788223
+"30026",Banderilla,Veracruz,95.2126935096041
+"30025",Ayahualulco,Veracruz,112.581663094767
+"30024",Tlaltetela,Veracruz,73.3571391367555
+"30023",Atzalan,Veracruz,129.512901772195
+"30022",Atzacan,Veracruz,103.361947588029
+"30168",Tequila,Veracruz,108.781028306746
+"30166",Tepetl�n,Veracruz,84.8979104330449
+"30165",Tepatlaxco,Veracruz,77.6609365420203
+"30164",Teocelo,Veracruz,87.1046583850453
+"30126",Paso de Ovejas,Veracruz,33.6989534313898
+"30050",Coxquihui,Veracruz,186.233954784577
+"30046",Cosautl�n de Carvajal,Veracruz,88.8523628421874
+"30021",Atoyac,Veracruz,76.022407880718
+"30128",Perote,Veracruz,125.725117123588
+"30020",Atlahuilco,Veracruz,117.73756728802
+"30101",Mariano Escobedo,Veracruz,114.448682559964
+"30018",Aquila,Veracruz,133.398859042759
+"30009",Alto Lucero de Guti�rrez Barrios,Veracruz,74.2724207636713
+"30112",Naolinco,Veracruz,88.4532794329359
+"30008",Alpatl�huac,Veracruz,106.050871825357
+"30007",Camar�n de Tejeda,Veracruz,50.3987858938658
+"30006",Acultzingo,Veracruz,131.764401717457
+"30111",Moloac�n,Coatzacoalcos,23.1334177809686
+"30110",Mixtla de Altamirano,Veracruz,111.493686466571
+"30005",Acula,Veracruz,79.4794962101044
+"30051",Coyutla,Veracruz,204.127351132345
+"30045",Cosamaloapan de Carpio,Veracruz,100.831702475198
+"30013",Naranjos Amatl�n,Tampico,101.782884483297
+"30014",Amatl�n de los Reyes,Veracruz,86.7994735586535
+"30002",Acatl�n,Veracruz,92.0429569084939
+"30001",Acajete,Veracruz,103.859640992955
+"30003",Acayucan,Minatitlan,49.9351303521806
+"30120",Oteapan,Minatitlan,13.7143150227977
+"30127",La Perla,Veracruz,113.84622241909
+"30048",Cosoleacaque,Minatitlan,12.962101125904
+"30059",Chinameca,Minatitlan,21.651114054138
+"30100",Manlio Fabio Altamirano,Veracruz,24.1048922615556
+"30087",Xalapa,Veracruz,87.97799633312
+"30097",Lerdo de Tejada,Veracruz,89.7790120718484
+"30010",Altotonga,Veracruz,122.31096345065
+"30108",Minatitl�n,Minatitlan,29.3826704792861
+"30011",Alvarado,Veracruz,53.3841120405681
+"30012",Amatitl�n,Veracruz,96.9295733454317
+"30015",Angel R. Cabada,Veracruz,102.349415471121
+"30016",La Antigua,Veracruz,22.1238073443992
+"30017",Apazapan,Veracruz,58.4576758046867
+"30117",Omealca,Veracruz,80.7416900401483
+"30113",Naranjal,Veracruz,97.6392935670012
+"30114",Nautla,Veracruz,121.946424354145
+"30115",Nogales,Veracruz,119.615774179807
+"30163",Tenochtitl�n,Veracruz,108.549681881123
+"30019",Astacinga,Veracruz,123.986438888625
+"30042",Colipa,Veracruz,100.964366069225
+"30043",Comapa,Veracruz,58.4720084460251
+"30044",C�rdoba,Veracruz,89.7690116508526
+"30047",Coscomatepec,Veracruz,101.899757125194
+"30049",Cotaxtla,Veracruz,44.6661719254743
+"30052",Cuichapa,Veracruz,86.7952434524646
+"30099",Maltrata,Veracruz,125.819205298298
+"30105",Medell�n de Bravo,Veracruz,23.6324928250809
+"30184",Tlaquilpa,Veracruz,121.448100521292
+"30175",Tihuatl�n,Tampico,175.812367316143
+"30178",Tlacotalpan,Veracruz,91.2860904786467
+"30180",Tlachichilco,Tampico,180.770428659403
+"30137",Los Reyes,Veracruz,112.160284039636
+"30196",Yanga,Veracruz,81.4293895799003
+"30197",Yecuatla,Veracruz,98.2931837225394
+"30198",Zacualpan,Tampico,196.906166389776
+"30139",Saltabarranca,Veracruz,95.6320814963491
+"30186",Tomatl�n,Veracruz,92.9754701953502
+"30200",Zentla,Veracruz,64.86326045485
+"30202",Zontecomatl�n de L�pez y Fuentes,Tampico,170.247380875156
+"30204",Agua Dulce,Coatzacoalcos,28.0285233280864
+"30207",Tres Valles,Veracruz,99.3858013969273
+"30208",Carlos A. Carrillo,Veracruz,106.087051989332
+"30201",Zongolica,Veracruz,103.33739446829
+"30181",Tlalixcoyan,Veracruz,49.4079413050471
+"30182",Tlalnelhuayocan,Veracruz,96.9244197912438
+"30183",Tlapacoyan,Veracruz,142.264130847316
+"30076",Ilamatl�n,Tampico,169.187628606873
+"30077",Isla,Minatitlan,105.219644617241
+"30080",Ixhuatl�n del Caf�,Veracruz,85.8179620385334
+"30081",Ixhuatlancillo,Veracruz,114.052100855614
+"30082",Ixhuatl�n del Sureste,Coatzacoalcos,18.2876275549494
+"30083",Ixhuatl�n de Madero,Tampico,166.049101350017
+"30084",Ixmatlahuacan,Veracruz,84.4666935727987
+"30085",Ixtaczoquitl�n,Veracruz,101.918374769443
+"30086",Jalacingo,Veracruz,136.753516166802
+"30088",Jalcomulco,Veracruz,67.2311103347468
+"30089",J�ltipan,Minatitlan,14.3397111599057
+"30090",Jamapa,Veracruz,25.5127267904577
+"30091",Jes�s Carranza,Minatitlan,63.2553884125488
+"30092",Xico,Veracruz,100.999999084673
+"30041",Coetzala,Veracruz,95.3788519792782
+"30053",Cuitl�huac,Veracruz,72.5883672752535
+"30054",Chacaltianguis,Veracruz,114.497583027441
+"30055",Chalma,Tampico,122.987301830501
+"30056",Chiconamel,Tampico,123.393889839826
+"30057",Chiconquiaco,Veracruz,91.0985243812804
+"30058",Chicontepec,Tampico,135.560532838266
+"30060",Chinampa de Gorostiza,Tampico,95.2532616895717
+"30061",Las Choapas,Minatitlan,77.7217596316202
+"30062",Chocam�n,Veracruz,97.8784367633323
+"30063",Chontla,Tampico,92.6858024908096
+"30093",Jilotepec,Veracruz,94.0106287109378
+"30094",Juan Rodr�guez Clara,Minatitlan,83.3888347116418
+"30095",Juchique de Ferrer,Veracruz,88.1455278953755
+"30096",Landero y Coss,Veracruz,96.6906346295215
+"30104",Mecayapan,Coatzacoalcos,44.9558332544348
+"30118",Orizaba,Veracruz,109.135192395855
+"30119",Otatitl�n,Veracruz,114.7668458639
+"30121",Ozuluama de Mascare�as,Tampico,54.896985889636
+"30123",P�nuco,Tampico,41.7810939975555
+"30124",Papantla,Veracruz,180.437533420678
+"30125",Paso del Macho,Veracruz,62.5998922620902
+"30129",Plat�n S�nchez,Tampico,114.85729794054
+"30130",Playa Vicente,Minatitlan,113.511204438068
+"30122",Pajapan,Coatzacoalcos,28.2031411538911
+"30132",Las Vigas de Ram�rez,Veracruz,111.276275880403
+"30133",Pueblo Viejo,Tampico,8.83708709925384
+"30134",Puente Nacional,Veracruz,46.8256515357359
+"30135",Rafael Delgado,Veracruz,110.441024793302
+"30106",Miahuatl�n,Veracruz,97.6481804609427
+"30102",Mart�nez de la Torre,Veracruz,141.206942421832
+"30170",Texcatepec,Tampico,182.181325780612
+"30171",Texhuac�n,Veracruz,114.455777512291
+"30172",Texistepec,Minatitlan,25.9602811058279
+"30174",Tierra Blanca,Veracruz,73.7498306692041
+"30176",Tlacojalpan,Veracruz,112.859566001025
+"30179",Tlacotepec de Mej�a,Veracruz,68.1707617707168
+"30177",Tlacolulan,Veracruz,107.044782844944
+"30193",Veracruz,Veracruz,9.36754346988316
+"30143",Santiago Tuxtla,Minatitlan,102.563092702768
+"30144",Sayula de Alem�n,Minatitlan,43.05879169002
+"30142",San Juan Evangelista,Minatitlan,63.1129305191812
+"30151",Tamiahua,Tampico,106.009073561957
+"30152",Tampico Alto,Tampico,32.3885430932802
+"30153",Tancoco,Tampico,105.989101272443
+"30154",Tantima,Tampico,88.1872329507453
+"30155",Tantoyuca,Tampico,96.9229429466699
+"30156",Tatatila,Veracruz,114.783684013728
+"30157",Castillo de Teayo,Tampico,165.665305685138
+"30158",Tecolutla,Veracruz,161.112396306086
+"30159",Tehuipango,Veracruz,121.992501184222
+"30160",�lamo Temapache,Tampico,138.863118758716
+"30161",Tempoal,Tampico,89.3171533920519
+"30167",Tepetzintla,Tampico,118.256926069479
+"31009",Cansahcab,Progreso,62.9709231551492
+"31007",Cacalch�n,Progreso,54.6615647947084
+"31019",Chemax,Punta Venado,75.1515449966635
+"31101",Um�n,Progreso,48.7055635817918
+"31106",Yoba�n,Progreso,56.6904474141774
+"31105",Yaxkukul,Progreso,34.089977163223
+"31103",Xocchel,Progreso,77.3693574454362
+"31097",Tunk�s,Progreso,105.211429001324
+"31095",Tixp�hual,Progreso,41.171777608711
+"31081",Tekom,Punta Venado,131.92463437774
+"31090",Timucuy,Progreso,58.866268962845
+"31088",Teya,Progreso,66.8642918542054
+"31087",Tetiz,Progreso,54.4560226892606
+"31066",Santa Elena,Campeche,97.8044461898432
+"31086",Tepak�n,Progreso,72.9782905153117
+"31083",Telchac Puerto,Progreso,40.5207121817675
+"31082",Telchac Pueblo,Progreso,43.2747546970253
+"31080",Tekit,Progreso,88.8848364902286
+"31102",Valladolid,Punta Venado,101.945703283381
+"31071",Sudzal,Progreso,96.6303282058653
+"31069",Sotuta,Progreso,102.866401419008
+"31078",Tekant�,Progreso,66.2023261580086
+"31037",Huh�,Progreso,85.6028603905191
+"31027",Dzidzant�n,Progreso,66.58556732377
+"31058",Peto,Progreso,159.563207996451
+"31055",Opich�n,Progreso,83.1868495942846
+"31036",Hom�n,Progreso,79.4071793875001
+"31032",Espita,Punta Venado,136.981165226963
+"31077",Tekal de Venegas,Progreso,89.7919007235337
+"31074",Tahmek,Progreso,58.4747223572787
+"31026",Dzemul,Progreso,33.7821599065203
+"31025",Dzan,Progreso,100.258481051977
+"31001",Abal�,Progreso,69.5659595891791
+"31050",M�rida,Progreso,33.6554998078643
+"31023",Chochol�,Progreso,64.1200592106923
+"31035",Hoct�n,Progreso,69.3857510212092
+"31034",Hocab�,Progreso,68.4915106272583
+"31016",Chacsink�n,Progreso,138.250578962667
+"31015",Cuzam�,Progreso,70.8410022890961
+"31013",Conkal,Progreso,27.3576727566364
+"31049",Mayap�n,Progreso,100.967794073471
+"31065",San Felipe,Progreso,142.132036822871
+"31064",Sanahcat,Progreso,74.5415158376119
+"31073",Tahdzi�,Progreso,139.429105729987
+"31072",Suma,Progreso,57.0761553621422
+"31093",Tixkokob,Progreso,45.2642619052517
+"31061",R�o Lagartos,Puerto Morelos,146.674868211218
+"31014",Cuncunul,Punta Venado,126.792438160396
+"31089",Ticul,Progreso,102.772157244189
+"31070",Sucil�,Progreso,134.650082130286
+"31068",Sinanch�,Progreso,48.589850596007
+"31012",Cenotillo,Progreso,116.198067794886
+"31010",Cantamayec,Progreso,114.680955717121
+"31002",Acanceh,Progreso,55.6799189924136
+"31063",Samahil,Progreso,55.5184758843932
+"31060",Quintana Roo,Progreso,117.71606936054
+"31054",Muxupip,Progreso,43.9252439126252
+"31053",Muna,Progreso,92.2018820007972
+"31076",Tecoh,Progreso,72.1886883201411
+"31098",Tzucacab,Campeche,157.712808256839
+"31042",Kantunil,Progreso,91.6654593881306
+"31052",Motul,Progreso,43.2100423107302
+"31006",Buctzotz,Progreso,105.781148798197
+"31056",Oxkutzcab,Campeche,112.436792675644
+"31057",Panab�,Progreso,141.091806357659
+"31028",Dzilam de Bravo,Progreso,104.845838754665
+"31062",Sacalum,Progreso,83.6904831821
+"31051",Mococh�,Progreso,27.673317359962
+"31040",Izamal,Progreso,81.5274286768067
+"31085",Temoz�n,Punta Venado,103.716982487787
+"31104",Yaxcab�,Progreso,128.882645815752
+"31091",Tinum,Progreso,135.274298305036
+"31048",Maxcan�,Progreso,84.3738437963011
+"31096",Tizim�n,Punta Venado,106.623533048672
+"31099",Uayma,Punta Venado,130.218101111653
+"31005",Bokob�,Progreso,59.8496901583869
+"31047",Man�,Progreso,104.282816550794
+"31046",Mama,Progreso,91.3266834584161
+"31045",Kopom�,Progreso,75.0494757592487
+"31044",Kinchil,Progreso,62.2697946884969
+"31100",Uc�,Progreso,27.0866189926518
+"31043",Kaua,Punta Venado,136.018560052744
+"31020",Chicxulub Pueblo,Progreso,20.6541347233293
+"31067",Sey�,Progreso,57.8252400783507
+"31075",Teabo,Progreso,110.495661552069
+"31004",Baca,Progreso,32.2766065672975
+"31003",Akil,Progreso,117.82663806828
+"31022",Chikindzonot,Punta Venado,148.982468197855
+"31033",Halach�,Campeche,86.5130889567101
+"31079",Tekax,Campeche,131.128018868346
+"31059",Progreso,Puerto Progreso,33.9899912755802
+"31094",Tixm�huac,Progreso,129.665773556458
+"31084",Temax,Progreso,83.3391933378744
+"31029",Dzilam Gonz�lez,Progreso,96.7682745587861
+"31041",Kanas�n,Progreso,42.4302851642865
+"31038",Hunucm�,Progreso,40.3111568040536
+"31030",Dzit�s,Progreso,127.7702755326
+"31021",Chichimil�,Punta Venado,110.276642093649
+"31039",Ixil,Progreso,20.6765416638599
+"31092",Tixcacalcupul,Punta Venado,125.635613904345
+"31018",Chapab,Progreso,88.8975731318734
+"31017",Chankom,Progreso,143.612988810556
+"31024",Chumayel,Progreso,98.4487437865699
+"31031",Dzoncauich,Progreso,88.6503818603382
+"31011",Celest�n,Progreso,78.9124983175525
+"31008",Calotmul,Punta Venado,114.46495510117
+"32027",Melchor Ocampo,Mazatlan,487.721898005771
+"32019",Jalpa,Puerto Vallarta,260.692462930464
+"32003",Atolinga,Puerto Vallarta,229.098886115702
+"32058",Santa Mar�a de la Paz,Puerto Vallarta,223.569955414889
+"32036",Ojocaliente,Puerto Vallarta,382.696722472983
+"32035",Noria de �ngeles,Puerto Vallarta,399.241954506525
+"32037",P�nuco,Puerto Vallarta,390.388120899103
+"32040",Sain Alto,Mazatlan,327.238739781623
+"32033",Moyahua de Estrada,Puerto Vallarta,228.006283688573
+"32020",Jerez,Puerto Vallarta,331.569647585993
+"32010",Fresnillo,Mazatlan,350.137025523593
+"32034",Nochistl�n de Mej�a,Puerto Vallarta,265.47071974063
+"32005",Calera,Puerto Vallarta,367.473241312984
+"32045",Tepechitl�n,Puerto Vallarta,227.637709669781
+"32038",Pinos,Tampico,377.56100580813
+"32051",Villa de Cos,Mazatlan,435.709504796837
+"32050",Vetagrande,Puerto Vallarta,379.450466445626
+"32049",Valpara�so,Mazatlan,277.038577341759
+"32048",Tlaltenango de S�nchez Rom�n,Puerto Vallarta,248.127163545509
+"32046",Tepetongo,Puerto Vallarta,299.365791030036
+"32025",Luis Moya,Puerto Vallarta,373.838875749306
+"32044",Tabasco,Puerto Vallarta,282.713064884383
+"32043",Susticac�n,Puerto Vallarta,309.519054654628
+"32054",Villa Hidalgo,Tampico,396.993213781267
+"32042",Sombrerete,Mazatlan,290.462491062718
+"32041",El Salvador,Altamira,380.533013874242
+"32016",General P�nfilo Natera,Puerto Vallarta,398.475244689584
+"32014",General Francisco R. Murgu�a,Mazatlan,382.122893812715
+"32013",General Enrique Estrada,Puerto Vallarta,369.087655287437
+"32009",Chalchihuites,Mazatlan,257.491402962482
+"32017",Guadalupe,Puerto Vallarta,380.638048883387
+"32057",Trancoso,Puerto Vallarta,386.74243125264
+"32030",Momax,Puerto Vallarta,255.568968005674
+"32032",Morelos,Puerto Vallarta,365.070285182797
+"32056",Zacatecas,Puerto Vallarta,356.1107836662
+"32018",Huanusco,Puerto Vallarta,274.480380689227
+"32022",Juan Aldama,Mazatlan,339.75535902016
+"32002",Apulco,Puerto Vallarta,283.69768894956
+"32001",Apozol,Puerto Vallarta,246.828949548319
+"32015",El Plateado de Joaqu�n Amaro,Puerto Vallarta,276.245859289831
+"32028",Mezquital del Oro,Puerto Vallarta,211.019733504576
+"32026",Mazapil,Altamira,464.732242172829
+"32052",Villa Garc�a,Puerto Vallarta,387.962145156972
+"32024",Loreto,Puerto Vallarta,389.432211827531
+"32004",Benito Ju�rez,Puerto Vallarta,200.332887663746
+"32029",Miguel Auza,Mazatlan,315.532653215268
+"32053",Villa Gonz�lez Ortega,Puerto Vallarta,404.477227964865
+"32023",Juchipila,Puerto Vallarta,238.125686040872
+"32039",R�o Grande,Mazatlan,351.728870243388
+"32055",Villanueva,Puerto Vallarta,311.956562421272
+"32031",Monte Escobedo,Puerto Vallarta,269.939353619834
+"32021",Jim�nez del Teul,Mazatlan,252.203681313208
+"32008",Cuauht�moc,Puerto Vallarta,360.462686036726
+"32007",Concepci�n del Oro,Altamira,409.393164553075
+"32047",Te�l de Gonz�lez Ortega,Puerto Vallarta,205.88709574869
+"32012",Genaro Codina,Puerto Vallarta,348.017702063368
+"32006",Ca�itas de Felipe Pescador,Mazatlan,378.907418435815
+"32011",Trinidad Garc�a de la Cadena,Puerto Vallarta,195.112171564606

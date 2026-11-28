@@ -1,0 +1,2479 @@
+CVEGEO,NOMGEO,HubName,HubDist
+01005,Jes�s Mar�a,Puerto Vallarta,326.496090342715
+01008,San Jos� de Gracia,Puerto Vallarta,331.572057848533
+01001,Aguascalientes,Puerto Vallarta,335.488476672212
+01004,Cos�o,Puerto Vallarta,363.283714002909
+01011,San Francisco de los Romo,Puerto Vallarta,351.98651278985
+01006,Pabell�n de Arteaga,Puerto Vallarta,348.777263579076
+01003,Calvillo,Puerto Vallarta,301.797679377725
+01010,El Llano,Puerto Vallarta,365.071850573123
+01002,Asientos,Puerto Vallarta,373.551063128031
+01009,Tepezal�,Puerto Vallarta,365.744996253594
+01007,Rinc�n de Romos,Puerto Vallarta,354.111606732613
+02003,Tecate,Santa Rosalia,685.173181762158
+02004,Tijuana,Santa Rosalia,714.904747317268
+02001,Ensenada,Santa Rosalia,590.72408214983
+02006,San Quint�n,Santa Rosalia,314.915475414973
+02007,San Felipe,Santa Rosalia,449.683743633
+02002,Mexicali,Santa Rosalia,611.585163729442
+02005,Playas de Rosarito,Santa Rosalia,703.76673584174
+03002,Muleg�,Santa Rosalia,93.1878411830114
+03009,Loreto,Isla San Marcos,149.828703896158
+03008,Los Cabos,La Paz,115.325599661741
+03003,La Paz,San Juan De La Costa,27.0670068011242
+03001,Comond�,San Juan De La Costa,167.626570704425
+04003,Carmen,Ciudad Del Carmen,42.1862425037451
+04007,Palizada,Ciudad Del Carmen,41.4131873328412
+04013,Dzitbalch�,Campeche,74.5399854148146
+04005,Hecelchak�n,Campeche,52.9805354489028
+04004,Champot�n,Campeche,81.6535971785472
+04011,Candelaria,Ciudad Del Carmen,135.17645081711
+04012,Seybaplaya,Campeche,29.2379915897789
+04002,Campeche,Campeche,39.4578216041599
+04006,Hopelch�n,Campeche,107.115837643132
+04001,Calkin�,Campeche,68.9959674480133
+04010,Calakmul,Campeche,185.547792878794
+04009,Esc�rcega,Campeche,144.062781273993
+04008,Tenabo,Campeche,35.7485737556579
+05005,Candela,Altamira,568.559048963733
+05017,Matamoros,Mazatlan,416.880469652034
+05018,Monclova,Altamira,594.526075746209
+05014,Jim�nez,Altamira,786.307798778063
+05035,Torre�n,Mazatlan,388.841451813753
+05013,Hidalgo,Altamira,633.383719359095
+05015,Ju�rez,Altamira,640.781688154095
+05020,M�zquiz,Mazatlan,732.932039234547
+05024,Parras,Mazatlan,505.605365864834
+05026,Progreso,Altamira,633.783853453219
+05027,Ramos Arizpe,Altamira,515.597743576262
+05025,Piedras Negras,Altamira,750.67046308317
+05028,Sabinas,Altamira,687.80325552753
+05030,Saltillo,Altamira,436.941411823803
+05031,San Buenaventura,Mazatlan,681.16142089907
+05016,Lamadrid,Mazatlan,630.405967418389
+05004,Arteaga,Altamira,425.453319526727
+05002,Acu�a,Topolobampo,816.093006077931
+05032,San Juan de Sabinas,Altamira,713.526858211582
+05033,San Pedro,Mazatlan,492.126270616385
+05009,Francisco I. Madero,Mazatlan,475.905387047246
+05012,Guerrero,Altamira,672.533764632606
+05006,Casta�os,Altamira,578.675688932298
+05003,Allende,Altamira,712.171038656013
+05023,Ocampo,Mazatlan,635.449453953375
+05008,Escobedo,Altamira,636.656033561525
+05022,Nava,Altamira,721.951778619881
+05019,Morelos,Altamira,724.47877766439
+05007,Cuatro Ci�negas,Mazatlan,568.419986948598
+05034,Sierra Mojada,Mazatlan,551.922335196974
+05037,Villa Uni�n,Altamira,688.289451189354
+05029,Sacramento,Mazatlan,626.531281627864
+05001,Abasolo,Altamira,617.932091450149
+05038,Zaragoza,Altamira,786.133618500792
+05021,Nadadores,Mazatlan,647.00616473427
+05010,Frontera,Altamira,618.818119598574
+05011,General Cepeda,Altamira,504.95921991271
+05036,Viesca,Mazatlan,419.458845494656
+06006,Ixtlahuac�n,Manzanillo,67.5114231720442
+06002,Colima,Manzanillo,72.3805419755941
+06005,Cuauht�moc,Manzanillo,81.8047714241376
+06008,Minatitl�n,Manzanillo,46.6141722824201
+06001,Armer�a,Manzanillo,34.0045916436981
+06004,Coquimatl�n,Manzanillo,45.1906421761967
+06010,Villa de �lvarez,Manzanillo,56.858283239969
+06003,Comala,Manzanillo,69.4098357774708
+06007,Manzanillo,Manzanillo,11.423762069595
+06009,Tecom�n,Manzanillo,78.9361879582346
+07019,Comit�n de Dom�nguez,Puerto Madero,179.062849480147
+07090,Tapalapa,Dos Bocas Terminal,134.733120235974
+07020,La Concordia,Puerto Madero,143.718919801005
+07021,Copainal�,Dos Bocas Terminal,148.266903229552
+07079,San Fernando,Dos Bocas Terminal,168.255273383018
+07109,Yajal�n,Frontera,153.074367643846
+07108,Villaflores,Salina Cruz,196.029884040879
+07107,Villa Corzo,Puerto Madero,173.909457220416
+07106,Venustiano Carranza,Puerto Madero,179.758681640604
+07104,Tzimol,Puerto Madero,159.080417831278
+07103,Tuzant�n,Puerto Madero,48.9066506237594
+07102,Tuxtla Chico,Puerto Madero,34.5401797623362
+07101,Tuxtla Guti�rrez,Dos Bocas Terminal,187.662876261349
+07120,Capit�n Luis �ngel Vidal,Puerto Madero,95.6145175559036
+07074,Reforma,Dos Bocas Terminal,63.0056792920813
+07075,Las Rosas,Puerto Madero,184.498104612906
+07057,Motozintla,Puerto Madero,69.1027472316016
+07007,Amatenango del Valle,Puerto Madero,200.955174288318
+07111,Zinacant�n,Dos Bocas Terminal,194.951716788946
+07054,Mazat�n,Puerto Madero,20.6321028475353
+07076,Sabanilla,Frontera,134.378557136561
+07081,Simojovel,Frontera,154.351731275272
+07063,Osumacinta,Dos Bocas Terminal,170.815157652022
+07110,San Lucas,Dos Bocas Terminal,207.138096654869
+07051,Mapastepec,Puerto Madero,96.661235757843
+07070,El Porvenir,Puerto Madero,83.4882699019187
+07112,San Juan Cancuc,Frontera,179.539407656039
+07050,La Libertad,Ciudad Del Carmen,114.29560890018
+07022,Chalchihuit�n,Frontera,167.401931314197
+07053,Mazapa de Madero,Puerto Madero,79.6767206054358
+07080,Siltepec,Puerto Madero,92.6358388842103
+07049,Larr�inzar,Dos Bocas Terminal,173.407532211287
+07065,Palenque,Ciudad Del Carmen,131.767656464591
+07086,Suchiapa,Dos Bocas Terminal,204.683224202165
+07062,Ostuac�n,Dos Bocas Terminal,112.465758037188
+07077,Salto de Agua,Frontera,130.926423476166
+07082,Sital�,Frontera,168.643742919685
+07024,Chanal,Puerto Madero,212.989773835474
+07121,Rinc�n Chamula San Pedro,Dos Bocas Terminal,137.859734751798
+07042,Ixhuat�n,Dos Bocas Terminal,128.106773480728
+07025,Chapultenango,Dos Bocas Terminal,122.80262729357
+07018,Coapilla,Dos Bocas Terminal,145.611303637075
+07052,Las Margaritas,Puerto Madero,201.473195037836
+07026,Chenalh�,Frontera,175.425509535713
+07083,Socoltenango,Puerto Madero,155.820588192411
+07084,Solosuchiapa,Dos Bocas Terminal,117.965838915713
+07089,Tapachula,Puerto Madero,30.1758125335634
+07068,Pichucalco,Dos Bocas Terminal,99.9355455708628
+07027,Chiapa de Corzo,Dos Bocas Terminal,203.803330914836
+07048,Ju�rez,Dos Bocas Terminal,81.2665779315091
+07046,Jiquipilas,Salina Cruz,167.927225795409
+07105,Uni�n Ju�rez,Puerto Madero,54.6271884417236
+07100,Tumbal�,Frontera,142.246032751334
+07045,Ixtapangajoya,Dos Bocas Terminal,109.975632682709
+07114,Benem�rito de las Am�ricas,Puerto Madero,267.666433584001
+07028,Chiapilla,Puerto Madero,207.273874009483
+07029,Chicoas�n,Dos Bocas Terminal,159.544602912572
+07091,Tapilula,Dos Bocas Terminal,132.472083054726
+07073,Ray�n,Dos Bocas Terminal,139.394376104554
+07030,Chicomuselo,Puerto Madero,121.77732022196
+07044,Ixtapa,Dos Bocas Terminal,181.976144715814
+07008,�ngel Albino Corzo,Puerto Madero,119.688577913224
+07009,Arriaga,Salina Cruz,135.309586653359
+07031,Chil�n,Ciudad Del Carmen,169.616833884586
+07043,Ixtacomit�n,Dos Bocas Terminal,112.692820408617
+07017,Cintalapa de Figueroa,Minatitlan,151.837815615706
+07119,Santiago el Pinar,Dos Bocas Terminal,172.435479708794
+07116,Marqu�s de Comillas,Puerto Madero,250.617186501126
+07060,Ocotepec,Dos Bocas Terminal,134.278377354986
+07058,Nicol�s Ru�z,Puerto Madero,193.103777983527
+07041,La Independencia,Puerto Madero,180.704261309677
+07040,Huixtla,Puerto Madero,45.1401256486205
+07056,Mitontic,Frontera,183.791628100315
+07039,Huitiup�n,Frontera,142.875052077962
+07099,La Trinitaria,Puerto Madero,158.022978301978
+07097,Tonal�,Salina Cruz,162.60149534521
+07096,Tila,Frontera,128.928678671534
+07118,San Andr�s Duraznal,Dos Bocas Terminal,148.227279248118
+07122,El Parral,Puerto Madero,190.110001111436
+07038,Huixt�n,Frontera,205.26707800112
+07001,Acacoyagua,Puerto Madero,82.8516185383673
+07036,La Grandeza,Puerto Madero,93.3385001846398
+07002,Acala,Puerto Madero,208.582240757661
+07003,Acapetahua,Puerto Madero,68.3463068465964
+07011,Bella Vista,Puerto Madero,104.168400103607
+07012,Berrioz�bal,Dos Bocas Terminal,173.745666829009
+07072,Pueblo Nuevo Solistahuac�n,Dos Bocas Terminal,139.672793310857
+07037,Huehuet�n,Puerto Madero,34.3507428288109
+07023,Chamula,Dos Bocas Terminal,187.480808411516
+07010,Bejucal de Ocampo,Puerto Madero,92.9420382759199
+07004,Altamirano,Ciudad Del Carmen,218.194069739254
+07005,Amat�n,Dos Bocas Terminal,122.056753994924
+07035,Frontera Hidalgo,Puerto Madero,26.0932809425234
+07032,Escuintla,Puerto Madero,74.431094864738
+07013,Bochil,Dos Bocas Terminal,159.440061541752
+07014,El Bosque,Dos Bocas Terminal,163.111816596696
+07069,Pijijiapan,Puerto Madero,133.682095332144
+07094,Teopisca,Puerto Madero,206.035595947135
+07092,Tecpat�n,Dos Bocas Terminal,140.783135963118
+07015,Cacahoat�n,Puerto Madero,52.6529254287518
+07016,Catazaj�,Ciudad Del Carmen,95.4775340858947
+07047,Jitotol,Dos Bocas Terminal,153.097807858982
+07006,Amatenango de la Frontera,Puerto Madero,102.109111019263
+07078,San Crist�bal de las Casas,Dos Bocas Terminal,205.319495647526
+07033,Francisco Le�n,Dos Bocas Terminal,126.249865739577
+07117,Montecristo de Guerrero,Puerto Madero,109.956909725611
+07115,Maravilla Tenejapa,Puerto Madero,210.100675906608
+07071,Villa Comaltitl�n,Puerto Madero,54.6307904288686
+07066,Pantelh�,Frontera,164.242990967704
+07113,Aldama,Dos Bocas Terminal,176.367372691848
+07098,Totolapa,Puerto Madero,202.113485132344
+07093,Tenejapa,Frontera,189.113400363521
+07064,Oxchuc,Frontera,197.987797231876
+07059,Ocosingo,Ciudad Del Carmen,221.03541118215
+07061,Ocozocoautla de Espinosa,Minatitlan,166.176191188543
+07088,Sunuapa,Dos Bocas Terminal,104.600595392912
+07087,Suchiate,Puerto Madero,24.9228444524844
+07085,Soyal�,Dos Bocas Terminal,168.574777811585
+07124,Mezcalapa,Nanchital,125.755737335626
+07067,Pantepec,Dos Bocas Terminal,138.739799226484
+07125,Honduras de la Sierra,Puerto Madero,96.0148963990745
+07055,Metapa,Puerto Madero,29.9416828906748
+07123,Emiliano Zapata,Puerto Madero,204.389167301201
+07034,Frontera Comalapa,Puerto Madero,123.853087138741
+08067,Valle de Zaragoza,Topolobampo,386.167791231348
+08043,Matach�,Guaymas,329.014552489309
+08058,San Francisco de Conchos,Topolobampo,429.371318836656
+08056,Rosario,Topolobampo,330.948823513651
+08054,Riva Palacio,Topolobampo,430.22372822031
+08018,Cusihuiriachi,Topolobampo,360.808768790854
+08007,Balleza,Topolobampo,282.784870847216
+08001,Ahumada,Guaymas,522.87777285418
+08041,Maguarichi,Topolobampo,270.60129955697
+08057,San Francisco de Borja,Topolobampo,343.943482051408
+08053,Praxedis G. Guerrero,Guaymas,607.641425985273
+08051,Ocampo,Guaymas,267.950655607368
+08050,Nuevo Casas Grandes,Guaymas,424.374414071058
+08031,Guerrero,Guaymas,333.940919745245
+08055,Rosales,Topolobampo,438.128791863064
+08025,G�mez Far�as,Guaymas,348.438268237637
+08023,Galeana,Guaymas,404.230239993972
+08022,Dr. Belisario Dom�nguez,Topolobampo,371.222238161846
+08014,Coronado,Mazatlan,403.971233882222
+08003,Allende,Topolobampo,410.313907178267
+08021,Delicias,Topolobampo,451.764168724861
+08020,Ch�nipas,Topolobampo,212.795142306226
+08017,Cuauht�moc,Guaymas,399.268717918459
+08016,La Cruz,Topolobampo,474.143709592013
+08015,Coyame del Sotol,Guaymas,593.254555415307
+08052,Ojinaga,Topolobampo,612.589218410727
+08013,Casas Grandes,Guaymas,365.446665283477
+08012,Carich�,Topolobampo,315.761313202492
+08011,Camargo,Topolobampo,534.416925578692
+08010,Buenaventura,Guaymas,439.423299089707
+08009,Bocoyna,Topolobampo,285.869234954817
+08008,Batopilas de Manuel G�mez Mor�n,Topolobampo,202.563883254438
+08006,Bach�niva,Guaymas,370.261905148944
+08004,Aquiles Serd�n,Topolobampo,461.082907771024
+08005,Ascensi�n,Guaymas,501.474442386358
+08032,Hidalgo del Parral,Topolobampo,376.542635721733
+08042,Manuel Benavides,Topolobampo,636.658616011267
+08040,Madera,Guaymas,297.361685016132
+08039,L�pez,Topolobampo,430.942683123995
+08038,Julimes,Topolobampo,514.304371819827
+08035,Janos,Guaymas,403.684293730767
+08034,Ignacio Zaragoza,Guaymas,370.359505918435
+08033,Huejotit�n,Topolobampo,340.747573446299
+08063,Tem�sachic,Guaymas,291.407864947844
+08061,Satev�,Topolobampo,374.20449374476
+08062,Saucillo,Topolobampo,455.830231820887
+08030,Guazapares,Topolobampo,213.562187603612
+08028,Guadalupe,Guaymas,605.341638395797
+08027,Guachochi,Topolobampo,249.909594502939
+08026,Gran Morelos,Topolobampo,388.446079043644
+08019,Chihuahua,Topolobampo,469.675170561103
+08064,El Tule,Topolobampo,319.488984149613
+08024,Santa Isabel,Topolobampo,404.559099169699
+08037,Ju�rez,Guaymas,575.080265795854
+08059,San Francisco del Oro,Topolobampo,342.743780613932
+08066,Uruachi,Guaymas,237.384699604306
+08065,Urique,Topolobampo,210.44281383839
+08060,Santa B�rbara,Topolobampo,354.258354290665
+08044,Matamoros,Topolobampo,375.569821222125
+08045,Meoqui,Topolobampo,467.027518191049
+08046,Morelos,Topolobampo,171.803482306874
+08047,Moris,Guaymas,215.889388435697
+08048,Namiquipa,Guaymas,399.647104578354
+08029,Guadalupe y Calvo,Topolobampo,213.250549424035
+08036,Jim�nez,Mazatlan,476.052321692083
+08049,Nonoava,Topolobampo,311.850241201105
+08002,Aldama,Topolobampo,516.271423713014
+09012,Tlalpan,Tuxpan,270.729863473964
+09009,Milpa Alta,Tuxpan,264.274310906131
+09015,Cuauht�moc,Tuxpan,248.359465455195
+09007,Iztapalapa,Tuxpan,247.80652034564
+09008,La Magdalena Contreras,Tuxpan,269.825705039691
+09010,�lvaro Obreg�n,Tuxpan,263.059044058765
+09003,Coyoac�n,Tuxpan,256.48851526293
+09016,Miguel Hidalgo,Tuxpan,252.906863143262
+09004,Cuajimalpa de Morelos,Tuxpan,268.899120728614
+09006,Iztacalco,Tuxpan,246.835816580567
+09011,Tl�huac,Tuxpan,249.786547301724
+09013,Xochimilco,Tuxpan,258.59312983949
+09005,Gustavo A. Madero,Tuxpan,240.354760858474
+09002,Azcapotzalco,Tuxpan,246.926644071706
+09017,Venustiano Carranza,Tuxpan,244.15456157565
+09014,Benito Ju�rez,Tuxpan,253.13250862538
+10006,General Sim�n Bol�var,Mazatlan,369.142834245078
+10008,Guadalupe Victoria,Mazatlan,273.971949982928
+10009,Guanacev�,Topolobampo,304.012425863202
+10010,Hidalgo,Mazatlan,358.755717461
+10029,San Luis del Cordero,Mazatlan,322.46387122027
+10031,Santa Clara,Mazatlan,337.968824491497
+10011,Ind�,Mazatlan,314.730526638219
+10038,Vicente Guerrero,Mazatlan,258.726892762856
+10030,San Pedro del Gallo,Mazatlan,337.431570957307
+10023,Pueblo Nuevo,Mazatlan,115.104950779717
+10025,San Bernardo,Mazatlan,339.007180024168
+10032,Santiago Papasquiaro,Mazatlan,210.975779553888
+10027,San Juan de Guadalupe,Mazatlan,409.242736399947
+10007,G�mez Palacio,Mazatlan,407.897806081684
+10015,Nazas,Mazatlan,328.384566202281
+10035,Tepehuanes,Mazatlan,251.846536534864
+10022,Poanas,Mazatlan,260.106554805098
+10028,San Juan del R�o,Mazatlan,266.272320491336
+10017,Ocampo,Topolobampo,353.107483683546
+10001,Canatl�n,Mazatlan,209.378073315403
+10005,Durango,Mazatlan,181.811485964183
+10037,Topia,Mazatlan,228.497184843359
+10033,S�chil,Mazatlan,233.330425505806
+10036,Tlahualilo,Mazatlan,448.340505624361
+10012,Lerdo,Mazatlan,374.742060565185
+10014,Mezquital,Mazatlan,192.406554418214
+10026,San Dimas,Mazatlan,133.193818889962
+10019,Ot�ez,Mazatlan,173.332672411382
+10034,Tamazula,Mazatlan,195.686192672706
+10013,Mapim�,Mazatlan,399.946121911534
+10016,Nombre de Dios,Mazatlan,235.301214430569
+10018,El Oro,Mazatlan,287.293082396483
+10020,P�nuco de Coronado,Mazatlan,254.389718806592
+10002,Canelas,Mazatlan,207.458610473926
+10039,Nuevo Ideal,Mazatlan,230.063382955173
+10021,Pe��n Blanco,Mazatlan,295.424746365151
+10003,Coneto de Comonfort,Mazatlan,262.330665577938
+10024,Rodeo,Mazatlan,290.438260097749
+10004,Cuencam�,Mazatlan,322.22208737864
+11019,Jer�cuaro,Lazaro Cardenas,305.394433428431
+11020,Le�n,Lazaro Cardenas,357.866736573122
+11021,Morole�n,Lazaro Cardenas,257.121184949141
+11023,P�njamo,Lazaro Cardenas,275.700435056623
+11038,Tarandacuao,Lazaro Cardenas,286.884149851605
+11039,Tarimoro,Lazaro Cardenas,301.533008181478
+11040,Tierra Blanca,Tampico,270.872900124293
+11041,Uriangato,Lazaro Cardenas,264.508741395487
+11002,Ac�mbaro,Lazaro Cardenas,277.864625812147
+11012,Cuer�maro,Lazaro Cardenas,301.46375181056
+11013,Doctor Mora,Tampico,284.132651062978
+11014,Dolores Hidalgo Cuna de la Independencia Nacional,Tampico,338.887995833179
+11022,Ocampo,Tampico,379.269665828914
+11024,Pueblo Nuevo,Lazaro Cardenas,301.765888688104
+11030,San Felipe,Tampico,356.891172279202
+11036,Santiago Maravat�o,Lazaro Cardenas,275.64980181225
+11007,Celaya,Lazaro Cardenas,322.662181412985
+11027,Salamanca,Lazaro Cardenas,316.007088223718
+11035,Santa Cruz de Juventino Rosas,Lazaro Cardenas,327.459283744866
+11011,Cortazar,Lazaro Cardenas,304.95369895929
+11031,San Francisco del Rinc�n,Lazaro Cardenas,332.893318800544
+11025,Pur�sima del Rinc�n,Manzanillo,325.037307554084
+11026,Romita,Lazaro Cardenas,325.763237407687
+11028,Salvatierra,Lazaro Cardenas,284.108289393137
+11029,San Diego de la Uni�n,Tampico,319.767232899988
+11032,San Jos� Iturbide,Tampico,293.701478148388
+11033,San Luis de la Paz,Tampico,284.616975095801
+11034,Santa Catarina,Tampico,256.928854471313
+11037,Silao de la Victoria,Lazaro Cardenas,344.005406185922
+11042,Valle de Santiago,Lazaro Cardenas,286.588002027961
+11043,Victoria,Tampico,260.443694204161
+11045,Xich�,Tampico,238.251641150347
+11044,Villagr�n,Lazaro Cardenas,314.016206496939
+11046,Yuriria,Lazaro Cardenas,268.014066560271
+11001,Abasolo,Lazaro Cardenas,295.323484885155
+11003,San Miguel de Allende,Tampico,329.941439891155
+11004,Apaseo el Alto,Lazaro Cardenas,322.415819506088
+11005,Apaseo el Grande,Lazaro Cardenas,334.537021825512
+11006,Atarjea,Tampico,226.456366513197
+11008,Manuel Doblado,Lazaro Cardenas,309.1636276163
+11009,Comonfort,Lazaro Cardenas,342.785292455231
+11010,Coroneo,Lazaro Cardenas,314.815833949722
+11015,Guanajuato,Lazaro Cardenas,355.170049532205
+11016,Huan�maro,Lazaro Cardenas,278.435162525681
+11017,Irapuato,Lazaro Cardenas,317.515016391543
+11018,Jaral del Progreso,Lazaro Cardenas,292.965322104425
+12033,Huamuxtitl�n,Acapulco,181.797306662024
+12031,General Canuto A. Neri,Acapulco,177.029882222302
+12083,�uu Savi,Acapulco,102.434263390699
+12082,Las Vigas,Acapulco,75.0833397085686
+12073,Zir�ndaro,Lazaro Cardenas,110.220673674732
+12065,Tlalixtaquilla de Maldonado,Acapulco,180.72157947825
+12047,Pedro Ascencio Alquisiras,Acapulco,187.682328514202
+12054,San Miguel Totolapan,Acapulco,116.90886665478
+12053,San Marcos,Acapulco,53.3544381413722
+12066,Tlapa de Comonfort,Acapulco,160.811499417283
+12048,Petatl�n,Lazaro Cardenas,112.205793046486
+12007,Arcelia,Acapulco,157.766866829831
+12012,Ayutla de los Libres,Acapulco,88.2364595848978
+12006,Apaxtla,Acapulco,137.461106128343
+12010,Atlixtac,Acapulco,131.975497650262
+12011,Atoyac de �lvarez,Acapulco,68.8960811684127
+12032,General Heliodoro Castillo,Acapulco,98.294985859469
+12028,Chilapa de �lvarez,Acapulco,114.833617716673
+12029,Chilpancingo de los Bravo,Acapulco,64.9018187370852
+12004,Alcozauca de Guerrero,Acapulco,176.652311679863
+12068,La Uni�n de Isidoro Montes de Oca,Lazaro Cardenas,34.2967969832752
+12039,Juan R. Escudero,Acapulco,58.7277988862185
+12038,Zihuatanejo de Azueta,Lazaro Cardenas,78.6138202620514
+12043,Metlat�noc,Acapulco,161.890991831663
+12030,Florencio Villarreal,Acapulco,86.9526420861036
+12064,Tlalchapa,Acapulco,182.578520820547
+12067,Tlapehuala,Acapulco,167.647321884994
+12001,Acapulco de Ju�rez,Acapulco,26.1559811142892
+12019,Copalillo,Acapulco,156.414127318096
+12045,Olinal�,Acapulco,168.334285258191
+12008,Atenango del R�o,Acapulco,170.08388419118
+12009,Atlamajalcingo del Monte,Acapulco,151.111841393022
+12046,Ometepec,Acapulco,169.804262286051
+12036,Igualapa,Acapulco,153.579825459226
+12044,Mochitl�n,Acapulco,80.5565829252385
+12042,M�rtir de Cuilapan,Acapulco,124.773587613073
+12040,Leonardo Bravo,Acapulco,87.7631412806457
+12076,Acatepec,Acapulco,108.081582048854
+12075,Eduardo Neri,Acapulco,110.774990298002
+12074,Zitlala,Acapulco,127.4323356548
+12072,Zapotitl�n Tablas,Acapulco,128.680455261783
+12071,Xochistlahuaca,Acapulco,189.273856761827
+12070,Xochihuehuetl�n,Acapulco,191.105004236984
+12069,Xalpatl�huac,Acapulco,161.402287775634
+12052,San Luis Acatl�n,Acapulco,126.086103811572
+12041,Malinaltepec,Acapulco,136.802211783036
+12062,Tlacoachistlahuaca,Acapulco,176.72557241943
+12023,Cuajinicuilapa,Acapulco,157.37434926878
+12013,Azoy�,Acapulco,146.362842191708
+12024,Cual�c,Acapulco,166.33639152366
+12027,Cutzamala de Pinz�n,Lazaro Cardenas,182.417294250184
+12037,Ixcateopan de Cuauht�moc,Acapulco,179.454398533835
+12055,Taxco de Alarc�n,Acapulco,188.235250811664
+12025,Cuautepec,Acapulco,104.386587737217
+12026,Cuetzala del Progreso,Acapulco,141.632848283901
+12059,Tepecoacuilco de Trujano,Acapulco,146.952368736075
+12077,Marquelia,Acapulco,128.830402281865
+12078,Cochoapa el Grande,Acapulco,163.339463885085
+12061,Tixtla de Guerrero,Acapulco,102.466966649799
+12018,Copala,Acapulco,110.231554233521
+12056,Tecoanapa,Acapulco,69.5359999698519
+12003,Ajuchitl�n del Progreso,Acapulco,138.305956408456
+12002,Ahuacuotzingo,Acapulco,144.463489076844
+12035,Iguala de la Independencia,Acapulco,156.860593357638
+12016,Coahuayutla de Jos� Mar�a Izazaga,Lazaro Cardenas,67.0436944352893
+12017,Cocula,Acapulco,143.811374032593
+12020,Copanatoyac,Acapulco,146.037587212083
+12057,T�cpan de Galeana,Acapulco,105.983719111625
+12021,Coyuca de Ben�tez,Acapulco,35.0181511855441
+12022,Coyuca de Catal�n,Lazaro Cardenas,131.979040874246
+12060,Tetipac,Acapulco,201.015460515985
+12063,Tlacoapa,Acapulco,129.165708741798
+12058,Teloloapan,Acapulco,166.936203228126
+12051,Quechultenango,Acapulco,94.6777421641903
+12050,Pungarabato,Lazaro Cardenas,170.781273638494
+12081,Iliatenco,Acapulco,139.770249118104
+12080,Juchit�n,Acapulco,136.873444791545
+12005,Alpoyeca,Acapulco,174.8714500627
+12014,Benito Ju�rez,Acapulco,59.2394728771725
+12015,Buenavista de Cu�llar,Acapulco,186.470096257516
+12049,Pilcaya,Acapulco,208.105612991624
+12079,Jos� Joaqu�n de Herrera,Acapulco,119.37264252685
+12034,Huitzuco de los Figueroa,Acapulco,168.88979250073
+12085,San Nicol�s,Acapulco,156.031514191792
+12084,Santa Cruz del Rinc�n,Acapulco,127.672628837231
+13004,Agua Blanca de Iturbide,Tuxpan,120.201083488151
+13010,Atitalaquia,Tuxpan,214.285613008154
+13081,Zacualtip�n de �ngeles,Tuxpan,127.914105767172
+13034,Lolotla,Tuxpan,137.628683270309
+13080,Yahualica,Tuxpan,102.370010178382
+13079,Xochicoatl�n,Tuxpan,130.128836660046
+13041,Mixquiahuala de Ju�rez,Tuxpan,202.305254459523
+13032,Jaltoc�n,Tuxpan,119.237835866607
+13019,Chilcuautla,Tuxpan,205.375274768819
+13082,Zapotl�n de Ju�rez,Tuxpan,185.1682676298
+13050,Progreso de Obreg�n,Tuxpan,198.235631144136
+13083,Zempoala,Tuxpan,174.791814014546
+13018,Chapulhuac�n,Tuxpan,162.285447573924
+13035,Metepec,Tuxpan,124.634848812061
+13036,San Agust�n Metzquititl�n,Tuxpan,134.109423285397
+13037,Metztitl�n,Tuxpan,152.847321945685
+13020,Eloxochitl�n,Tuxpan,155.790182986131
+13022,Epazoyucan,Tuxpan,164.817354037348
+13023,Francisco I. Madero,Tuxpan,192.210243433229
+13052,San Agust�n Tlaxiaca,Tuxpan,186.406970381396
+13024,Huasca de Ocampo,Tuxpan,143.628329566402
+13009,El Arenal,Tuxpan,174.566562353682
+13038,Mineral del Chico,Tuxpan,162.45106547915
+13071,Tlahuiltepa,Tuxpan,163.844082758464
+13064,Tepetitl�n,Tuxpan,224.560349912544
+13053,San Bartolo Tutotepec,Tuxpan,98.1478830854436
+13008,Apan,Tuxpan,174.38336688646
+13007,Almoloya,Tuxpan,165.128421978134
+13068,Tianguistengo,Tuxpan,120.571204277711
+13069,Tizayuca,Tuxpan,203.262363967291
+13076,Tula de Allende,Tuxpan,228.320722366945
+13078,Xochiatipan,Tuxpan,92.9558041394394
+13074,Tlaxcoapan,Tuxpan,213.076533183476
+13051,Mineral de la Reforma,Tuxpan,169.413388733978
+13030,Ixmiquilpan,Tuxpan,193.213288023037
+13031,Jacala de Ledezma,Tuxpan,181.715438855806
+13029,Huichapan,Tuxpan,245.777369178749
+13070,Tlahuelilpan,Tuxpan,210.229603671328
+13025,Huautla,Tuxpan,88.6225989361259
+13054,San Salvador,Tuxpan,186.011003225531
+13055,Santiago de Anaya,Tuxpan,175.329604886622
+13006,Alfajayucan,Tuxpan,217.417416932961
+13048,Pachuca de Soto,Tuxpan,172.030453851079
+13026,Huazalingo,Tuxpan,113.379955244018
+13027,Huehuetla,Tuxpan,84.3402442182272
+13028,Huejutla de Reyes,Tuxpan,111.066702108293
+13043,Nicol�s Flores,Tuxpan,185.636916022282
+13065,Tetepango,Tuxpan,204.78287335068
+13063,Tepeji del R�o de Ocampo,Tuxpan,235.440889548725
+13033,Ju�rez Hidalgo,Tuxpan,149.957031978856
+13013,Atotonilco de Tula,Tuxpan,219.546263661171
+13014,Calnali,Tuxpan,119.566130271748
+13015,Cardonal,Tuxpan,177.1778641773
+13016,Cuautepec de Hinojosa,Tuxpan,141.041898842277
+13021,Emiliano Zapata,Tuxpan,190.086131666781
+13005,Ajacuba,Tuxpan,197.666149087981
+13017,Chapantongo,Tuxpan,228.925180712942
+13066,Villa de Tezontepec,Tuxpan,186.09870922394
+13067,Tezontepec de Aldama,Tuxpan,215.077090902206
+13044,Nopala de Villagr�n,Tuxpan,249.867962513656
+13045,Omitl�n de Ju�rez,Tuxpan,153.687339657048
+13046,San Felipe Orizatl�n,Tuxpan,127.491276907316
+13039,Mineral del Monte,Tuxpan,158.955709947649
+13047,Pacula,Tuxpan,199.254737311994
+13049,Pisaflores,Tampico,159.078351444219
+13077,Tulancingo de Bravo,Tuxpan,134.928842685121
+13062,Tepehuac�n de Guerrero,Tuxpan,149.488097047259
+13003,Actopan,Tuxpan,170.457064792977
+13002,Acaxochitl�n,Tuxpan,120.763299663018
+13001,Acatl�n,Tuxpan,136.170425966632
+13061,Tepeapulco,Tuxpan,169.81167867895
+13058,Tasquillo,Tuxpan,210.662107325463
+13073,Tlanchinol,Tuxpan,130.095649804151
+13072,Tlanalapa,Tuxpan,174.878630575601
+13059,Tecozautla,Tuxpan,236.906063183413
+13060,Tenango de Doria,Tuxpan,107.940447455387
+13012,Atotonilco el Grande,Tuxpan,148.446214386558
+13011,Atlapexco,Tuxpan,100.553501188535
+13040,La Misi�n,Tuxpan,174.18431916609
+13042,Molango de Escamilla,Tuxpan,143.504582964115
+13056,Santiago Tulantepec de Lugo Guerrero,Tuxpan,144.817849201984
+13057,Singuilucan,Tuxpan,156.252138319936
+13084,Zimap�n,Tuxpan,205.741496292216
+13075,Tolcayuca,Tuxpan,193.39291707067
+14122,Zapotitl�n de Vadillo,Manzanillo,78.1029990793279
+14019,Bola�os,Puerto Vallarta,197.253313021356
+14065,Pihuamo,Manzanillo,98.9449089198573
+14101,Tonal�,Manzanillo,208.668212714053
+14076,San Mart�n de Bola�os,Puerto Vallarta,188.275892426228
+14023,Zapotl�n el Grande,Manzanillo,111.915304761408
+14074,San Juli�n,Manzanillo,311.828652503009
+14073,San Juan de los Lagos,Puerto Vallarta,317.486271930876
+14062,Mixtl�n,Puerto Vallarta,85.6939896991214
+14113,San Gabriel,Manzanillo,94.9756538014222
+14087,Tecalitl�n,Manzanillo,119.853217103167
+14014,Atoyac,Manzanillo,137.347382353842
+14015,Autl�n de Navarro,Manzanillo,76.7617059298287
+14097,Tlajomulco de Z��iga,Manzanillo,184.085601982164
+14055,Magdalena,Puerto Vallarta,132.688371288939
+14063,Ocotl�n,Manzanillo,223.874679038741
+14086,Tapalpa,Manzanillo,115.038862442866
+14043,La Huerta,Manzanillo,77.0947117540268
+14116,Villa Hidalgo,Puerto Vallarta,301.050191194191
+14012,Atenguillo,Puerto Vallarta,80.8698507331242
+14117,Ca�adas de Obreg�n,Puerto Vallarta,273.610815624082
+14118,Yahualica de Gonz�lez Gallo,Puerto Vallarta,249.526486845152
+14017,Ayutla,Puerto Vallarta,107.130988894631
+14119,Zacoalco de Torres,Manzanillo,152.800739419712
+14120,Zapopan,Puerto Vallarta,185.683098611186
+14121,Zapotiltic,Manzanillo,120.051279899558
+14123,Zapotl�n del Rey,Manzanillo,213.699550891726
+14069,Quitupan,Manzanillo,173.53012666286
+14112,Valle de Ju�rez,Manzanillo,165.745111102143
+14111,Valle de Guadalupe,Puerto Vallarta,276.384955173561
+14079,G�mez Far�as,Manzanillo,129.959284860318
+14078,San Miguel el Alto,Manzanillo,295.499209030919
+14077,San Mart�n Hidalgo,Puerto Vallarta,143.182674020146
+14075,San Marcos,Puerto Vallarta,110.200877468342
+14098,San Pedro Tlaquepaque,Manzanillo,198.547069348704
+14105,Tototl�n,Manzanillo,233.484478430559
+14104,Totatiche,Puerto Vallarta,237.718468424882
+14103,Tonila,Manzanillo,92.4221574118332
+14024,Cocula,Puerto Vallarta,152.508579384045
+14102,Tonaya,Manzanillo,96.3409519344614
+14100,Tomatl�n,Puerto Vallarta,71.3338437836526
+14099,Tolim�n,Manzanillo,68.8871105675177
+14093,Tepatitl�n de Morelos,Manzanillo,257.054596241869
+14124,Zapotlanejo,Manzanillo,220.145393359705
+14115,Villa Guerrero,Puerto Vallarta,226.523640962048
+14021,Casimiro Castillo,Manzanillo,63.2957906138687
+14070,El Salto,Manzanillo,199.423038689839
+14020,Cabo Corrientes,Puerto Vallarta,33.6927192081165
+14018,La Barca,Manzanillo,237.69784341273
+14051,Juanacatl�n,Manzanillo,201.120680781533
+14044,Ixtlahuac�n de los Membrillos,Manzanillo,188.627161202756
+14039,Guadalajara,Puerto Vallarta,201.33390374635
+14022,Cihuatl�n,Manzanillo,40.2281830800527
+14016,Ayotl�n,Manzanillo,261.056073435932
+14080,San Sebasti�n del Oeste,Puerto Vallarta,52.7883050663582
+14125,San Ignacio Cerro Gordo,Manzanillo,268.240632883088
+14072,San Diego de Alejandr�a,Manzanillo,320.556806839531
+14066,Poncitl�n,Manzanillo,201.203494733361
+14110,Uni�n de Tula,Manzanillo,104.566990178442
+14092,Teocuitatl�n de Corona,Manzanillo,155.187021653913
+14091,Teocaltiche,Puerto Vallarta,297.665078567045
+14002,Acatl�n de Ju�rez,Manzanillo,169.368048454633
+14003,Ahualulco de Mercado,Puerto Vallarta,139.11622176255
+14005,Amatit�n,Puerto Vallarta,163.43063335508
+14109,Uni�n de San Antonio,Manzanillo,336.332043444421
+14108,Tuxpan,Manzanillo,102.064299088416
+14088,Tecolotl�n,Puerto Vallarta,135.569140182115
+14090,Tenamaxtl�n,Manzanillo,122.450610231847
+14071,San Crist�bal de la Barranca,Puerto Vallarta,189.967585842485
+14068,Villa Purificaci�n,Manzanillo,94.0467447413601
+14067,Puerto Vallarta,Puerto Vallarta,15.1681368750949
+14114,Villa Corona,Manzanillo,161.40428710493
+14107,Tuxcueca,Manzanillo,165.69385863843
+14106,Tuxcacuesco,Manzanillo,75.9565742193453
+14025,Colotl�n,Puerto Vallarta,262.344744749718
+14027,Cuautitl�n de Garc�a Barrag�n,Manzanillo,42.6916540634392
+14028,Cuautla,Puerto Vallarta,91.8671686239452
+14011,Atengo,Puerto Vallarta,108.724457787103
+14064,Ojuelos de Jalisco,Puerto Vallarta,391.704181277196
+14032,Chiquilistl�n,Manzanillo,123.106846613015
+14030,Chapala,Manzanillo,178.745761666036
+14029,Cuqu�o,Puerto Vallarta,235.956192934933
+14094,Tequila,Puerto Vallarta,164.049485611792
+14095,Teuchitl�n,Puerto Vallarta,149.627725863435
+14096,Tizap�n el Alto,Manzanillo,176.345884382255
+14061,Mezquitic,Puerto Vallarta,221.357925762891
+14060,Mexticac�n,Puerto Vallarta,271.033069593
+14059,Mazamitla,Manzanillo,160.611116268541
+14058,Mascota,Puerto Vallarta,47.3700261832853
+14057,La Manzanilla de la Paz,Manzanillo,166.314670709
+14056,Santa Mar�a del Oro,Manzanillo,164.159688690266
+14054,El Lim�n,Manzanillo,90.4380685999397
+14085,Tamazula de Gordiano,Manzanillo,138.771167728297
+14084,Talpa de Allende,Puerto Vallarta,47.9829575539997
+14053,Lagos de Moreno,Puerto Vallarta,365.160715781824
+14052,Juchitl�n,Manzanillo,114.984967325296
+14050,Jocotepec,Manzanillo,168.788985342858
+14031,Chimaltit�n,Puerto Vallarta,207.155605007846
+14049,Jilotl�n de los Dolores,Manzanillo,154.116044798082
+14048,Jes�s Mar�a,Manzanillo,289.401099754562
+14047,Jamay,Manzanillo,218.621447846043
+14046,Jalostotitl�n,Puerto Vallarta,295.870228361226
+14045,Ixtlahuac�n del R�o,Puerto Vallarta,214.601644989367
+14042,Huejuquilla el Alto,Puerto Vallarta,258.811175079253
+14041,Huej�car,Puerto Vallarta,282.644697024732
+14040,Hostotipaquillo,Puerto Vallarta,133.249578703076
+14038,Guachinango,Puerto Vallarta,88.351237487733
+14037,El Grullo,Manzanillo,84.1127423998807
+14036,Etzatl�n,Puerto Vallarta,119.903753943696
+14035,Encarnaci�n de D�az,Puerto Vallarta,336.015282251262
+14034,Ejutla,Manzanillo,98.6052403119457
+14033,Degollado,Manzanillo,273.256548927727
+14010,Atemajac de Brizuela,Manzanillo,138.632656707313
+14013,Atotonilco el Alto,Manzanillo,249.298928939876
+14089,Techaluta de Montenegro,Manzanillo,139.168105385792
+14026,Concepci�n de Buenos Aires,Manzanillo,153.327142850549
+14083,Tala,Puerto Vallarta,165.164920858947
+14082,Sayula,Manzanillo,117.567869395293
+14081,Santa Mar�a de los �ngeles,Puerto Vallarta,277.893078499455
+14009,El Arenal,Puerto Vallarta,166.118595888596
+14008,Arandas,Manzanillo,284.004801284145
+14007,San Juanito de Escobedo,Puerto Vallarta,132.95879580162
+14006,Ameca,Puerto Vallarta,123.943701897858
+14004,Amacueca,Manzanillo,127.924543461131
+14001,Acatic,Manzanillo,240.779031109042
+15021,Coatepec Harinas,Acapulco,232.363143275605
+15011,Atenco,Tuxpan,225.42497028616
+15004,Almoloya de Alquisiras,Acapulco,219.582455245402
+15002,Acolman,Tuxpan,215.486651495029
+15034,Ecatzingo,Tuxpan,260.220470764805
+15030,Chiconcuac,Tuxpan,219.676414140957
+15068,Ozumba,Tuxpan,259.48137565518
+15082,Tejupilco,Acapulco,225.944950143758
+15028,Chiautla,Tuxpan,217.414981102998
+15019,Capulhuac,Acapulco,265.94090383848
+15118,Zinacantepec,Acapulco,262.127934838155
+15094,Tepetlixpa,Tuxpan,262.447392017007
+15074,San Felipe del Progreso,Lazaro Cardenas,298.753563987453
+15036,Hueypoxtla,Tuxpan,202.619722453751
+15041,Ixtapan del Oro,Lazaro Cardenas,247.424406040198
+15085,Temascalcingo,Tuxpan,297.814768942534
+15096,Tequixquiac,Tuxpan,216.17357802995
+15104,Tlalnepantla de Baz,Tuxpan,241.817138121588
+15076,San Mateo Atenco,Acapulco,270.914506818404
+15010,Apaxco,Tuxpan,211.38090055684
+15023,Coyotepec,Tuxpan,229.524421461721
+15025,Chalco,Tuxpan,240.177241467368
+15103,Tlalmanalco,Tuxpan,237.821537870492
+15100,Tezoyuca,Tuxpan,219.158633500464
+15040,Ixtapan de la Sal,Acapulco,222.920631101348
+15107,Tonatico,Acapulco,215.996983143746
+15052,Malinalco,Acapulco,229.837700326376
+15109,Tultitl�n,Tuxpan,233.904461948986
+15012,Atizap�n,Acapulco,261.451257818724
+15014,Atlacomulco,Tuxpan,284.814813802426
+15003,Aculco,Tuxpan,270.054967367679
+15015,Atlautla,Tuxpan,253.224498825832
+15016,Axapusco,Tuxpan,190.519013073408
+15005,Almoloya de Ju�rez,Acapulco,283.040486235578
+15024,Cuautitl�n,Tuxpan,229.917707374873
+15008,Amatepec,Acapulco,208.113971589835
+15007,Amanalco,Acapulco,265.807919410547
+15120,Zumpango,Tuxpan,215.43512443452
+15042,Ixtlahuaca,Tuxpan,293.099220894389
+15084,Temascalapa,Tuxpan,198.942568388375
+15047,Jiquipilco,Tuxpan,278.631298412991
+15022,Cocotitl�n,Tuxpan,244.34428379832
+15020,Coacalco de Berrioz�bal,Tuxpan,230.423250574901
+15062,Ocoyoacac,Acapulco,272.461959917068
+15050,Juchitepec,Tuxpan,258.842682146511
+15061,Nopaltepec,Tuxpan,186.461619059535
+15101,Tianguistenco,Acapulco,261.370654260555
+15057,Naucalpan de Ju�rez,Tuxpan,256.745914228111
+15105,Tlatlaya,Acapulco,190.657456108632
+15106,Toluca,Acapulco,272.211790333103
+15116,Zacazonapan,Lazaro Cardenas,237.233546661239
+15097,Texcaltitl�n,Acapulco,231.321282813576
+15079,Soyaniquilpan de Ju�rez,Tuxpan,241.882946146299
+15119,Zumpahuac�n,Acapulco,219.54525484718
+15081,Tec�mac,Tuxpan,215.453301081084
+15035,Huehuetoca,Tuxpan,230.379676960626
+15064,El Oro,Lazaro Cardenas,301.420442510659
+15083,Temamatla,Tuxpan,249.188731951918
+15102,Timilpan,Tuxpan,268.571843021288
+15087,Temoaya,Tuxpan,281.499548618786
+15066,Otzoloapan,Lazaro Cardenas,234.291221531718
+15108,Tultepec,Tuxpan,228.128306603108
+15089,Tenango del Aire,Tuxpan,251.56865816041
+15051,Lerma,Tuxpan,280.393859474341
+15046,Jilotzingo,Tuxpan,262.318525185738
+15037,Huixquilucan,Tuxpan,266.808925575442
+15038,Isidro Fabela,Tuxpan,263.282375199747
+15039,Ixtapaluca,Tuxpan,229.005200452158
+15017,Ayapango,Tuxpan,250.611214546691
+15069,Papalotla,Tuxpan,216.522141527268
+15065,Otumba,Tuxpan,200.153397319587
+15048,Jocotitl�n,Tuxpan,287.527468978192
+15121,Cuautitl�n Izcalli,Tuxpan,238.916004830794
+15080,Sultepec,Acapulco,208.66181359775
+15071,Polotitl�n,Tuxpan,265.938595902685
+15075,San Mart�n de las Pir�mides,Tuxpan,202.274742857442
+15072,Ray�n,Acapulco,256.286057381027
+15056,Morelos,Tuxpan,269.496729471083
+15067,Otzolotepec,Tuxpan,277.701558262699
+15088,Tenancingo,Acapulco,237.463564799923
+15070,La Paz,Tuxpan,238.947892406022
+15078,Santo Tom�s,Lazaro Cardenas,240.613319023368
+15111,Villa de Allende,Lazaro Cardenas,267.814148580531
+15112,Villa del Carb�n,Tuxpan,256.150709869471
+15091,Teoloyucan,Tuxpan,226.656223572172
+15113,Villa Guerrero,Acapulco,236.421677403313
+15006,Almoloya del R�o,Acapulco,259.777874534636
+15123,Luvianos,Lazaro Cardenas,216.817238034241
+15099,Texcoco,Tuxpan,221.458177927271
+15060,Nicol�s Romero,Tuxpan,254.558549215688
+15122,Valle de Chalco Solidaridad,Tuxpan,246.048528131816
+15044,Jaltenco,Tuxpan,221.543603753364
+15110,Valle de Bravo,Lazaro Cardenas,256.061874376258
+15045,Jilotepec,Tuxpan,251.256521716341
+15098,Texcalyacac,Acapulco,256.330187845875
+15115,Xonacatl�n,Tuxpan,273.412102870142
+15117,Zacualpan,Acapulco,206.897576469548
+15124,San Jos� del Rinc�n,Lazaro Cardenas,283.084047019151
+15029,Chicoloapan,Tuxpan,230.344335860879
+15058,Nezahualc�yotl,Tuxpan,239.495979859177
+15092,Teotihuac�n,Tuxpan,207.750270254477
+15077,San Sim�n de Guerrero,Acapulco,236.0082628857
+15055,Mexicaltzingo,Acapulco,263.944475594771
+15054,Metepec,Acapulco,267.848756641444
+15049,Joquicingo,Acapulco,249.417187684672
+15026,Chapa de Mota,Tuxpan,256.716417163644
+15001,Acambay de Ru�z Casta�eda,Tuxpan,279.635315480317
+15059,Nextlalpan,Tuxpan,220.93777496658
+15086,Temascaltepec,Acapulco,247.020097271913
+15053,Melchor Ocampo,Tuxpan,227.212992414756
+15090,Tenango del Valle,Acapulco,249.043754100257
+15032,Donato Guerra,Lazaro Cardenas,259.176223678169
+15125,Tonanitla,Tuxpan,222.947360922317
+15114,Villa Victoria,Lazaro Cardenas,283.772064117951
+15093,Tepetlaoxtoc,Tuxpan,209.084405414362
+15063,Ocuilan,Acapulco,245.656303156081
+15073,San Antonio la Isla,Acapulco,259.823594893067
+15033,Ecatepec de Morelos,Tuxpan,229.599834078532
+15013,Atizap�n de Zaragoza,Tuxpan,248.693439301567
+15027,Chapultepec,Acapulco,263.955761188438
+15018,Calimaya,Acapulco,258.118750740423
+15009,Amecameca,Tuxpan,244.528753907256
+15031,Chimalhuac�n,Tuxpan,234.500566258326
+15043,Xalatlaco,Acapulco,263.364473139263
+15095,Tepotzotl�n,Tuxpan,240.839473881564
+16074,Cojumatl�n de R�gules,Manzanillo,191.219019356823
+16090,Tingambato,Lazaro Cardenas,178.094702687369
+16002,Aguililla,Lazaro Cardenas,112.602854515468
+16003,�lvaro Obreg�n,Lazaro Cardenas,246.311570437538
+16004,Angamacutiro,Lazaro Cardenas,248.471818564062
+16005,Angangueo,Lazaro Cardenas,272.07614999333
+16006,Apatzing�n,Lazaro Cardenas,114.465769653557
+16007,Aporo,Lazaro Cardenas,267.345238652247
+16008,Aquila,Lazaro Cardenas,123.142688113673
+16009,Ario,Lazaro Cardenas,143.807863782223
+16096,Tumbiscat�o,Lazaro Cardenas,77.3438499880392
+16097,Turicato,Lazaro Cardenas,135.670506395927
+16106,Yur�cuaro,Manzanillo,259.772840205297
+16107,Zacapu,Lazaro Cardenas,212.315884483401
+16108,Zamora,Lazaro Cardenas,232.640940994764
+16109,Zin�paro,Lazaro Cardenas,249.498982650493
+16110,Zinap�cuaro,Lazaro Cardenas,260.11574211443
+16010,Arteaga,Lazaro Cardenas,48.9426981404462
+16011,Brise�as,Manzanillo,223.791419830179
+16098,Tuxpan,Lazaro Cardenas,253.154173267088
+16031,Epitacio Huerta,Tuxpan,314.12565807694
+16032,Erongar�cuaro,Lazaro Cardenas,192.385964310903
+16077,San Lucas,Lazaro Cardenas,164.205079122191
+16099,Tuzantla,Lazaro Cardenas,216.934899912342
+16001,Acuitzio,Lazaro Cardenas,190.726262108435
+16043,Jacona,Lazaro Cardenas,222.117997171373
+16044,Jim�nez,Lazaro Cardenas,225.972997826844
+16045,Jiquilpan,Manzanillo,193.560139205607
+16012,Buenavista,Lazaro Cardenas,147.361195411317
+16013,Car�cuaro,Lazaro Cardenas,165.50312400336
+16021,Charapan,Lazaro Cardenas,194.817407875621
+16020,Cuitzeo,Lazaro Cardenas,252.377033383416
+16019,Cotija,Manzanillo,187.068842656882
+16018,Cop�ndaro,Lazaro Cardenas,241.021457991744
+16087,Taretan,Lazaro Cardenas,157.152020009443
+16086,Tanhuato,Manzanillo,246.602242444519
+16072,Quer�ndaro,Lazaro Cardenas,242.374542694194
+16067,Penjamillo,Lazaro Cardenas,241.943849958616
+16022,Charo,Lazaro Cardenas,227.347057328713
+16079,Salvador Escalante,Lazaro Cardenas,168.029029345361
+16078,Santa Ana Maya,Lazaro Cardenas,261.610997461438
+16075,Los Reyes,Lazaro Cardenas,191.850861731584
+16076,Sahuayo,Manzanillo,197.102049901911
+16033,Gabriel Zamora,Lazaro Cardenas,136.683397953814
+16035,La Huacana,Lazaro Cardenas,103.856774574569
+16036,Huandacareo,Lazaro Cardenas,246.777226309623
+16037,Huaniqueo,Lazaro Cardenas,228.006308521779
+16038,Huetamo,Lazaro Cardenas,137.686037768342
+16039,Huiramba,Lazaro Cardenas,191.061671089174
+16040,Indaparapeo,Lazaro Cardenas,240.422849511336
+16041,Irimbo,Lazaro Cardenas,266.50250003066
+16042,Ixtl�n,Manzanillo,234.632089723678
+16049,Madero,Lazaro Cardenas,188.097649541294
+16050,Maravat�o,Lazaro Cardenas,283.531863906018
+16051,Marcos Castellanos,Manzanillo,179.341468472089
+16052,L�zaro C�rdenas,Lazaro Cardenas,27.9872306097409
+16053,Morelia,Lazaro Cardenas,213.449339959049
+16014,Coahuayana,Manzanillo,81.3332572643453
+16015,Coalcom�n de V�zquez Pallares,Lazaro Cardenas,127.5218908375
+16016,Coeneo,Lazaro Cardenas,213.793578788514
+16017,Contepec,Lazaro Cardenas,304.732340721212
+16083,Tanc�taro,Lazaro Cardenas,155.881994954513
+16082,Tac�mbaro,Lazaro Cardenas,164.570931735364
+16081,Susupuato,Lazaro Cardenas,232.145505336475
+16056,Nahuatzen,Lazaro Cardenas,191.883530740825
+16080,Senguio,Lazaro Cardenas,277.90228748102
+16057,Nocup�taro,Lazaro Cardenas,162.994306355183
+16034,Hidalgo,Lazaro Cardenas,243.271942046967
+16058,Nuevo Parangaricutiro,Lazaro Cardenas,163.28213231352
+16059,Nuevo Urecho,Lazaro Cardenas,139.394063106981
+16060,Numar�n,Lazaro Cardenas,257.43538260304
+16062,Pajacuar�n,Manzanillo,223.599850308276
+16063,Panind�cuaro,Lazaro Cardenas,232.518064450813
+16064,Par�cuaro,Lazaro Cardenas,125.017737734829
+16105,Vista Hermosa,Manzanillo,235.872726832927
+16065,Paracho,Lazaro Cardenas,190.740383849326
+16089,Tepalcatepec,Lazaro Cardenas,145.302038282923
+16061,Ocampo,Lazaro Cardenas,265.51620605332
+16055,M�gica,Lazaro Cardenas,114.950430453911
+16054,Morelos,Lazaro Cardenas,240.055637699401
+16030,Ecuandureo,Lazaro Cardenas,246.116645634606
+16029,Churumuco,Lazaro Cardenas,101.909012957865
+16028,Churintzio,Lazaro Cardenas,243.210004416227
+16027,Chuc�ndiro,Lazaro Cardenas,233.289386562678
+16026,Chinicuila,Manzanillo,100.745354489447
+16025,Chilchota,Lazaro Cardenas,208.214415965485
+16024,Cher�n,Lazaro Cardenas,200.254764039019
+16023,Chavinda,Manzanillo,224.980939360151
+16066,P�tzcuaro,Lazaro Cardenas,182.882240111311
+16068,Perib�n,Lazaro Cardenas,175.501155031005
+16069,La Piedad,Lazaro Cardenas,262.779560948434
+16070,Pur�pero,Lazaro Cardenas,219.65092254171
+16071,Puru�ndiro,Lazaro Cardenas,250.748256135674
+16073,Quiroga,Lazaro Cardenas,205.945902221108
+16091,Ting�ind�n,Manzanillo,207.455488766757
+16113,Jos� Sixto Verduzco,Lazaro Cardenas,264.832103371624
+16112,Zit�cuaro,Lazaro Cardenas,254.863955004854
+16085,Tanganc�cuaro,Lazaro Cardenas,214.832605490907
+16088,Tar�mbaro,Lazaro Cardenas,234.000368371917
+16092,Tiquicheo de Nicol�s Romero,Lazaro Cardenas,190.909299056829
+16093,Tlalpujahua,Lazaro Cardenas,290.581543090527
+16111,Ziracuaretiro,Lazaro Cardenas,167.7163071099
+16101,Tzitzio,Lazaro Cardenas,212.044276357921
+16100,Tzintzuntzan,Lazaro Cardenas,196.659756584852
+16095,Tocumbo,Manzanillo,192.688662249898
+16084,Tangamandapio,Manzanillo,216.588186981785
+16102,Uruapan,Lazaro Cardenas,167.287919226247
+16103,Venustiano Carranza,Manzanillo,211.236915529341
+16104,Villamar,Manzanillo,209.509074615168
+16094,Tlazazalca,Lazaro Cardenas,229.688336754522
+16047,Jungapeo,Lazaro Cardenas,240.386483401654
+16046,Ju�rez,Lazaro Cardenas,234.678260409712
+16048,Lagunillas,Lazaro Cardenas,198.710868987784
+17002,Atlatlahucan,Acapulco,255.679538211658
+17006,Cuautla,Acapulco,241.837546869981
+17028,Xochitepec,Acapulco,224.17240277353
+17022,Tetela del Volc�n,Acapulco,262.425133800042
+17009,Huitzilac,Acapulco,255.23777698388
+17016,Ocuituco,Acapulco,255.876123963451
+17008,Emiliano Zapata,Acapulco,231.513408384428
+17003,Axochiapan,Acapulco,223.783549703943
+17036,Hueyapan,Acapulco,259.953576479319
+17035,Xoxocotla,Acapulco,215.573104258399
+17025,Tlaquiltenango,Acapulco,203.987389899881
+17001,Amacuzac,Acapulco,201.116949488441
+17020,Tepoztl�n,Acapulco,251.997593326897
+17034,Coatetelco,Acapulco,218.779511736097
+17027,Totolapan,Acapulco,261.185870755512
+17030,Yecapixtla,Acapulco,249.296031076674
+17026,Tlayacapan,Acapulco,254.045723161133
+17031,Zacatepec,Acapulco,214.338885295973
+17021,Tetecala,Acapulco,211.297320226129
+17019,Tepalcingo,Acapulco,220.424224712326
+17023,Tlalnepantla,Acapulco,262.03669696615
+17017,Puente de Ixtla,Acapulco,200.038925076449
+17015,Miacatl�n,Acapulco,226.645026689931
+17013,Jonacatepec de Leandro Valle,Acapulco,233.45742149549
+17011,Jiutepec,Acapulco,239.462342696584
+17010,Jantetelco,Acapulco,237.950437391474
+17018,Temixco,Acapulco,231.39404016077
+17029,Yautepec,Acapulco,242.511052219381
+17012,Jojutla,Acapulco,206.248158266013
+17024,Tlaltizap�n de Zapata,Acapulco,223.163257549737
+17007,Cuernavaca,Acapulco,241.858394503014
+17005,Coatl�n del R�o,Acapulco,214.594666639
+17004,Ayala,Acapulco,230.002159500428
+17014,Mazatepec,Acapulco,211.929413478827
+17032,Zacualpan de Amilpas,Acapulco,250.082400782254
+17033,Temoac,Acapulco,243.581007935066
+18001,Acaponeta,Mazatlan,144.05070541764
+18009,Del Nayar,Puerto Vallarta,178.95485263007
+18010,Rosamorada,Puerto Vallarta,166.287679014447
+18011,Ru�z,Puerto Vallarta,155.413370966265
+18017,Tepic,Puerto Vallarta,120.123820735547
+18018,Tuxpan,Puerto Vallarta,149.326374367242
+18019,La Yesca,Puerto Vallarta,154.782223611785
+18004,Compostela,Puerto Vallarta,61.0489453944086
+18013,San Pedro Lagunillas,Puerto Vallarta,80.8447480798849
+18008,Xalisco,Puerto Vallarta,91.9722101922806
+18005,Huajicori,Mazatlan,128.556510594732
+18006,Ixtl�n del R�o,Puerto Vallarta,110.034470257551
+18007,Jala,Puerto Vallarta,109.949336394506
+18014,Santa Mar�a del Oro,Puerto Vallarta,107.952925626438
+18015,Santiago Ixcuintla,Puerto Vallarta,137.135787180104
+18016,Tecuala,Mazatlan,132.737360705774
+18003,Amatl�n de Ca�as,Puerto Vallarta,93.7064055704494
+18012,San Blas,Puerto Vallarta,107.813068839209
+18020,Bah�a de Banderas,Puerto Vallarta,25.5921387171257
+18002,Ahuacatl�n,Puerto Vallarta,85.8549249822226
+19029,Hualahuises,Altamira,324.717944512045
+19048,Santa Catarina,Altamira,434.725920129503
+19044,Sabinas Hidalgo,Altamira,509.549917768379
+19042,Los Ramones,Altamira,393.046636033819
+19023,General Trevi�o,Altamira,443.66854542534
+19022,General Ter�n,Altamira,347.842894231788
+19047,Hidalgo,Altamira,470.667745023839
+19049,Santiago,Altamira,402.896533490525
+19009,Cadereyta Jim�nez,Altamira,396.936172144537
+19032,Lampazos de Naranjo,Altamira,568.656877113876
+19031,Ju�rez,Altamira,416.648775037759
+19027,Los Herreras,Altamira,412.074196274145
+19020,General Bravo,Altamira,381.466808777773
+19041,Pesquer�a,Altamira,420.235838909435
+19040,Par�s,Altamira,487.527842075697
+19039,Monterrey,Altamira,430.359723764783
+19046,San Nicol�s de los Garza,Altamira,436.27418634116
+19019,San Pedro Garza Garc�a,Altamira,434.166345482616
+19037,Mina,Altamira,515.775922231465
+19010,El Carmen,Altamira,456.1975204291
+19021,General Escobedo,Altamira,448.941541211474
+19012,Ci�nega de Flores,Altamira,453.894459615766
+19002,Agualeguas,Altamira,462.512800608989
+19005,An�huac,Altamira,581.283866693312
+19024,General Zaragoza,Altamira,249.187988042614
+19026,Guadalupe,Altamira,426.787639248867
+19003,Los Aldamas,Altamira,424.958472960026
+19004,Allende,Altamira,382.973422735389
+19025,General Zuazua,Altamira,445.001504886256
+19015,Doctor Coss,Altamira,403.754773681388
+19007,Aramberri,Altamira,283.846873071119
+19018,Garc�a,Altamira,466.045996922146
+19051,Villaldama,Altamira,508.967718574441
+19006,Apodaca,Altamira,436.760871280506
+19011,Cerralvo,Altamira,439.877412465939
+19001,Abasolo,Altamira,462.614803344317
+19017,Galeana,Altamira,361.759646059122
+19016,Doctor Gonz�lez,Altamira,422.418283810149
+19050,Vallecillo,Altamira,505.233568009357
+19034,Mar�n,Altamira,432.700361877738
+19035,Melchor Ocampo,Altamira,428.729362707001
+19028,Higueras,Altamira,449.583941124303
+19033,Linares,Altamira,313.29214619718
+19036,Mier y Noriega,Altamira,258.568612025964
+19043,Rayones,Altamira,368.358313549027
+19014,Doctor Arroyo,Altamira,294.056421756476
+19038,Montemorelos,Altamira,354.260611054851
+19008,Bustamante,Altamira,529.652419035013
+19013,China,Altamira,351.012403668832
+19045,Salinas Victoria,Altamira,475.660140350603
+19030,Iturbide,Altamira,313.988914940317
+20125,San Carlos Yautepec,Salina Cruz,85.970274299299
+20481,Santiago Nuyo�,Acapulco,232.184352337401
+20517,Santo Domingo Tepuxtepec,Salina Cruz,126.338536524808
+20524,Santo Domingo Yodohino,Veracruz,239.682660621311
+20378,Santa Cruz Mixtepec,Salina Cruz,194.71485942433
+20054,Magdalena Zahuatl�n,Veracruz,231.157480505053
+20542,Taniche,Salina Cruz,173.53393160445
+20237,San Marcos Arteaga,Acapulco,237.078983841557
+20489,Santiago Tetepec,Acapulco,247.212028795191
+20544,Teococuilco de Marcos P�rez,Salina Cruz,202.734210209666
+20490,Santiago Texcalcingo,Veracruz,140.837152881908
+20333,San Pedro Totol�pam,Salina Cruz,122.87950562063
+20334,Villa de Tututepec,Salina Cruz,250.215302712899
+20562,Magdalena Yodocono de Porfirio D�az,Veracruz,241.740795469082
+20133,San Esteban Atatlahuca,Acapulco,240.034023563325
+20134,San Felipe Jalapa de D�az,Veracruz,132.103492355493
+20138,San Francisco Cajonos,Salina Cruz,159.666773381182
+20149,San Francisco Sola,Salina Cruz,186.283282766791
+20161,San Jer�nimo Sosola,Veracruz,221.846483051551
+20159,San Jer�nimo Coatl�n,Salina Cruz,189.281783545615
+20437,Santa Mar�a Tlahuitoltepec,Salina Cruz,138.896464992945
+20441,Santa Mar�a Xadani,Salina Cruz,28.6154500966898
+20446,Santa Mar�a Yucuhiti,Acapulco,227.811229306695
+20447,Santa Mar�a Zacatepec,Acapulco,209.022161696817
+20469,Santiago Juxtlahuaca,Acapulco,207.376067432075
+20511,Santo Domingo Nuxa�,Salina Cruz,228.191872859703
+20513,Santo Domingo Petapa,Salina Cruz,76.0929764093232
+20278,San Miguel Soyaltepec,Veracruz,109.721261351319
+20457,Santiago Camotl�n,Minatitlan,172.917682744433
+20163,San Jer�nimo Tec�atl,Veracruz,143.024662918224
+20166,San Jos� Chiltepec,Veracruz,142.273291021122
+20506,Santo Domingo Albarradas,Salina Cruz,147.111140751974
+20482,Santiago Pinotepa Nacional,Acapulco,202.987548900672
+20508,Santo Domingo Chihuit�n,Salina Cruz,51.3463554469557
+20205,San Juan Lalana,Minatitlan,135.822720057619
+20271,San Miguel Mixtepec,Salina Cruz,197.766771551057
+20329,San Pedro Teozacoalco,Salina Cruz,239.673372520699
+20330,San Pedro Teutila,Veracruz,143.744834852254
+20246,San Mateo Cajonos,Salina Cruz,152.39492624742
+20277,Villa Sola de Vega,Salina Cruz,202.20001759883
+20545,Teotitl�n de Flores Mag�n,Veracruz,159.03923153644
+20546,Teotitl�n del Valle,Salina Cruz,171.566986057012
+20547,Teotongo,Veracruz,218.703596713368
+20170,San Jos� Lachiguiri,Salina Cruz,124.060737740177
+20230,San Lorenzo Victoria,Acapulco,210.996673626365
+20168,San Jos� Estancia Grande,Acapulco,186.411045819802
+20184,San Juan Bautista Tuxtepec,Veracruz,129.742217290229
+20185,San Juan Cacahuatepec,Acapulco,190.12519671444
+20404,Santa Mar�a Chacho�pam,Veracruz,216.586962167006
+20407,Santa Mar�a Chimalapa,Minatitlan,107.484794547494
+20186,San Juan Cieneguilla,Acapulco,209.410156591508
+20214,San Juan Quiotepec,Veracruz,177.945526507722
+20220,San Juan Tepeuxila,Veracruz,174.76504145813
+20227,San Lorenzo Cacaotepec,Salina Cruz,201.512794866361
+20261,San Miguel Amatitl�n,Acapulco,233.528603166437
+20552,Tlacotepec Plumas,Veracruz,204.173298441011
+20262,San Miguel Amatl�n,Salina Cruz,176.177876441158
+20266,San Miguel del Puerto,Salina Cruz,98.9836952049777
+20550,San Jer�nimo Tlacochahuaya,Salina Cruz,171.39916391196
+20253,San Mateo Pi�as,Salina Cruz,123.741511356239
+20254,San Mateo R�o Hondo,Salina Cruz,141.832405298365
+20272,San Miguel Panixtlahuaca,Salina Cruz,235.42396672726
+20273,San Miguel Peras,Salina Cruz,210.994354570189
+20275,San Miguel Quetzaltepec,Salina Cruz,108.855097795866
+20551,Tlacolula de Matamoros,Salina Cruz,146.396326222168
+20357,Santa Ana Tavela,Salina Cruz,87.6398507272186
+20502,Santiago Zacatepec,Salina Cruz,135.162616669457
+20553,Tlalixtac de Cabrera,Salina Cruz,182.676300752298
+20265,San Miguel Chimalapa,Salina Cruz,100.08543416865
+20493,Santiago Tillo,Veracruz,228.824025190685
+20318,San Pedro Mixtepec,Salina Cruz,201.495698117143
+20327,San Pedro Tapanatepec,Salina Cruz,106.030779587946
+20554,Totontepec Villa de Morelos,Salina Cruz,148.020861970271
+20555,Trinidad Zaachila,Salina Cruz,189.773941593871
+20556,La Trinidad Vista Hermosa,Veracruz,213.722634229728
+20018,Concepci�n Buenavista,Veracruz,192.431746652643
+20036,Guevea de Humboldt,Salina Cruz,77.0755329514139
+20338,Villa de Etla,Salina Cruz,204.527356768018
+20344,San Sebasti�n Coatl�n,Salina Cruz,178.978509644258
+20366,Santa Catarina Loxicha,Salina Cruz,162.809299820637
+20377,Santa Cruz Itundujia,Acapulco,240.445018719272
+20451,Santiago Apoala,Veracruz,201.669623536195
+20005,Asunci�n Ixtaltepec,Salina Cruz,60.6598203665529
+20558,Valerio Trujano,Veracruz,182.697513675294
+20561,Yaxe,Salina Cruz,146.1557176215
+20056,M�rtires de Tacubaya,Acapulco,184.123931691903
+20563,Yogana,Salina Cruz,173.463668385425
+20497,Santiago Yaitepec,Salina Cruz,217.967906935674
+20549,"Heroica Villa Tezoatl�n de Segura y Luna, Cuna de la Independencia de Oaxaca",Acapulco,235.087331338471
+20564,Yutanduchi de Guerrero,Salina Cruz,245.333638180035
+20565,Villa de Zaachila,Salina Cruz,188.319746660512
+20099,San Andr�s Tepetlapa,Acapulco,187.304070755411
+20491,Santiago Textitl�n,Salina Cruz,233.450840109109
+20031,Tamazul�pam del Esp�ritu Santo,Salina Cruz,130.302310144094
+20279,San Miguel Suchixtepec,Salina Cruz,134.951391655777
+20401,Santa Mar�a Colotepec,Salina Cruz,187.378860792659
+20367,Santa Catarina Mechoac�n,Acapulco,230.499054344202
+20500,Santiago Yosond�a,Acapulco,256.001812444892
+20503,Santiago Zoochila,Salina Cruz,161.512842361171
+20379,Santa Cruz Nundaco,Acapulco,238.264717145965
+20494,Santiago Tlazoyaltepec,Salina Cruz,211.641110480425
+20499,Santiago Yolom�catl,Veracruz,244.69450483831
+20058,Mazatl�n Villa de Flores,Veracruz,153.375053128344
+20059,Miahuatl�n de Porfirio D�az,Salina Cruz,155.884288223947
+20177,San Juan Bautista Cuicatl�n,Veracruz,184.030503767012
+20359,Santa Ana Yareni,Salina Cruz,203.716776819447
+20364,Santa Catarina Juquila,Salina Cruz,224.181731301336
+20569,Santa In�s de Zaragoza,Veracruz,238.259868585471
+20570,Zimatl�n de �lvarez,Salina Cruz,207.349303275114
+20567,Zapotitl�n Lagunas,Acapulco,192.823317688734
+20057,Mat�as Romero Avenda�o,Minatitlan,93.0703532161289
+20423,Santa Mar�a Nduayaco,Veracruz,245.498294802174
+20112,San Baltazar Chichic�pam,Salina Cruz,154.570751488085
+20510,Santo Domingo Ixcatl�n,Acapulco,256.810410335875
+20371,Santa Catarina Ticu�,Acapulco,256.588655411804
+20424,Santa Mar�a Ozolotepec,Salina Cruz,123.155808687806
+20406,Santa Mar�a Chilchotla,Veracruz,119.392703484638
+20410,Santa Mar�a Ecatepec,Salina Cruz,71.4933611902448
+20435,Santa Mar�a Tepantlali,Salina Cruz,120.967493469396
+20417,Santa Mar�a Jacatepec,Veracruz,149.443164841207
+20422,Santa Mar�a Nativitas,Veracruz,213.592655025997
+20439,Santa Mar�a Tonameca,Salina Cruz,164.509292937996
+20450,Santiago Amoltepec,Salina Cruz,253.190952861878
+20075,Reforma de Pineda,Salina Cruz,84.3968002625618
+20501,Santiago Yucuyachi,Acapulco,200.837974200547
+20504,Nuevo Zoqui�pam,Salina Cruz,196.130986915995
+20505,Santo Domingo Ingenio,Salina Cruz,67.7679749449637
+20251,San Mateo Nej�pam,Acapulco,183.384865906627
+20459,Villa de Santiago Chazumba,Veracruz,200.604336413302
+20477,Santiago Minas,Salina Cruz,222.887580889914
+20484,Santiago Tamazola,Acapulco,205.393203008474
+20485,Santiago Tapextla,Acapulco,166.705076674194
+20492,Santiago Tilantongo,Veracruz,255.26573301997
+20495,Santiago Xanica,Salina Cruz,110.445910559068
+20534,San Vicente Coatl�n,Salina Cruz,176.088419802877
+20537,Silacayo�pam,Acapulco,205.947347466188
+20543,Tataltepec de Vald�s,Salina Cruz,250.120234885338
+20548,Tepelmeme Villa de Morelos,Veracruz,180.640998573637
+20463,Santiago Huauclilla,Veracruz,212.851390622737
+20467,Santiago Jamiltepec,Acapulco,240.25402063429
+20559,San Juan Bautista Valle Nacional,Veracruz,156.71264067938
+20169,San Jos� Independencia,Veracruz,117.319224630422
+20117,San Bartolom� Loxicha,Salina Cruz,168.190552735463
+20512,Santo Domingo Ozolotepec,Salina Cruz,119.182605076559
+20514,Santo Domingo Roayaga,Salina Cruz,158.936662315148
+20118,San Bartolom� Quialana,Salina Cruz,160.580314372252
+20518,Santo Domingo Tlatay�pam,Veracruz,236.43358028152
+20440,Santa Mar�a Totolapilla,Salina Cruz,67.2083688441706
+20568,Zapotitl�n Palmas,Veracruz,231.379034750991
+20521,Santo Domingo Tonaltepec,Veracruz,218.393900465966
+20001,Abejones,Veracruz,196.508684268893
+20256,San Mateo Tlapiltepec,Veracruz,206.335021803317
+20003,Asunci�n Cacalotepec,Salina Cruz,123.392479717715
+20263,San Miguel Coatl�n,Salina Cruz,158.293111168741
+20004,Asunci�n Cuyotepeji,Veracruz,213.305653472058
+20007,Asunci�n Ocotl�n,Salina Cruz,175.777422596835
+20267,San Miguel del R�o,Salina Cruz,194.878827188135
+20011,Calihual�,Acapulco,194.536486006358
+20027,Chiquihuitl�n de Benito Ju�rez,Veracruz,148.604051617544
+20030,El Espinal,Salina Cruz,37.4141887087998
+20519,Santo Domingo Tomaltepec,Salina Cruz,179.058901399546
+20034,Guadalupe de Ram�rez,Acapulco,213.049052795271
+20013,Ci�nega de Zimatl�n,Salina Cruz,185.558776538913
+20460,Santiago Cho�pam,Minatitlan,152.836761874023
+20044,Loma Bonita,Veracruz,135.181254585733
+20017,La Compa��a,Salina Cruz,182.256391533776
+20507,Santo Domingo Armenta,Acapulco,177.057994741468
+20049,Magdalena Ocotl�n,Salina Cruz,172.552372890257
+20520,Santo Domingo Tonal�,Acapulco,226.590227782068
+20019,Concepci�n P�palo,Veracruz,165.936315780059
+20022,Cosoltepec,Veracruz,211.647789342651
+20024,Cuyamecalco Villa de Zaragoza,Veracruz,156.497873921679
+20025,Chahuites,Salina Cruz,107.078839867817
+20026,Chalcatongo de Hidalgo,Acapulco,253.039748062612
+20029,Eloxochitl�n de Flores Mag�n,Veracruz,135.681192996411
+20032,Fresnillo de Trujano,Acapulco,225.91387326906
+20515,Santo Domingo Tehuantepec,Salina Cruz,21.3726884366146
+20516,Santo Domingo Teojomulco,Salina Cruz,226.489415146151
+20033,Guadalupe Etla,Salina Cruz,204.226909097784
+20050,Magdalena Pe�asco,Acapulco,256.973129668588
+20035,Guelatao de Ju�rez,Salina Cruz,187.961165345566
+20051,Magdalena Teitipac,Salina Cruz,165.55602687145
+20536,San Vicente Nu��,Veracruz,239.409981023666
+20047,Santa Magdalena Jicotl�n,Veracruz,209.910502875807
+20037,Mesones Hidalgo,Acapulco,205.095419828933
+20040,Huautepec,Veracruz,142.419742526106
+20041,Huautla de Jim�nez,Veracruz,136.358524138485
+20042,Ixtl�n de Ju�rez,Veracruz,190.017842445017
+20045,Magdalena Apasco,Salina Cruz,209.694122859625
+20053,Magdalena Tlacotepec,Salina Cruz,38.5001470758105
+20046,Magdalena Jaltepec,Veracruz,244.549873587472
+20523,Santo Domingo Yanhuitl�n,Veracruz,224.787554285147
+20048,Magdalena Mixtepec,Salina Cruz,199.476491551994
+20522,Santo Domingo Xagac�a,Salina Cruz,157.505784804209
+20456,Santiago Cacaloxtepec,Veracruz,234.589365601889
+20060,Mixistl�n de la Reforma,Salina Cruz,146.681064573608
+20061,Monjas,Salina Cruz,154.653367722676
+20062,Natividad,Salina Cruz,181.318802456645
+20063,Nazareno Etla,Salina Cruz,206.906413335862
+20065,Ixpantepec Nieves,Acapulco,216.605547456821
+20069,La Pe,Salina Cruz,177.606991211237
+20070,Pinotepa de Don Luis,Acapulco,215.62752286194
+20071,Pluma Hidalgo,Salina Cruz,134.216676474301
+20096,San Andr�s Sinaxtla,Veracruz,226.163562437217
+20072,San Jos� del Progreso,Salina Cruz,166.175309310674
+20097,San Andr�s Solaga,Salina Cruz,164.318100301584
+20098,San Andr�s Teotil�lpam,Veracruz,147.396102681051
+20074,Santa Catarina Quioquitani,Salina Cruz,115.498462744811
+20076,La Reforma,Acapulco,221.844296254367
+20190,San Juan Cotzoc�n,Minatitlan,116.409711785713
+20078,Rojas de Cuauht�moc,Salina Cruz,179.004970573434
+20077,Reyes Etla,Salina Cruz,207.727039228853
+20081,San Agust�n Atenango,Acapulco,221.954558268506
+20094,San Andr�s Nuxi�o,Salina Cruz,231.160846766772
+20080,San Agust�n Amatengo,Salina Cruz,176.661922239258
+20084,San Agust�n Etla,Salina Cruz,198.325934505332
+20082,San Agust�n Chayuco,Acapulco,231.367993998249
+20086,San Agust�n Tlacotepec,Acapulco,260.273729562507
+20083,San Agust�n de las Juntas,Salina Cruz,182.966720893828
+20092,San Andr�s Ixtlahuaca,Salina Cruz,203.237433149792
+20087,San Agust�n Yatareni,Salina Cruz,187.478632737226
+20089,San Andr�s Dinicuiti,Veracruz,233.694320353038
+20090,San Andr�s Huaxpaltepec,Acapulco,222.255255820508
+20091,San Andr�s Huay�pam,Salina Cruz,189.229531420365
+20095,San Andr�s Paxtl�n,Salina Cruz,141.769116917995
+20100,San Andr�s Ya�,Salina Cruz,159.211702076478
+20101,San Andr�s Zabache,Salina Cruz,183.797408874137
+20102,San Andr�s Zautla,Salina Cruz,213.720856021057
+20233,San Lucas Quiavin�,Salina Cruz,155.321973636974
+20103,San Antonino Castillo Velasco,Salina Cruz,174.714503166022
+20104,San Antonino el Alto,Salina Cruz,210.371511163553
+20105,San Antonino Monte Verde,Acapulco,244.372049443052
+20107,San Antonio de la Cal,Salina Cruz,185.326961973057
+20108,San Antonio Huitepec,Salina Cruz,223.54327674705
+20109,San Antonio Nanahuat�pam,Veracruz,159.501231921129
+20110,San Antonio Sinicahua,Acapulco,253.497781925128
+20111,San Antonio Tepetlapa,Acapulco,203.991747718134
+20527,Santos Reyes P�palo,Veracruz,174.26587447188
+20116,San Bartolom� Ayautla,Veracruz,139.550340414306
+20114,San Baltazar Yatzachi el Bajo,Salina Cruz,158.797797789683
+20172,San Juan Achiutla,Veracruz,250.651094107175
+20115,San Bartolo Coyotepec,Salina Cruz,181.185283056034
+20413,Santa Mar�a Huatulco,Salina Cruz,116.952408228512
+20119,San Bartolom� Yucua�e,Veracruz,259.434235447381
+20120,San Bartolom� Zoogocho,Salina Cruz,163.177799831227
+20121,San Bartolo Soyaltepec,Veracruz,218.048535494979
+20014,Ciudad Ixtepec,Salina Cruz,51.9036694911867
+20015,Coatecas Altas,Salina Cruz,158.160113223154
+20123,San Bernardo Mixtepec,Salina Cruz,198.074984164562
+20122,San Bartolo Yautepec,Salina Cruz,82.9131197886431
+20528,Santos Reyes Tepejillo,Acapulco,220.331172768693
+20124,Heroica Villa de San Blas Atempa,Salina Cruz,21.9274150238749
+20129,San Crist�bal Suchixtlahuaca,Veracruz,209.948183190397
+20206,San Juan de los Cu�s,Veracruz,159.692169315093
+20126,San Crist�bal Amatl�n,Salina Cruz,127.42497038715
+20020,Constancia del Rosario,Acapulco,206.136752716128
+20127,San Crist�bal Amoltepec,Acapulco,254.922193913527
+20128,San Crist�bal Lachirioag,Salina Cruz,167.320464884887
+20529,Santos Reyes Yucun�,Acapulco,228.921181423441
+20131,San Dionisio Ocotepec,Salina Cruz,135.898743218185
+20130,San Dionisio del Mar,Salina Cruz,52.6326510615291
+20152,San Francisco Tlapancingo,Acapulco,190.720033311462
+20153,San Gabriel Mixtepec,Salina Cruz,197.813723663053
+20132,San Dionisio Ocotl�n,Salina Cruz,169.151838414668
+20135,San Felipe Tejal�pam,Salina Cruz,206.965240887837
+20136,San Felipe Usila,Veracruz,157.739873729971
+20137,San Francisco Cahuacu�,Salina Cruz,243.738173396668
+20139,San Francisco Chapulapa,Veracruz,157.163811069882
+20142,San Francisco Huehuetl�n,Veracruz,139.78683346143
+20140,San Francisco Chind�a,Veracruz,233.525163355915
+20141,San Francisco del Mar,Salina Cruz,78.3789253439987
+20160,San Jer�nimo Silacayoapilla,Veracruz,239.519066584997
+20143,San Francisco Ixhuat�n,Salina Cruz,76.2615525789206
+20144,San Francisco Jaltepetongo,Veracruz,238.037187795511
+20145,San Francisco Lachigol�,Salina Cruz,176.737297911391
+20531,Santo Tom�s Mazaltepec,Salina Cruz,212.408992492822
+20146,San Francisco Logueche,Salina Cruz,128.201012649878
+20147,San Francisco Nuxa�o,Veracruz,239.672068791489
+20148,San Francisco Ozolotepec,Salina Cruz,107.479787725237
+20150,San Francisco Telixtlahuaca,Veracruz,219.075441492274
+20151,San Francisco Teopan,Veracruz,207.787833306621
+20157,San Jacinto Amilpas,Salina Cruz,195.378406164904
+20248,San Mateo del Mar,Salina Cruz,17.170611866461
+20158,San Jacinto Tlacotepec,Salina Cruz,234.418400199985
+20162,San Jer�nimo Taviche,Salina Cruz,158.075949753988
+20164,San Jorge Nuchita,Acapulco,216.740244664267
+20176,San Juan Bautista Coixtlahuaca,Veracruz,202.572580735918
+20165,San Jos� Ayuquila,Veracruz,238.076227891908
+20167,San Jos� del Pe�asco,Salina Cruz,138.84426239267
+20530,Santo Tom�s Jalieza,Salina Cruz,171.915393674924
+20187,San Juan Coatz�spam,Veracruz,141.121627575157
+20171,San Jos� Tenango,Veracruz,128.109041407804
+20188,San Juan Colorado,Acapulco,219.297995034285
+20173,San Juan Atepec,Veracruz,195.766425818077
+20174,�nimas Trujano,Salina Cruz,185.55374402242
+20191,San Juan Chicomez�chil,Salina Cruz,185.997397708497
+20196,San Juan Evangelista Analco,Salina Cruz,197.590975368233
+20178,San Juan Bautista Guelache,Salina Cruz,204.222137430413
+20197,San Juan Guelav�a,Salina Cruz,167.602136111616
+20180,San Juan Bautista Lo de Soto,Acapulco,173.55463385651
+20204,San Juan Lajarcia,Salina Cruz,85.6726288230748
+20181,San Juan Bautista Suchitepec,Veracruz,207.453284164913
+20480,Santiago Nundiche,Acapulco,243.550368304289
+20182,San Juan Bautista Tlacoatzintepec,Veracruz,154.670859980175
+20183,San Juan Bautista Tlachichilco,Acapulco,189.955550173874
+20189,San Juan Comaltepec,Salina Cruz,151.831376187136
+20192,San Juan Chilateca,Salina Cruz,173.341310892497
+20193,San Juan del Estado,Salina Cruz,211.925562138788
+20464,Santiago Ihuitl�n Plumas,Veracruz,201.455399350203
+20194,San Juan del R�o,Salina Cruz,130.269739098628
+20195,San Juan Diuxi,Veracruz,250.834501158342
+20199,San Juan Ihualtepec,Acapulco,201.868975910155
+20200,San Juan Juquila Mixes,Salina Cruz,107.610057389606
+20201,San Juan Juquila Vijanos,Salina Cruz,173.793644643235
+20202,San Juan Lachao,Salina Cruz,205.041602440775
+20203,San Juan Lachigalla,Salina Cruz,150.49453859528
+20210,San Juan �um�,Acapulco,240.412068620901
+20208,San Juan Mixtepec,Acapulco,227.599028224527
+20209,San Juan Mixtepec,Salina Cruz,119.353589989801
+20566,San Mateo Yucutindoo,Salina Cruz,242.715996626696
+20215,San Juan Sayultepec,Veracruz,229.317556287699
+20218,San Juan Teita,Salina Cruz,258.398338526614
+20284,San Miguel Tilqui�pam,Salina Cruz,160.516407807642
+20216,San Juan Taba�,Salina Cruz,167.469035798895
+20217,San Juan Tamazola,Salina Cruz,235.079464428892
+20219,San Juan Teitipac,Salina Cruz,169.557035685726
+20221,San Juan Teposcolula,Veracruz,224.112604850112
+20222,San Juan Yae�,Salina Cruz,182.128864465468
+20223,San Juan Yatzona,Salina Cruz,172.945407293504
+20541,Tanetze de Zaragoza,Salina Cruz,178.202491180775
+20498,Santiago Yaveo,Minatitlan,106.00701664667
+20224,San Juan Yucuita,Veracruz,220.999535866613
+20225,San Lorenzo,Acapulco,224.612709169144
+20016,Coicoy�n de las Flores,Acapulco,187.151285978442
+20226,San Lorenzo Albarradas,Salina Cruz,136.799537948808
+20228,San Lorenzo Cuaunecuiltitla,Veracruz,136.716467464456
+20229,San Lorenzo Texmel�can,Salina Cruz,215.958986242503
+20231,San Lucas Camotl�n,Salina Cruz,100.076339031854
+20232,San Lucas Ojitl�n,Veracruz,131.28449643497
+20234,San Lucas Zoqui�pam,Veracruz,145.981416253178
+20235,San Luis Amatl�n,Salina Cruz,140.306666647711
+20236,San Marcial Ozolotepec,Salina Cruz,129.556086184857
+20239,San Mart�n Huamel�lpam,Veracruz,253.363924286135
+20240,San Mart�n Itunyoso,Acapulco,224.893952824095
+20241,San Mart�n Lachil�,Salina Cruz,183.578583376775
+20242,San Mart�n Peras,Acapulco,188.390384286406
+20243,San Mart�n Tilcajete,Salina Cruz,177.546646657419
+20244,San Mart�n Toxpalan,Veracruz,153.603340219163
+20249,San Mateo Yoloxochitl�n,Veracruz,140.562868795923
+20525,Santo Domingo Zanatepec,Salina Cruz,98.4027960888547
+20526,Santos Reyes Nopala,Salina Cruz,212.898119026202
+20245,San Mart�n Zacatepec,Acapulco,225.012599800698
+20269,San Miguel el Grande,Acapulco,248.114067772258
+20247,Capul�lpam de M�ndez,Salina Cruz,182.16062723067
+20250,San Mateo Etlatongo,Veracruz,230.134343676457
+20255,San Mateo Sindihui,Salina Cruz,249.53150658063
+20252,San Mateo Pe�asco,Acapulco,261.716742119067
+20257,San Melchor Betaza,Salina Cruz,156.670724982109
+20258,San Miguel Achiutla,Veracruz,252.987425901623
+20259,San Miguel Ahuehuetitl�n,Acapulco,193.611221869507
+20260,San Miguel Alo�pam,Veracruz,204.585188766502
+20268,San Miguel Ejutla,Salina Cruz,170.896375038496
+20276,San Miguel Santa Flor,Veracruz,158.099196172641
+20281,San Miguel Tecomatl�n,Veracruz,235.822867877481
+20274,San Miguel Piedras,Salina Cruz,233.300085300342
+20532,Santo Tom�s Ocotepec,Acapulco,230.949806326564
+20280,Villa Talea de Castro,Salina Cruz,172.507981785722
+20533,Santo Tom�s Tamazulapan,Salina Cruz,147.83737167498
+20368,Santa Catarina Minas,Salina Cruz,165.93163583963
+20282,San Miguel Tenango,Salina Cruz,37.8871702437469
+20052,Magdalena Tequisistl�n,Salina Cruz,52.6312596511652
+20283,San Miguel Tequixtepec,Veracruz,196.866191361919
+20535,San Vicente Lachix�o,Salina Cruz,203.571612693308
+20286,San Miguel Tlacotepec,Acapulco,214.815920370501
+20285,San Miguel Tlacamama,Acapulco,199.909966069435
+20288,San Miguel Yotao,Salina Cruz,179.493007836521
+20289,San Nicol�s,Salina Cruz,167.653691499408
+20290,San Nicol�s Hidalgo,Acapulco,217.148493692498
+20292,San Pablo Cuatro Venados,Salina Cruz,201.69488846291
+20380,Santa Cruz Papalutla,Salina Cruz,171.397252378376
+20294,San Pablo Huitzo,Salina Cruz,218.744618757811
+20043,Heroica Ciudad de Juchit�n de Zaragoza,Salina Cruz,37.2974186598142
+20295,San Pablo Huixtepec,Salina Cruz,186.062149242868
+20538,Sitio de Xitlapehua,Salina Cruz,144.701380040861
+20296,San Pablo Macuiltianguis,Veracruz,190.239190702802
+20297,San Pablo Tijaltepec,Salina Cruz,259.62741674617
+20304,San Pedro Coxcaltepec C�ntaros,Veracruz,212.5545751868
+20299,San Pablo Yaganiza,Salina Cruz,151.738607150136
+20300,San Pedro Amuzgos,Acapulco,198.129055946743
+20308,San Pedro Huilotepec,Salina Cruz,10.127805825922
+20301,San Pedro Ap�stol,Salina Cruz,175.72503264688
+20311,San Pedro Jaltepetongo,Veracruz,192.242771599673
+20302,San Pedro Atoyac,Acapulco,212.652028021959
+20303,San Pedro Cajonos,Salina Cruz,158.123205892488
+20305,San Pedro Comitancillo,Salina Cruz,33.0554198598514
+20321,San Pedro Nopala,Veracruz,216.539253486741
+20332,San Pedro Topiltepec,Veracruz,232.456347314351
+20307,San Pedro Huamelula,Salina Cruz,65.8666532348494
+20312,San Pedro Jicay�n,Acapulco,206.095796650759
+20313,San Pedro Jocotipac,Veracruz,187.744368061048
+20314,San Pedro Juchatengo,Salina Cruz,204.783190260321
+20079,Salina Cruz,Salina Cruz,3.62844521161433
+20331,San Pedro Tida�,Veracruz,245.350179518538
+20315,San Pedro M�rtir,Salina Cruz,173.050187931551
+20316,San Pedro M�rtir Quiechapa,Salina Cruz,116.651331440997
+20207,San Juan Mazatl�n,Salina Cruz,109.392314744688
+20317,San Pedro M�rtir Yucuxaco,Veracruz,251.01199708764
+20356,Santa Ana del Valle,Salina Cruz,164.243308321521
+20319,San Pedro Mixtepec,Salina Cruz,108.107050104448
+20320,San Pedro Molinos,Acapulco,255.17670161056
+20322,San Pedro Ocopetatillo,Veracruz,139.272736445279
+20323,San Pedro Ocotepec,Salina Cruz,112.31717995518
+20325,San Pedro Quiatoni,Salina Cruz,111.158951110656
+20326,San Pedro Sochi�pam,Veracruz,161.927503013369
+20328,San Pedro Taviche,Salina Cruz,151.960969706583
+20335,San Pedro Yaneri,Salina Cruz,187.548956622122
+20336,San Pedro Y�lox,Veracruz,177.21467810744
+20339,San Pedro y San Pablo Teposcolula,Veracruz,236.931009704899
+20340,San Pedro y San Pablo Tequixtepec,Veracruz,206.594546831315
+20341,San Pedro Yucunama,Veracruz,229.207583041112
+20342,San Raymundo Jalpan,Salina Cruz,188.871553293422
+20343,San Sebasti�n Abasolo,Salina Cruz,174.997217371896
+20345,San Sebasti�n Ixcapa,Acapulco,193.608970394216
+20346,San Sebasti�n Nicananduta,Veracruz,247.191552624131
+20347,San Sebasti�n R�o Hondo,Salina Cruz,130.890980846304
+20539,Soledad Etla,Salina Cruz,205.416437923781
+20211,San Juan Ozolotepec,Salina Cruz,108.105521816559
+20212,San Juan Petlapa,Minatitlan,161.845280363863
+20213,San Juan Quiahije,Salina Cruz,231.161491101587
+20348,San Sebasti�n Tecomaxtlahuaca,Acapulco,203.32241784642
+20349,San Sebasti�n Teitipac,Salina Cruz,175.939220225568
+20540,Villa de Tamazul�pam del Progreso,Veracruz,226.457324498442
+20350,San Sebasti�n Tutla,Salina Cruz,185.429562091311
+20352,San Sim�n Zahuatl�n,Acapulco,232.809019184303
+20353,Santa Ana,Salina Cruz,164.634757667068
+20354,Santa Ana Ateixtlahuaca,Veracruz,134.150609820681
+20355,Santa Ana Cuauht�moc,Veracruz,151.368043240443
+20358,Santa Ana Tlapacoyan,Salina Cruz,188.551892088109
+20360,Santa Ana Zegache,Salina Cruz,179.561737595766
+20361,Santa Catalina Quier�,Salina Cruz,112.813144371543
+20362,Santa Catarina Cuixtla,Salina Cruz,155.478427962945
+20363,Santa Catarina Ixtepeji,Salina Cruz,187.085052749616
+20369,Santa Catarina Quian�,Salina Cruz,181.764365587315
+20370,Santa Catarina Tayata,Veracruz,255.164880765284
+20381,Santa Cruz Tacache de Mina,Acapulco,216.593689836368
+20372,Santa Catarina Yosonot�,Acapulco,241.452295214118
+20373,Santa Catarina Zapoquila,Veracruz,198.993877865133
+20374,Santa Cruz Acatepec,Veracruz,139.893720778516
+20293,San Pablo Etla,Salina Cruz,197.333779817231
+20375,Santa Cruz Amilpas,Salina Cruz,186.108690011877
+20376,Santa Cruz de Bravo,Acapulco,199.377276876042
+20382,Santa Cruz Tacahua,Salina Cruz,255.40035294078
+20383,Santa Cruz Tayata,Veracruz,252.453067440768
+20384,Santa Cruz Xitla,Salina Cruz,159.135884254266
+20386,Santa Cruz Zenzontepec,Salina Cruz,246.445643008973
+20387,Santa Gertrudis,Salina Cruz,183.226628256598
+20179,San Juan Bautista Jayacatl�n,Veracruz,207.514529604836
+20388,Santa In�s del Monte,Salina Cruz,195.382729294167
+20390,Santa Luc�a del Camino,Salina Cruz,187.604319512163
+20408,Santa Mar�a del Rosario,Acapulco,253.74343114832
+20391,Santa Luc�a Miahuatl�n,Salina Cruz,151.934857845751
+20418,Santa Mar�a Jalapa del Marqu�s,Salina Cruz,48.4890267732184
+20392,Santa Luc�a Monteverde,Acapulco,234.747995260066
+20393,Santa Luc�a Ocotl�n,Salina Cruz,168.5615034692
+20394,Santa Mar�a Alotepec,Salina Cruz,122.293117746511
+20395,Santa Mar�a Apazco,Veracruz,201.022015448847
+20396,Santa Mar�a la Asunci�n,Veracruz,141.214221326477
+20397,Heroica Ciudad de Tlaxiaco,Acapulco,242.383730458561
+20398,Ayoquezco de Aldama,Salina Cruz,189.358019166014
+20399,Santa Mar�a Atzompa,Salina Cruz,197.610086924033
+20400,Santa Mar�a Camotl�n,Veracruz,217.53836155679
+20402,Santa Mar�a Cortijo,Acapulco,179.068759752023
+20154,San Ildefonso Amatl�n,Salina Cruz,134.725527179429
+20155,San Ildefonso Sola,Salina Cruz,193.409558627268
+20156,San Ildefonso Villa Alta,Salina Cruz,166.812399404487
+20403,Santa Mar�a Coyotepec,Salina Cruz,184.101629585567
+20419,Santa Mar�a Jaltianguis,Salina Cruz,194.893840280793
+20405,Villa de Chilapa de D�az,Veracruz,238.498469434001
+20409,Santa Mar�a del Tule,Salina Cruz,180.380034027773
+20264,San Miguel Chicahua,Veracruz,207.313374122935
+20411,Santa Mar�a Guelac�,Salina Cruz,176.325408377125
+20106,San Antonio Acutla,Veracruz,216.130347046972
+20198,San Juan Guichicovi,Salina Cruz,98.6458564107222
+20365,Santa Catarina Lachatao,Salina Cruz,178.243677226536
+20002,Acatl�n de P�rez Figueroa,Veracruz,93.1983598531865
+20006,Asunci�n Nochixtl�n,Veracruz,222.628976544131
+20008,Asunci�n Tlacolulita,Salina Cruz,60.8989132634904
+20009,Ayotzintepec,Veracruz,164.446800011691
+20010,El Barrio de la Soledad,Salina Cruz,70.8001275034079
+20055,Mariscala de Ju�rez,Acapulco,220.688987508178
+20412,Santa Mar�a Guienagati,Salina Cruz,65.1295918879186
+20414,Santa Mar�a Huazolotitl�n,Acapulco,225.6876984971
+20415,Santa Mar�a Ipalapa,Acapulco,207.97432508407
+20287,San Miguel Tulancingo,Veracruz,211.77233347747
+20291,San Pablo Coatl�n,Salina Cruz,170.044924293725
+20298,San Pablo Villa de Mitla,Salina Cruz,146.747049303961
+20385,Santa Cruz Xoxocotl�n,Salina Cruz,189.99552369138
+20416,Santa Mar�a Ixcatl�n,Veracruz,184.469073429017
+20420,Santa Mar�a Lachix�o,Salina Cruz,206.494275893471
+20023,Cuil�pam de Guerrero,Salina Cruz,194.557293957364
+20306,San Pedro el Alto,Salina Cruz,137.072309412195
+20310,San Pedro Ixtlahuaca,Salina Cruz,198.929611851774
+20421,Santa Mar�a Mixtequilla,Salina Cruz,29.6702324438965
+20309,San Pedro Ixcatl�n,Veracruz,123.36543524775
+20324,San Pedro Pochutla,Salina Cruz,136.397433035939
+20337,San Pedro y San Pablo Ayutla,Salina Cruz,137.508454090764
+20351,San Sim�n Almolongas,Salina Cruz,165.221206825736
+20425,Santa Mar�a P�palo,Veracruz,168.763993850783
+20426,Santa Mar�a Pe�oles,Salina Cruz,218.620917511818
+20427,Santa Mar�a Petapa,Salina Cruz,80.6172596712275
+20428,Santa Mar�a Quiegolani,Salina Cruz,92.3451234062513
+20432,Santa Mar�a Temaxcalapa,Salina Cruz,168.622241371374
+20429,Santa Mar�a Sola,Salina Cruz,200.314958688854
+20430,Santa Mar�a Tataltepec,Salina Cruz,257.656229018926
+20431,Santa Mar�a Tecomavaca,Veracruz,171.530424174091
+20021,Cosolapa,Veracruz,88.3923186397839
+20175,San Juan Bautista Atatlahuca,Veracruz,190.538942978412
+20270,San Miguel Huautla,Veracruz,192.46721881906
+20433,Santa Mar�a Temaxcaltepec,Salina Cruz,211.861084664861
+20436,Santa Mar�a Texcatitl�n,Veracruz,190.089302515753
+20452,Santiago Ap�stol,Salina Cruz,177.334103101419
+20442,Santa Mar�a Yalina,Salina Cruz,169.132228472752
+20438,Santa Mar�a Tlalixtac,Veracruz,155.217959980919
+20434,Santa Mar�a Teopoxco,Veracruz,143.913177481182
+20444,Santa Mar�a Yolotepec,Salina Cruz,253.94786302836
+20443,Santa Mar�a Yaves�a,Salina Cruz,172.627956193325
+20445,Santa Mar�a Yosoy�a,Acapulco,260.70424950175
+20448,Santa Mar�a Zaniza,Salina Cruz,236.567004243675
+20449,Santa Mar�a Zoquitl�n,Salina Cruz,132.366405905602
+20462,Santiago Huajolotitl�n,Veracruz,225.576172429018
+20453,Santiago Astata,Salina Cruz,48.8121420222934
+20454,Santiago Atitl�n,Salina Cruz,128.497496405387
+20455,Santiago Ayuquililla,Acapulco,239.471394659162
+20458,Santiago Comaltepec,Veracruz,177.494291886514
+20461,Santiago del R�o,Acapulco,205.253821162834
+20465,Santiago Ixcuintepec,Salina Cruz,93.5741394580938
+20466,Santiago Ixtayutla,Acapulco,240.863771984307
+20468,Santiago Jocotepec,Minatitlan,150.814755077762
+20470,Santiago Lachiguiri,Salina Cruz,75.6592278284978
+20471,Santiago Lalopa,Salina Cruz,177.804983244973
+20472,Santiago Laollaga,Salina Cruz,50.9307213924774
+20473,Santiago Laxopa,Salina Cruz,165.861486265615
+20474,Santiago Llano Grande,Acapulco,182.91666017431
+20475,Santiago Matatl�n,Salina Cruz,149.757689882996
+20476,Santiago Miltepec,Veracruz,214.969357243359
+20389,Santa In�s Yatzeche,Salina Cruz,180.854354750544
+20478,Santiago Nacaltepec,Veracruz,203.014638123859
+20479,Santiago Nejapilla,Veracruz,236.672846446409
+20012,Candelaria Loxicha,Salina Cruz,145.17783780545
+20028,Heroica Ciudad de Ejutla de Crespo,Salina Cruz,170.371349505794
+20039,Heroica Ciudad de Huajuapan de Le�n,Veracruz,230.477913168302
+20064,Nejapa de Madero,Salina Cruz,84.3611065529535
+20066,Santiago Niltepec,Salina Cruz,76.1709985423487
+20067,Oaxaca de Ju�rez,Salina Cruz,192.76189868834
+20068,Ocotl�n de Morelos,Salina Cruz,173.522652406281
+20073,Putla Villa de Guerrero,Acapulco,217.9069171778
+20085,San Agust�n Loxicha,Salina Cruz,153.477858304973
+20088,San Andr�s Cabecera Nueva,Acapulco,228.193051726837
+20483,Santiago Suchilquitongo,Salina Cruz,217.158880118502
+20486,Villa Tej�pam de la Uni�n,Veracruz,220.396119703257
+20093,San Andr�s Lagunas,Veracruz,231.376402411223
+20113,San Baltazar Loxicha,Salina Cruz,171.371289128089
+20487,Santiago Tenango,Salina Cruz,228.522273273322
+20488,Santiago Tepetlapa,Veracruz,205.188821705443
+20496,Santiago Xiacu�,Salina Cruz,176.579611064325
+20509,Santo Domingo de Morelos,Salina Cruz,157.894202695564
+20557,Uni�n Hidalgo,Salina Cruz,53.6794414283726
+20560,Villa D�az Ordaz,Salina Cruz,159.953644207331
+20038,Villa Hidalgo Yal�lag,Salina Cruz,151.967898901264
+20238,Heroico San Mart�n de los Cansecos,Salina Cruz,171.763631499432
+21180,Tlahuapan,Tuxpan,215.059044751753
+21080,Atlequizayan,Tuxpan,106.23026623194
+21087,Jolalpan,Acapulco,194.110187887513
+21088,Jonotla,Tuxpan,97.3639429716133
+21081,Ixcamilpa de Guerrero,Acapulco,184.415250504695
+21083,Ixtacamaxtitl�n,Tuxpan,154.406128816495
+21197,Xicotepec,Tuxpan,86.6469775593291
+21193,Tzicatlacoyan,Veracruz,205.367433899032
+21192,Tuzamapan de Galeana,Tuxpan,94.667296534086
+21215,Zongozotla,Tuxpan,114.147564940389
+21191,Tulcingo,Acapulco,205.255275884111
+21216,Zoquiapan,Tuxpan,102.963924982925
+21199,Xiutetelco,Tuxpan,135.957827327184
+21198,Xicotl�n,Acapulco,197.593873891938
+21178,Tlacuilotepec,Tuxpan,88.7338054556001
+21105,Ocotepec,Tuxpan,157.007810494391
+21132,San Mart�n Texmelucan,Tuxpan,214.943891217999
+21143,San Salvador el Verde,Tuxpan,224.490736553538
+21176,Tilapa,Acapulco,244.753737550655
+21174,Teziutl�n,Tuxpan,120.331772329385
+21171,Tepeyahualco de Cuauht�moc,Veracruz,187.633538928542
+21103,Nicol�s Bravo,Veracruz,141.804256272556
+21102,Nealtican,Tuxpan,236.065591266996
+21142,San Salvador el Seco,Veracruz,155.811593006098
+21101,Nauzontla,Tuxpan,111.028080005522
+21100,Naupan,Tuxpan,107.033531054401
+21099,Ca�ada Morelos,Veracruz,145.822819340893
+21098,Molcaxac,Veracruz,192.131022732035
+21001,Acajete,Veracruz,190.337148062821
+21182,Tlanepantla,Veracruz,188.304851956901
+21201,Xochiltepec,Veracruz,239.745296989082
+21110,Palmar de Bravo,Veracruz,153.057184559155
+21109,Pahuatl�n,Tuxpan,105.798477012486
+21067,Guadalupe Victoria,Veracruz,131.70621137425
+21147,Santa In�s Ahuatempan,Veracruz,220.381410874634
+21204,Yaon�huac,Tuxpan,114.160061715583
+21108,Oriental,Veracruz,153.083445876051
+21066,Guadalupe,Acapulco,231.149730904744
+21167,Tepetzintla,Tuxpan,120.432235970969
+21166,Tepeojuma,Veracruz,247.730896149498
+21065,General Felipe �ngeles,Veracruz,162.644831137418
+21181,Tlaltenango,Tuxpan,221.69639835525
+21064,Francisco Z. Mena,Tuxpan,50.5211736221133
+21148,Santa Isabel Cholula,Veracruz,238.297164416365
+21063,Esperanza,Veracruz,135.00444402649
+21217,Zoquitl�n,Veracruz,127.433411236243
+21207,Zacapoaxtla,Tuxpan,122.766367296056
+21214,Zinacatepec,Veracruz,150.052846313146
+21059,Chinantla,Acapulco,232.926425714547
+21058,Chilchotla,Veracruz,113.766515656269
+21057,Honey,Tuxpan,116.101806268428
+21056,Chila de la Sal,Acapulco,210.996516144454
+21107,Olintla,Tuxpan,96.9658935316451
+21106,Ocoyucan,Veracruz,231.964750094317
+21055,Chila,Veracruz,229.760795438695
+21200,Xochiapulco,Tuxpan,124.697480047738
+21051,Chietla,Acapulco,230.23377048598
+21050,Chichiquila,Veracruz,98.5148644502695
+21096,Mazapiltepec de Ju�rez,Veracruz,164.031091030774
+21095,La Magdalena Tlatlauquitepec,Veracruz,213.482552109206
+21094,Libres,Veracruz,164.830712044263
+21093,Lafragua,Veracruz,122.334488052526
+21092,Juan N. M�ndez,Veracruz,184.727141077865
+21091,Juan Galindo,Tuxpan,101.656834855947
+21208,Zacatl�n,Tuxpan,125.698123930484
+21090,Juan C. Bonilla,Tuxpan,225.513641094785
+21037,Coyotepec,Veracruz,197.901909901239
+21035,Coxcatl�n,Veracruz,148.080271832941
+21034,Coronango,Tuxpan,221.505953695516
+21033,Cohuecan,Acapulco,246.215699221913
+21032,Cohetzala,Acapulco,191.797928287824
+21031,Coatzingo,Veracruz,225.086653026312
+21030,Coatepec,Tuxpan,104.915011314185
+21029,Caxhuacan,Tuxpan,99.3960686586817
+21028,Camocuautla,Tuxpan,108.218015687731
+21020,Atoyatempan,Veracruz,191.985733459855
+21077,Hueytlalpan,Tuxpan,104.682211360732
+21074,Huejotzingo,Tuxpan,225.812603016844
+21022,Atzitzihuac�n,Acapulco,259.672633714893
+21025,Ayotoxco de Guerrero,Tuxpan,95.8824588471635
+21177,Tlacotepec de Benito Ju�rez,Veracruz,168.664972084212
+21075,Hueyapan,Tuxpan,113.829458724911
+21078,Huitzilan de Serd�n,Tuxpan,116.100570598727
+21079,Huitziltepec,Veracruz,187.996282344783
+21187,Tlaxco,Tuxpan,91.0004382881517
+21188,Tochimilco,Tuxpan,257.843711045386
+21189,Tochtepec,Veracruz,182.399937903161
+21190,Totoltepec de Guerrero,Veracruz,206.896199889909
+21194,Venustiano Carranza,Tuxpan,57.3229568733105
+21184,Tlapacoya,Tuxpan,101.657436939468
+21185,Tlapanal�,Acapulco,251.828609416218
+21082,Ixcaquixtla,Veracruz,196.031165186977
+21085,Iz�car de Matamoros,Acapulco,241.431573803779
+21104,Nopalucan,Veracruz,178.785639403507
+21122,San Felipe Teotlalcingo,Tuxpan,223.738549639113
+21123,San Felipe Tepatl�n,Tuxpan,101.213615636736
+21012,Aljojuca,Veracruz,145.998961242979
+21013,Altepexi,Veracruz,154.464667329705
+21007,Ahuatl�n,Veracruz,236.7815960127
+21011,Albino Zertuche,Acapulco,195.421889710902
+21018,Atexcal,Veracruz,187.783822590017
+21054,Chignautla,Tuxpan,134.50581329884
+21127,San Jer�nimo Xayacatl�n,Veracruz,218.794029111008
+21129,San Jos� Miahuatl�n,Veracruz,162.599979463968
+21130,San Juan Atenco,Veracruz,150.208817580859
+21213,Zihuateutla,Tuxpan,83.1663048695522
+21124,San Gabriel Chilac,Veracruz,164.066775554637
+21169,Tepexi de Rodr�guez,Veracruz,205.436954156504
+21159,Teopantl�n,Veracruz,228.978075547466
+21156,Tehuac�n,Veracruz,160.628673007871
+21155,Tecomatl�n,Acapulco,217.484131679732
+21154,Tecamachalco,Veracruz,172.390226120238
+21172,Tetela de Ocampo,Tuxpan,131.611813022429
+21179,Tlachichuca,Veracruz,128.409690688951
+21153,Tecali de Herrera,Veracruz,196.23125465797
+21151,Santo Tom�s Hueyotlipan,Veracruz,185.557661270735
+21121,San Diego la Mesa Tochimiltzingo,Veracruz,236.821937805529
+21202,Xochitl�n de Vicente Su�rez,Tuxpan,115.026722420305
+21203,Xochitl�n Todos Santos,Veracruz,181.985141348794
+21073,Huehuetl�n el Chico,Acapulco,211.80634084464
+21097,Mixtla,Veracruz,187.88834702774
+21036,Coyomeapan,Veracruz,134.263502915572
+21044,Cuyoaco,Tuxpan,150.915823752105
+21060,Domingo Arenas,Tuxpan,228.826992966783
+21061,Eloxochitl�n,Veracruz,113.481659608759
+21062,Epatl�n,Veracruz,244.9842001094
+21068,Hermenegildo Galeana,Tuxpan,98.5027268340379
+21072,Huehuetla,Tuxpan,96.6845083624984
+21160,Teotlalco,Acapulco,211.814535164903
+21161,Tepanco de L�pez,Veracruz,164.85719599224
+21024,Axutla,Acapulco,220.349971543533
+21186,Tlatlauquitepec,Tuxpan,123.097236387921
+21170,Tepeyahualco,Veracruz,143.131458207596
+21196,Xayacatl�n de Bravo,Veracruz,216.725042712593
+21117,Rafael Lara Grajales,Veracruz,177.066771560095
+21017,Atempan,Tuxpan,126.095478456225
+21019,Atlixco,Veracruz,246.353212065898
+21173,Teteles de �vila Castillo,Tuxpan,121.405760372657
+21175,Tianguismanalco,Tuxpan,243.613370864342
+21052,Chigmecatitl�n,Veracruz,211.859459301
+21069,Huaquechula,Veracruz,255.512159039054
+21168,Tepexco,Acapulco,240.692827474981
+21157,Tehuitzingo,Acapulco,239.968325729557
+21162,Tepango de Rodr�guez,Tuxpan,111.683661279114
+21209,Zapotitl�n,Veracruz,178.525813610222
+21118,Los Reyes de Ju�rez,Veracruz,179.848358496436
+21119,San Andr�s Cholula,Veracruz,227.733167856313
+21120,San Antonio Ca�ada,Veracruz,143.170348861151
+21125,San Gregorio Atzompa,Veracruz,233.730856702397
+21126,San Jer�nimo Tecuanipan,Tuxpan,236.138650654637
+21128,San Jos� Chiapa,Veracruz,167.84484407923
+21158,Tenampulco,Tuxpan,84.2291560823103
+21053,Chignahuapan,Tuxpan,146.646876556096
+21002,Acateno,Tuxpan,94.7687808766801
+21003,Acatl�n,Veracruz,237.929340544871
+21004,Acatzingo,Veracruz,172.758775018726
+21005,Acteopan,Acapulco,249.678873937296
+21006,Ahuacatl�n,Tuxpan,113.241044773752
+21008,Ahuazotepec,Tuxpan,124.655729516562
+21133,San Mart�n Totoltepec,Veracruz,241.620441506292
+21134,San Mat�as Tlalancaleca,Tuxpan,211.658112825639
+21135,San Miguel Ixitl�n,Veracruz,217.080153786674
+21137,San Nicol�s Buenos Aires,Veracruz,143.479555697351
+21138,San Nicol�s de los Ranchos,Tuxpan,240.395849992373
+21139,San Pablo Anicano,Acapulco,238.240638698888
+21140,San Pedro Cholula,Tuxpan,230.038166917324
+21141,San Pedro Yeloixtlahuaca,Veracruz,238.999787172105
+21205,Yehualtepec,Veracruz,169.578921837471
+21023,Atzitzintla,Veracruz,126.68617723581
+21116,Quimixtl�n,Veracruz,103.224604107218
+21115,Quecholac,Veracruz,160.4279155384
+21114,Puebla,Veracruz,216.017016602248
+21144,San Salvador Huixcolotla,Veracruz,175.143692385353
+21145,San Sebasti�n Tlacotepec,Veracruz,116.719380340656
+21146,Santa Catarina Tlaltempan,Veracruz,214.942740904806
+21149,Santiago Miahuatl�n,Veracruz,153.65368127952
+21150,Huehuetl�n el Grande,Veracruz,218.662367740196
+21010,Ajalpan,Veracruz,135.516236504096
+21014,Amixtl�n,Tuxpan,107.456902507161
+21015,Amozoc,Veracruz,202.880749782345
+21016,Aquixtla,Tuxpan,141.649585133682
+21021,Atzala,Acapulco,238.892181113587
+21026,Calpan,Tuxpan,233.088914356633
+21027,Caltepec,Veracruz,184.621470656347
+21165,Tepemaxalco,Acapulco,250.505517896339
+21152,Soltepec,Veracruz,169.873835378395
+21206,Zacapala,Veracruz,213.536159619006
+21211,Zaragoza,Tuxpan,134.312430310161
+21212,Zautla,Tuxpan,139.952277271521
+21163,Tepatlaxco de Hidalgo,Veracruz,196.812113600315
+21049,Chiconcuautla,Tuxpan,112.143698839035
+21048,Chiautzingo,Tuxpan,226.455229461941
+21047,Chiautla,Acapulco,211.992226317738
+21195,Vicente Guerrero,Veracruz,133.067051659447
+21164,Tepeaca,Veracruz,184.568071220029
+21046,Chapulco,Veracruz,147.494050397859
+21210,Zapotitl�n de M�ndez,Tuxpan,109.073974948855
+21136,San Miguel Xoxtla,Tuxpan,218.41340626215
+21045,Chalchicomula de Sesma,Veracruz,138.634957356821
+21043,Cuetzalan del Progreso,Tuxpan,102.615527366866
+21084,Ixtepec,Tuxpan,103.778606179442
+21086,Jalpan,Tuxpan,73.8076801422609
+21042,Cuayuca de Andrade,Veracruz,232.201220651183
+21113,Piaxtla,Acapulco,225.272211514098
+21131,San Juan Atzompa,Veracruz,206.041598868253
+21089,Jopala,Tuxpan,91.2705212000654
+21041,Cuautlancingo,Tuxpan,221.83805732876
+21040,Cuautinch�n,Veracruz,202.91862071747
+21039,Cuautempan,Tuxpan,121.822115861896
+21038,Cuapiaxtla de Madero,Veracruz,180.870389255084
+21112,Petlalcingo,Veracruz,225.935037665266
+21009,Ahuehuetitla,Acapulco,239.970919190163
+21076,Hueytamalco,Tuxpan,102.222643093287
+21183,Tlaola,Tuxpan,101.659391231746
+21071,Huauchinango,Tuxpan,110.220346587111
+21070,Huatlatlauca,Veracruz,211.619070365474
+21111,Pantepec,Tuxpan,66.1763240678849
+22002,Pinal de Amoles,Tampico,214.649403938746
+22010,Landa de Matamoros,Tampico,173.406358006602
+22006,Corregidora,Tuxpan,320.91476637883
+22003,Arroyo Seco,Tampico,203.578906814793
+22011,El Marqu�s,Tampico,299.900328650141
+22012,Pedro Escobedo,Tuxpan,293.609146179506
+22015,San Joaqu�n,Tampico,219.103009106512
+22016,San Juan del R�o,Tuxpan,278.499117908137
+22017,Tequisquiapan,Tuxpan,269.465921378222
+22018,Tolim�n,Tampico,257.955840333778
+22007,Ezequiel Montes,Tuxpan,258.946676819785
+22001,Amealco de Bonfil,Tuxpan,294.171422512373
+22014,Quer�taro,Tampico,314.58901723059
+22005,Col�n,Tuxpan,281.846707786353
+22004,Cadereyta de Montes,Tuxpan,235.524906657787
+22013,Pe�amiller,Tampico,238.002526529941
+22008,Huimilpan,Tuxpan,309.595868793151
+22009,Jalpan de Serra,Tampico,177.903341487974
+23001,Cozumel,San Miguel De Cozumel,8.50591587993869
+23003,Isla Mujeres,Puerto Morelos,58.1259586150979
+23002,Felipe Carrillo Puerto,Puerto Costa Maya,110.752218635615
+23005,Benito Ju�rez,Puerto Morelos,25.9661928762804
+23004,Oth�n P. Blanco,Puerto Costa Maya,86.4340316918451
+23011,Puerto Morelos,Puerto Morelos,27.4237628037088
+23008,Solidaridad,Punta Venado,27.8659760540553
+23010,Bacalar,Puerto Costa Maya,93.3016667982651
+23007,L�zaro C�rdenas,Puerto Morelos,56.8428047878168
+23006,Jos� Mar�a Morelos,Puerto Costa Maya,155.469265279705
+23009,Tulum,Punta Venado,62.6856362430408
+24050,Villa de Reyes,Tampico,324.09311878662
+24052,Villa Ju�rez,Tampico,240.379043054922
+24053,Axtla de Terrazas,Tampico,135.666443057195
+24054,Xilitla,Tampico,151.058762539343
+24055,Zaragoza,Tampico,290.856295399136
+24048,Villa de la Paz,Altamira,325.321927149205
+24015,Charcas,Altamira,345.492237435974
+24013,Ciudad Valles,Tampico,123.996521060916
+24009,Cerro de San Pedro,Tampico,300.204741859072
+24043,Tierra Nueva,Tampico,278.567638311042
+24042,Tanqui�n de Escobedo,Tampico,106.548468507014
+24012,Tancanhuitz,Tampico,130.18750564827
+24011,Ciudad Fern�ndez,Tampico,242.959914032595
+24010,Ciudad del Ma�z,Tampico,192.248335982737
+24008,Cerritos,Tampico,249.633465652065
+24007,Cedral,Altamira,330.490683342431
+24035,Soledad de Graciano S�nchez,Tampico,308.123476554955
+24041,Tanlaj�s,Tampico,113.181922862032
+24040,Tamu�n,Tampico,90.6323846232173
+24039,Tampamol�n Corona,Tampico,118.75283584116
+24038,Tampac�n,Tampico,126.840834706714
+24037,Tamazunchale,Tampico,143.819693156369
+24036,Tamasopo,Tampico,156.890622716719
+24006,Catorce,Altamira,352.868260195697
+24028,San Luis Potos�,Tampico,320.594599636044
+24031,Santa Catarina,Tampico,173.609733011248
+24030,San Nicol�s Tolentino,Tampico,267.249033443318
+24029,San Mart�n Chalchicuautla,Tampico,119.3411284797
+24026,San Antonio,Tampico,119.90029006452
+24005,C�rdenas,Tampico,188.368820295268
+24024,Rioverde,Tampico,225.487853349339
+24023,Ray�n,Tampico,185.855837836869
+24022,Moctezuma,Altamira,342.567238713771
+24021,Mexquitic de Carmona,Tampico,339.195337624034
+24017,Guadalc�zar,Altamira,255.703080214153
+24016,Ebano,Tampico,66.7776737012024
+24014,Coxcatl�n,Tampico,132.561557724021
+24033,Santo Domingo,Altamira,404.574052559124
+24001,Ahualulco del Sonido 13,Tampico,349.842777990154
+24057,Matlapa,Tampico,140.471145831511
+24051,Villa Hidalgo,Altamira,290.90233680396
+24058,El Naranjo,Altamira,155.994227089782
+24032,Santa Mar�a del R�o,Tampico,281.953276947887
+24027,San Ciro de Acosta,Tampico,221.330425185292
+24025,Salinas,Altamira,390.040419496389
+24056,Villa de Arista,Altamira,304.462981044432
+24047,Villa de Guadalupe,Altamira,305.177281098064
+24059,Villa de Pozos,Tampico,305.436164843252
+24034,San Vicente Tancuayalab,Tampico,88.4946285304194
+24002,Alaquines,Tampico,181.25594660298
+24003,Aquism�n,Tampico,139.722637325317
+24004,Armadillo de los Infante,Tampico,285.723962858233
+24046,Villa de Arriaga,Tampico,352.600003117572
+24018,Huehuetl�n,Tampico,138.437606274793
+24019,Lagunillas,Tampico,192.003003916756
+24020,Matehuala,Altamira,302.915498588034
+24044,Vanegas,Altamira,361.548871389567
+24045,Venado,Altamira,336.97830272777
+24049,Villa de Ramos,Altamira,420.710823445101
+25010,El Fuerte,Topolobampo,82.9922701323251
+25008,Elota,Mazatlan,102.997917849529
+25016,San Ignacio,Mazatlan,83.6804326828966
+25018,Navolato,Topolobampo,163.291894454898
+25003,Badiraguato,Topolobampo,167.830088148517
+25014,Rosario,Mazatlan,64.6049672650925
+25001,Ahome,Topolobampo,38.3359288629548
+25002,Angostura,Topolobampo,105.816151690375
+25020,Juan Jos� R�os,Topolobampo,23.4021945451147
+25019,Eldorado,Mazatlan,162.743876991079
+25009,Escuinapa,Mazatlan,91.63562884428
+25004,Concordia,Mazatlan,49.5005936075478
+25005,Cosal�,Mazatlan,147.177358151865
+25012,Mazatl�n,Mazatlan,31.7707234343234
+25007,Choix,Topolobampo,143.384200350525
+25013,Mocorito,Topolobampo,132.141298954369
+25015,Salvador Alvarado,Topolobampo,101.607756050537
+25006,Culiac�n,Mazatlan,184.768853963997
+25017,Sinaloa,Topolobampo,104.402820797232
+25011,Guasave,Topolobampo,52.7895904684788
+26066,Ures,Guaymas,168.103085974611
+26038,Moctezuma,Guaymas,232.123408474331
+26033,Huatabampo,Topolobampo,120.949371878593
+26056,San Miguel de Horcasitas,Guaymas,171.77039247304
+26031,Huachinera,Guaymas,312.756021708357
+26032,Hu�sabas,Guaymas,272.891909816166
+26070,General Plutarco El�as Calles,Guaymas,463.438326607054
+26064,Trincheras,Guaymas,273.268106089089
+26062,Suaqui Grande,Guaymas,114.05213802611
+26052,Sahuaripa,Guaymas,223.923507623717
+26051,Rosario,Guaymas,157.782801319061
+26037,Mazat�n,Guaymas,134.79464092842
+26021,La Colorada,Guaymas,103.721534815176
+26041,Nacozari de Garc�a,Guaymas,317.322670281479
+26043,Nogales,Guaymas,363.913325550258
+26034,Hu�pac,Guaymas,232.593396173587
+26016,Benjam�n Hill,Guaymas,251.417496201385
+26014,Bavi�cora,Guaymas,204.663066910501
+26015,Bavispe,Guaymas,352.268260729476
+26069,Y�cora,Guaymas,199.59463894187
+26009,Bacanora,Guaymas,184.972327450009
+26029,Guaymas,Guaymas,38.0198564020952
+26002,Agua Prieta,Guaymas,390.681911974676
+26057,San Pedro de la Cueva,Guaymas,192.88131478156
+26055,San Luis R�o Colorado,Santa Rosalia,556.356476266465
+26024,Divisaderos,Guaymas,240.953366907612
+26023,Cumpas,Guaymas,261.630904018728
+26001,Aconchi,Guaymas,219.055833835749
+26003,�lamos,Topolobampo,161.825495677785
+26030,Hermosillo,Guaymas,134.286451694556
+26022,Cucurpe,Guaymas,277.921496063205
+26025,Empalme,Guaymas,26.4269797514323
+26027,Fronteras,Guaymas,347.519561380479
+26005,Arivechi,Guaymas,211.370891866781
+26006,Arizpe,Guaymas,285.365504815232
+26035,Imuris,Guaymas,325.26719634783
+26068,Villa Pesqueira,Guaymas,159.351726923299
+26046,Oquitoa,Guaymas,323.383305250356
+26026,Etchojoa,Guaymas,157.210057815732
+26049,Quiriego,Guaymas,157.499900550512
+26071,Benito Ju�rez,Guaymas,138.338420342143
+26004,Altar,Guaymas,374.215552961314
+26063,Tepache,Guaymas,219.406964163868
+26028,Granados,Guaymas,257.483687762345
+26048,Puerto Pe�asco,Guaymas,461.727736416834
+26017,Caborca,Guaymas,358.754646165306
+26012,B�cum,Guaymas,77.0730838930439
+26044,�navas,Guaymas,152.170321698429
+26036,Magdalena,Guaymas,312.146663149623
+26013,Ban�michi,Guaymas,245.804249560967
+26010,Bacerac,Guaymas,334.718411296464
+26050,Ray�n,Guaymas,206.790421501923
+26072,San Ignacio R�o Muerto,Guaymas,84.0048545983337
+26061,Soyopa,Guaymas,160.419229824953
+26011,Bacoachi,Guaymas,318.452370277264
+26018,Cajeme,Guaymas,102.351169777492
+26047,Pitiquito,Guaymas,253.061570540625
+26019,Cananea,Guaymas,346.841673920721
+26020,Carb�,Guaymas,200.404368533239
+26053,San Felipe de Jes�s,Guaymas,224.635381353077
+26042,Navojoa,Topolobampo,167.141714926238
+26008,Bacad�huachi,Guaymas,278.413934454248
+26060,S�ric,Guaymas,376.615872857116
+26039,Naco,Guaymas,378.801276217167
+26059,Santa Cruz,Guaymas,364.803255361211
+26040,N�cori Chico,Guaymas,277.33627364493
+26067,Villa Hidalgo,Guaymas,299.535220069118
+26065,Tubutama,Guaymas,336.361138974898
+26007,Atil,Guaymas,327.103735116899
+26045,Opodepe,Guaymas,234.342979968158
+26054,San Javier,Guaymas,137.134182974599
+26058,Santa Ana,Guaymas,281.312018476239
+27006,Cunduac�n,Dos Bocas Terminal,39.4898231810096
+27001,Balanc�n,Ciudad Del Carmen,108.896831238432
+27016,Teapa,Dos Bocas Terminal,93.9262932940778
+27015,Tacotalpa,Frontera,111.592706929394
+27014,Para�so,Dos Bocas Terminal,6.00066760768639
+27012,Macuspana,Frontera,78.8416100626827
+27002,C�rdenas,Dos Bocas Terminal,53.9886358379665
+27003,Centla,Frontera,20.1480481430921
+27004,Centro,Dos Bocas Terminal,60.2174785145875
+27005,Comalcalco,Dos Bocas Terminal,20.5777962875252
+27007,Emiliano Zapata,Ciudad Del Carmen,104.722672691022
+27008,Huimanguillo,Nanchital,80.500850049683
+27009,Jalapa,Frontera,86.4254154142135
+27010,Jalpa de M�ndez,Dos Bocas Terminal,28.1146474793362
+27011,Jonuta,Ciudad Del Carmen,67.9756314152625
+27013,Nacajuca,Dos Bocas Terminal,39.2610760852622
+27017,Tenosique,Ciudad Del Carmen,146.731115024493
+28003,Altamira,Altamira,24.784490064571
+28041,Victoria,Altamira,190.414395967317
+28010,Cruillas,Altamira,245.10276743004
+28024,Mier,Altamira,458.253685127975
+28015,Gustavo D�az Ordaz,Altamira,412.509543382642
+28025,Miguel Alem�n,Altamira,433.889630928182
+28040,Valle Hermoso,Altamira,356.344641931492
+28023,M�ndez,Altamira,309.413489461994
+28031,Palmillas,Altamira,196.474298616274
+28039,Tula,Altamira,204.250738022902
+28038,Tampico,Tampico,7.73064130636922
+28037,Soto la Marina,Altamira,145.212534489847
+28007,Camargo,Altamira,422.448856512357
+28005,Burgos,Altamira,289.257577087883
+28032,Reynosa,Altamira,372.284282826577
+28033,R�o Bravo,Altamira,361.677715419003
+28029,Ocampo,Altamira,157.455220025619
+28030,Padilla,Altamira,198.614711637333
+28034,San Carlos,Altamira,248.815649436085
+28035,San Fernando,Altamira,266.868038045195
+28022,Matamoros,Altamira,347.989101041204
+28036,San Nicol�s,Altamira,255.811371280107
+28028,Nuevo Morelos,Altamira,139.353873776467
+28021,El Mante,Altamira,101.600988802607
+28011,G�mez Far�as,Altamira,148.246992602938
+28012,Gonz�lez,Altamira,79.8071479011149
+28027,Nuevo Laredo,Altamira,582.848460855019
+28013,G��mez,Altamira,200.353049592432
+28004,Antiguo Morelos,Altamira,126.813430787702
+28006,Bustamante,Altamira,227.570913398914
+28016,Hidalgo,Altamira,245.869613915234
+28019,Llera,Altamira,135.31708585299
+28017,Jaumave,Altamira,194.436599375634
+28020,Mainero,Altamira,291.503659242793
+28008,Casas,Altamira,140.864362037977
+28043,Xicot�ncatl,Altamira,125.242756374048
+28042,Villagr�n,Altamira,276.955290379934
+28014,Guerrero,Altamira,516.750499316681
+28009,Ciudad Madero,Tampico,8.00153620906908
+28026,Miquihuana,Altamira,233.865111847076
+28001,Abasolo,Altamira,187.739541881576
+28002,Aldama,Altamira,60.5184418315427
+28018,Jim�nez,Altamira,208.587680175639
+29019,Tepetitla de Lardiz�bal,Tuxpan,211.149638375862
+29045,Benito Ju�rez,Tuxpan,183.361591450508
+29047,L�zaro C�rdenas,Tuxpan,168.550057413513
+29033,Tlaxcala,Tuxpan,201.601221384761
+29059,Santa Cruz Quilehtla,Tuxpan,210.080706054896
+29004,Atltzayanca,Tuxpan,175.180219848827
+29054,San Lorenzo Axocomanitla,Tuxpan,211.914254976324
+29042,Xicohtzinco,Tuxpan,215.744782573262
+29044,Zacatelco,Tuxpan,214.232810157737
+29053,San Juan Huactzinco,Tuxpan,209.845001023803
+29008,Cuapiaxtla,Veracruz,172.095401501064
+29029,Tepeyanco,Tuxpan,207.467648263049
+29046,Emiliano Zapata,Tuxpan,162.997643951413
+29025,San Pablo del Monte,Veracruz,211.174829937093
+29058,Santa Catarina Ayometla,Tuxpan,212.385066618827
+29014,Hueyotlipan,Tuxpan,189.433329421786
+29028,Teolocholco,Tuxpan,205.353715134067
+29040,Xaltocan,Tuxpan,189.759868741734
+29060,Santa Isabel Xiloxoxtla,Tuxpan,204.97909509696
+29015,Ixtacuixtla de Mariano Matamoros,Tuxpan,204.212134691877
+29057,Santa Apolonia Teacalco,Tuxpan,211.457147246744
+29056,Santa Ana Nopalucan,Tuxpan,207.385790077544
+29051,San Jer�nimo Zacualpan,Tuxpan,208.956385474657
+29041,Papalotla de Xicoht�ncatl,Tuxpan,213.686292569721
+29038,Tzompantepec,Tuxpan,187.916340559198
+29023,Nat�vitas,Tuxpan,213.582384943158
+29020,Sanct�rum de L�zaro C�rdenas,Tuxpan,191.596165948346
+29017,Mazatecochco de Jos� Mar�a Morelos,Tuxpan,210.425270671713
+29022,Acuamanala de Miguel Hidalgo,Tuxpan,208.102378109976
+29001,Amaxac de Guerrero,Tuxpan,193.896088867126
+29006,Calpulalpan,Tuxpan,197.704982431917
+29016,Ixtenco,Veracruz,187.062095745677
+29049,San Dami�n Tex�loc,Tuxpan,206.771189586867
+29043,Yauhquemehcan,Tuxpan,189.707287855687
+29013,Huamantla,Tuxpan,187.608677561358
+29002,Apetatitl�n de Antonio Carvajal,Tuxpan,195.495629294673
+29005,Apizaco,Tuxpan,185.292329678333
+29018,Contla de Juan Cuamatzi,Tuxpan,196.069959161775
+29003,Atlangatepec,Tuxpan,175.760320701991
+29011,Mu�oz de Domingo Arenas,Tuxpan,182.036921740483
+29009,Cuaxomulco,Tuxpan,191.377846179515
+29010,Chiautempan,Tuxpan,198.936581346122
+29007,El Carmen Tequexquitla,Veracruz,162.68707966224
+29021,Nanacamilpa de Mariano Arista,Tuxpan,200.789487472417
+29012,Espa�ita,Tuxpan,198.803340615571
+29031,Tetla de la Solidaridad,Tuxpan,177.197226695919
+29032,Tetlatlahuca,Tuxpan,211.440819034177
+29034,Tlaxco,Tuxpan,168.134443606058
+29035,Tocatl�n,Tuxpan,184.440868994072
+29030,Terrenate,Tuxpan,171.638841607957
+29026,Santa Cruz Tlaxcala,Tuxpan,192.595316592061
+29050,San Francisco Tetlanohcan,Tuxpan,200.509099787155
+29052,San Jos� Teacalco,Tuxpan,192.299749962627
+29027,Tenancingo,Tuxpan,215.824007689723
+29055,San Lucas Tecopilco,Tuxpan,184.589103053771
+29024,Panotla,Tuxpan,199.589344858252
+29037,Ziltlalt�pec de Trinidad S�nchez Santos,Veracruz,188.601623277295
+29048,La Magdalena Tlaltelulco,Tuxpan,202.752715007723
+29039,Xaloztoc,Tuxpan,182.093685240426
+29036,Totolac,Tuxpan,199.480216574195
+30162,Tenampa,Veracruz,74.7073099520247
+30169,Jos� Azueta,Minatitlan,120.829663472198
+30185,Tlilapan,Veracruz,109.066125021544
+30187,Tonay�n,Veracruz,101.021684423393
+30188,Totutla,Veracruz,80.3639166568381
+30189,Tuxpan,Tuxpan,2.08536330838129
+30190,Tuxtilla,Veracruz,115.167952870266
+30078,Ixcatepec,Tuxpan,72.0011616267268
+30191,Ursulo Galv�n,Veracruz,37.4920943447435
+30079,Ixhuac�n de los Reyes,Veracruz,102.447120652094
+30192,Vega de Alatorre,Veracruz,100.778196146832
+30194,Villa Aldama,Veracruz,122.966998247742
+30031,Carrillo Puerto,Veracruz,63.4946129070431
+30195,Xoxocotla,Veracruz,125.388820090381
+30199,Zaragoza,Minatitlan,8.09884326032308
+30206,Nanchital de L�zaro C�rdenas del R�o,Nanchital,2.71351545049047
+30210,Uxpanapa,Minatitlan,72.4561208997242
+30211,San Rafael,Tuxpan,95.5762772398072
+30212,Santiago Sochiapan,Minatitlan,118.665626333186
+30103,Mecatl�n,Tuxpan,86.2657420884484
+30141,San Andr�s Tuxtla,Coatzacoalcos,92.1159412910622
+30140,San Andr�s Tenejapan,Veracruz,111.597354139019
+30138,R�o Blanco,Veracruz,114.127784130352
+30136,Rafael Lucio,Veracruz,99.7791612820892
+30131,Poza Rica de Hidalgo,Tuxpan,46.6670832079683
+30116,Oluta,Minatitlan,32.672885451634
+30109,Misantla,Veracruz,115.549609010906
+30107,Las Minas,Veracruz,120.438076258856
+30203,Zozocolco de Hidalgo,Tuxpan,91.8485213398565
+30205,El Higo,Tampico,77.0173874452078
+30071,Huatusco,Veracruz,85.111238501934
+30069,Guti�rrez Zamora,Tuxpan,63.4375401395484
+30098,Magdalena,Veracruz,107.401410985685
+30075,Ignacio de la Llave,Veracruz,61.8176679669458
+30074,Huiloapan de Cuauht�moc,Veracruz,113.466039282727
+30073,Hueyapan de Ocampo,Minatitlan,68.8682935289523
+30072,Huayacocotla,Tuxpan,121.063956749057
+30149,Soteapan,Minatitlan,50.1985472915657
+30150,Tamal�n,Tuxpan,67.2770502151597
+30148,Soledad de Doblado,Veracruz,37.5785369488497
+30147,Soledad Atzompa,Veracruz,123.59942469116
+30146,Sochiapa,Veracruz,83.0330318721214
+30145,Soconusco,Minatitlan,28.938887900298
+30004,Actopan,Veracruz,56.5063066107557
+30070,Hidalgotitl�n,Minatitlan,37.7919966647184
+30068,Fort�n,Veracruz,96.0170216822593
+30067,Filomeno Mata,Tuxpan,88.1485420130813
+30066,Espinal,Tuxpan,75.307530086214
+30065,Emiliano Zapata,Veracruz,68.2316859408423
+30064,Chumatl�n,Tuxpan,82.7883871382915
+30173,Tezonapa,Veracruz,96.4491419834545
+30209,Tatahuicapan de Ju�rez,Coatzacoalcos,45.9833180539775
+30032,Catemaco,Coatzacoalcos,71.6978430731568
+30040,Coatzintla,Tuxpan,59.5981094879551
+30039,Coatzacoalcos,Coatzacoalcos,2.80903635749875
+30038,Coatepec,Veracruz,88.1404546530553
+30037,Coahuitl�n,Tuxpan,81.8443064464301
+30036,Coacoatzintla,Veracruz,100.647691315164
+30035,Citlalt�petl,Tuxpan,66.844173345332
+30034,Cerro Azul,Tuxpan,46.5082916335404
+30033,Cazones de Herrera,Tuxpan,28.6741400451287
+30030,Camerino Z. Mendoza,Veracruz,117.553761733516
+30029,Calcahualco,Veracruz,110.340354820459
+30028,Boca del R�o,Veracruz,9.23014464628519
+30027,Benito Ju�rez,Tuxpan,82.2993100846225
+30026,Banderilla,Veracruz,95.2126935096041
+30025,Ayahualulco,Veracruz,112.581663094767
+30024,Tlaltetela,Veracruz,73.3571391367555
+30023,Atzalan,Tuxpan,119.099147824749
+30022,Atzacan,Veracruz,103.361947588029
+30168,Tequila,Veracruz,108.781028306746
+30166,Tepetl�n,Veracruz,84.8979104330449
+30165,Tepatlaxco,Veracruz,77.6609365420203
+30164,Teocelo,Veracruz,87.1046583850453
+30126,Paso de Ovejas,Veracruz,33.6989534313898
+30050,Coxquihui,Tuxpan,82.909137392806
+30046,Cosautl�n de Carvajal,Veracruz,88.8523628421874
+30021,Atoyac,Veracruz,76.022407880718
+30128,Perote,Veracruz,125.725117123588
+30020,Atlahuilco,Veracruz,117.73756728802
+30101,Mariano Escobedo,Veracruz,114.448682559964
+30018,Aquila,Veracruz,133.398859042759
+30009,Alto Lucero de Guti�rrez Barrios,Veracruz,74.2724207636713
+30112,Naolinco,Veracruz,88.4532794329359
+30008,Alpatl�huac,Veracruz,106.050871825357
+30007,Camar�n de Tejeda,Veracruz,50.3987858938658
+30006,Acultzingo,Veracruz,131.764401717457
+30111,Moloac�n,Nanchital,16.6929062249795
+30110,Mixtla de Altamirano,Veracruz,111.493686466571
+30005,Acula,Veracruz,79.4794962101044
+30051,Coyutla,Tuxpan,73.1529843579581
+30045,Cosamaloapan de Carpio,Veracruz,100.831702475198
+30013,Naranjos Amatl�n,Tuxpan,49.9573974129155
+30014,Amatl�n de los Reyes,Veracruz,86.7994735586535
+30002,Acatl�n,Veracruz,92.0429569084939
+30001,Acajete,Veracruz,103.859640992955
+30003,Acayucan,Minatitlan,49.9351303521806
+30120,Oteapan,Minatitlan,13.7143150227977
+30127,La Perla,Veracruz,113.84622241909
+30048,Cosoleacaque,Minatitlan,12.962101125904
+30059,Chinameca,Minatitlan,21.651114054138
+30100,Manlio Fabio Altamirano,Veracruz,24.1048922615556
+30087,Xalapa,Veracruz,87.97799633312
+30097,Lerdo de Tejada,Veracruz,89.7790120718484
+30010,Altotonga,Veracruz,122.31096345065
+30108,Minatitl�n,Minatitlan,29.3826704792861
+30011,Alvarado,Veracruz,53.3841120405681
+30012,Amatitl�n,Veracruz,96.9295733454317
+30015,Angel R. Cabada,Veracruz,102.349415471121
+30016,La Antigua,Veracruz,22.1238073443992
+30017,Apazapan,Veracruz,58.4576758046867
+30117,Omealca,Veracruz,80.7416900401483
+30113,Naranjal,Veracruz,97.6392935670012
+30114,Nautla,Tuxpan,112.758525914715
+30115,Nogales,Veracruz,119.615774179807
+30163,Tenochtitl�n,Veracruz,108.549681881123
+30019,Astacinga,Veracruz,123.986438888625
+30042,Colipa,Veracruz,100.964366069225
+30043,Comapa,Veracruz,58.4720084460251
+30044,C�rdoba,Veracruz,89.7690116508526
+30047,Coscomatepec,Veracruz,101.899757125194
+30049,Cotaxtla,Veracruz,44.6661719254743
+30052,Cuichapa,Veracruz,86.7952434524646
+30099,Maltrata,Veracruz,125.819205298298
+30105,Medell�n de Bravo,Veracruz,23.6324928250809
+30184,Tlaquilpa,Veracruz,121.448100521292
+30175,Tihuatl�n,Tuxpan,34.8150704275654
+30178,Tlacotalpan,Veracruz,91.2860904786467
+30180,Tlachichilco,Tuxpan,89.9506332795147
+30137,Los Reyes,Veracruz,112.160284039636
+30196,Yanga,Veracruz,81.4293895799003
+30197,Yecuatla,Veracruz,98.2931837225394
+30198,Zacualpan,Tuxpan,110.467044521208
+30139,Saltabarranca,Veracruz,95.6320814963491
+30186,Tomatl�n,Veracruz,92.9754701953502
+30200,Zentla,Veracruz,64.86326045485
+30202,Zontecomatl�n de L�pez y Fuentes,Tuxpan,96.9809044844532
+30204,Agua Dulce,Nanchital,27.1657319549622
+30207,Tres Valles,Veracruz,99.3858013969273
+30208,Carlos A. Carrillo,Veracruz,106.087051989332
+30201,Zongolica,Veracruz,103.33739446829
+30181,Tlalixcoyan,Veracruz,49.4079413050471
+30182,Tlalnelhuayocan,Veracruz,96.9244197912438
+30183,Tlapacoyan,Tuxpan,105.231209789149
+30076,Ilamatl�n,Tuxpan,108.443167858969
+30077,Isla,Minatitlan,105.219644617241
+30080,Ixhuatl�n del Caf�,Veracruz,85.8179620385334
+30081,Ixhuatlancillo,Veracruz,114.052100855614
+30082,Ixhuatl�n del Sureste,Nanchital,9.20835312939707
+30083,Ixhuatl�n de Madero,Tuxpan,68.2805034727093
+30084,Ixmatlahuacan,Veracruz,84.4666935727987
+30085,Ixtaczoquitl�n,Veracruz,101.918374769443
+30086,Jalacingo,Tuxpan,131.713777663202
+30088,Jalcomulco,Veracruz,67.2311103347468
+30089,J�ltipan,Minatitlan,14.3397111599057
+30090,Jamapa,Veracruz,25.5127267904577
+30091,Jes�s Carranza,Minatitlan,63.2553884125488
+30092,Xico,Veracruz,100.999999084673
+30041,Coetzala,Veracruz,95.3788519792782
+30053,Cuitl�huac,Veracruz,72.5883672752535
+30054,Chacaltianguis,Veracruz,114.497583027441
+30055,Chalma,Tuxpan,101.127961346533
+30056,Chiconamel,Tuxpan,115.866766349258
+30057,Chiconquiaco,Veracruz,91.0985243812804
+30058,Chicontepec,Tuxpan,66.8762247071633
+30060,Chinampa de Gorostiza,Tuxpan,54.8625347396012
+30061,Las Choapas,Nanchital,76.3573237600676
+30062,Chocam�n,Veracruz,97.8784367633323
+30063,Chontla,Tuxpan,77.0626048155256
+30093,Jilotepec,Veracruz,94.0106287109378
+30094,Juan Rodr�guez Clara,Minatitlan,83.3888347116418
+30095,Juchique de Ferrer,Veracruz,88.1455278953755
+30096,Landero y Coss,Veracruz,96.6906346295215
+30104,Mecayapan,Coatzacoalcos,44.9558332544348
+30118,Orizaba,Veracruz,109.135192395855
+30119,Otatitl�n,Veracruz,114.7668458639
+30121,Ozuluama de Mascare�as,Tampico,54.896985889636
+30123,P�nuco,Tampico,41.7810939975555
+30124,Papantla,Tuxpan,60.8634681061154
+30125,Paso del Macho,Veracruz,62.5998922620902
+30129,Plat�n S�nchez,Tuxpan,108.309171904664
+30130,Playa Vicente,Minatitlan,113.511204438068
+30122,Pajapan,Coatzacoalcos,28.2031411538911
+30132,Las Vigas de Ram�rez,Veracruz,111.276275880403
+30133,Pueblo Viejo,Tampico,8.83708709925384
+30134,Puente Nacional,Veracruz,46.8256515357359
+30135,Rafael Delgado,Veracruz,110.441024793302
+30106,Miahuatl�n,Veracruz,97.6481804609427
+30102,Mart�nez de la Torre,Tuxpan,97.4464482800073
+30170,Texcatepec,Tuxpan,101.263263956717
+30171,Texhuac�n,Veracruz,114.455777512291
+30172,Texistepec,Minatitlan,25.9602811058279
+30174,Tierra Blanca,Veracruz,73.7498306692041
+30176,Tlacojalpan,Veracruz,112.859566001025
+30179,Tlacotepec de Mej�a,Veracruz,68.1707617707168
+30177,Tlacolulan,Veracruz,107.044782844944
+30193,Veracruz,Veracruz,9.36754346988316
+30143,Santiago Tuxtla,Minatitlan,102.563092702768
+30144,Sayula de Alem�n,Minatitlan,43.05879169002
+30142,San Juan Evangelista,Minatitlan,63.1129305191812
+30151,Tamiahua,Tuxpan,42.592774498121
+30152,Tampico Alto,Tampico,32.3885430932802
+30153,Tancoco,Tuxpan,52.4475752417982
+30154,Tantima,Tuxpan,64.461056228304
+30155,Tantoyuca,Tuxpan,93.687062721068
+30156,Tatatila,Veracruz,114.783684013728
+30157,Castillo de Teayo,Tuxpan,36.9776696414835
+30158,Tecolutla,Tuxpan,73.6924545099095
+30159,Tehuipango,Veracruz,121.992501184222
+30160,�lamo Temapache,Tuxpan,32.3469461028512
+30161,Tempoal,Tampico,89.3171533920519
+30167,Tepetzintla,Tuxpan,52.9154900905175
+31009,Cansahcab,Progreso,62.9709231551492
+31007,Cacalch�n,Progreso,54.6615647947084
+31019,Chemax,Punta Venado,75.1515449966635
+31101,Um�n,Progreso,48.7055635817918
+31106,Yoba�n,Progreso,56.6904474141774
+31105,Yaxkukul,Progreso,34.089977163223
+31103,Xocchel,Progreso,77.3693574454362
+31097,Tunk�s,Progreso,105.211429001324
+31095,Tixp�hual,Progreso,41.171777608711
+31081,Tekom,Punta Venado,131.92463437774
+31090,Timucuy,Progreso,58.866268962845
+31088,Teya,Progreso,66.8642918542054
+31087,Tetiz,Progreso,54.4560226892606
+31066,Santa Elena,Campeche,97.8044461898432
+31086,Tepak�n,Progreso,72.9782905153117
+31083,Telchac Puerto,Progreso,40.5207121817675
+31082,Telchac Pueblo,Progreso,43.2747546970253
+31080,Tekit,Progreso,88.8848364902286
+31102,Valladolid,Punta Venado,101.945703283381
+31071,Sudzal,Progreso,96.6303282058653
+31069,Sotuta,Progreso,102.866401419008
+31078,Tekant�,Progreso,66.2023261580086
+31037,Huh�,Progreso,85.6028603905191
+31027,Dzidzant�n,Progreso,66.58556732377
+31058,Peto,Progreso,159.563207996451
+31055,Opich�n,Progreso,83.1868495942846
+31036,Hom�n,Progreso,79.4071793875001
+31032,Espita,Punta Venado,136.981165226963
+31077,Tekal de Venegas,Progreso,89.7919007235337
+31074,Tahmek,Progreso,58.4747223572787
+31026,Dzemul,Progreso,33.7821599065203
+31025,Dzan,Progreso,100.258481051977
+31001,Abal�,Progreso,69.5659595891791
+31050,M�rida,Progreso,33.6554998078643
+31023,Chochol�,Progreso,64.1200592106923
+31035,Hoct�n,Progreso,69.3857510212092
+31034,Hocab�,Progreso,68.4915106272583
+31016,Chacsink�n,Progreso,138.250578962667
+31015,Cuzam�,Progreso,70.8410022890961
+31013,Conkal,Progreso,27.3576727566364
+31049,Mayap�n,Progreso,100.967794073471
+31065,San Felipe,Progreso,142.132036822871
+31064,Sanahcat,Progreso,74.5415158376119
+31073,Tahdzi�,Progreso,139.429105729987
+31072,Suma,Progreso,57.0761553621422
+31093,Tixkokob,Progreso,45.2642619052517
+31061,R�o Lagartos,Puerto Morelos,146.674868211218
+31014,Cuncunul,Punta Venado,126.792438160396
+31089,Ticul,Progreso,102.772157244189
+31070,Sucil�,Progreso,134.650082130286
+31068,Sinanch�,Progreso,48.589850596007
+31012,Cenotillo,Progreso,116.198067794886
+31010,Cantamayec,Progreso,114.680955717121
+31002,Acanceh,Progreso,55.6799189924136
+31063,Samahil,Progreso,55.5184758843932
+31060,Quintana Roo,Progreso,117.71606936054
+31054,Muxupip,Progreso,43.9252439126252
+31053,Muna,Progreso,92.2018820007972
+31076,Tecoh,Progreso,72.1886883201411
+31098,Tzucacab,Campeche,157.712808256839
+31042,Kantunil,Progreso,91.6654593881306
+31052,Motul,Progreso,43.2100423107302
+31006,Buctzotz,Progreso,105.781148798197
+31056,Oxkutzcab,Campeche,112.436792675644
+31057,Panab�,Progreso,141.091806357659
+31028,Dzilam de Bravo,Progreso,104.845838754665
+31062,Sacalum,Progreso,83.6904831821
+31051,Mococh�,Progreso,27.673317359962
+31040,Izamal,Progreso,81.5274286768067
+31085,Temoz�n,Punta Venado,103.716982487787
+31104,Yaxcab�,Progreso,128.882645815752
+31091,Tinum,Progreso,135.274298305036
+31048,Maxcan�,Progreso,84.3738437963011
+31096,Tizim�n,Punta Venado,106.623533048672
+31099,Uayma,Punta Venado,130.218101111653
+31005,Bokob�,Progreso,59.8496901583869
+31047,Man�,Progreso,104.282816550794
+31046,Mama,Progreso,91.3266834584161
+31045,Kopom�,Progreso,75.0494757592487
+31044,Kinchil,Progreso,62.2697946884969
+31100,Uc�,Progreso,27.0866189926518
+31043,Kaua,Punta Venado,136.018560052744
+31020,Chicxulub Pueblo,Progreso,20.6541347233293
+31067,Sey�,Progreso,57.8252400783507
+31075,Teabo,Progreso,110.495661552069
+31004,Baca,Progreso,32.2766065672975
+31003,Akil,Progreso,117.82663806828
+31022,Chikindzonot,Punta Venado,148.982468197855
+31033,Halach�,Campeche,86.5130889567101
+31079,Tekax,Campeche,131.128018868346
+31059,Progreso,Puerto Progreso,33.9899912755802
+31094,Tixm�huac,Progreso,129.665773556458
+31084,Temax,Progreso,83.3391933378744
+31029,Dzilam Gonz�lez,Progreso,96.7682745587861
+31041,Kanas�n,Progreso,42.4302851642865
+31038,Hunucm�,Progreso,40.3111568040536
+31030,Dzit�s,Progreso,127.7702755326
+31021,Chichimil�,Punta Venado,110.276642093649
+31039,Ixil,Progreso,20.6765416638599
+31092,Tixcacalcupul,Punta Venado,125.635613904345
+31018,Chapab,Progreso,88.8975731318734
+31017,Chankom,Progreso,143.612988810556
+31024,Chumayel,Progreso,98.4487437865699
+31031,Dzoncauich,Progreso,88.6503818603382
+31011,Celest�n,Progreso,78.9124983175525
+31008,Calotmul,Punta Venado,114.46495510117
+32027,Melchor Ocampo,Mazatlan,487.721898005771
+32019,Jalpa,Puerto Vallarta,260.692462930464
+32003,Atolinga,Puerto Vallarta,229.098886115702
+32058,Santa Mar�a de la Paz,Puerto Vallarta,223.569955414889
+32036,Ojocaliente,Puerto Vallarta,382.696722472983
+32035,Noria de �ngeles,Puerto Vallarta,399.241954506525
+32037,P�nuco,Puerto Vallarta,390.388120899103
+32040,Sain Alto,Mazatlan,327.238739781623
+32033,Moyahua de Estrada,Puerto Vallarta,228.006283688573
+32020,Jerez,Puerto Vallarta,331.569647585993
+32010,Fresnillo,Mazatlan,350.137025523593
+32034,Nochistl�n de Mej�a,Puerto Vallarta,265.47071974063
+32005,Calera,Puerto Vallarta,367.473241312984
+32045,Tepechitl�n,Puerto Vallarta,227.637709669781
+32038,Pinos,Tampico,377.56100580813
+32051,Villa de Cos,Mazatlan,435.709504796837
+32050,Vetagrande,Puerto Vallarta,379.450466445626
+32049,Valpara�so,Mazatlan,277.038577341759
+32048,Tlaltenango de S�nchez Rom�n,Puerto Vallarta,248.127163545509
+32046,Tepetongo,Puerto Vallarta,299.365791030036
+32025,Luis Moya,Puerto Vallarta,373.838875749306
+32044,Tabasco,Puerto Vallarta,282.713064884383
+32043,Susticac�n,Puerto Vallarta,309.519054654628
+32054,Villa Hidalgo,Tampico,396.993213781267
+32042,Sombrerete,Mazatlan,290.462491062718
+32041,El Salvador,Altamira,380.533013874242
+32016,General P�nfilo Natera,Puerto Vallarta,398.475244689584
+32014,General Francisco R. Murgu�a,Mazatlan,382.122893812715
+32013,General Enrique Estrada,Puerto Vallarta,369.087655287437
+32009,Chalchihuites,Mazatlan,257.491402962482
+32017,Guadalupe,Puerto Vallarta,380.638048883387
+32057,Trancoso,Puerto Vallarta,386.74243125264
+32030,Momax,Puerto Vallarta,255.568968005674
+32032,Morelos,Puerto Vallarta,365.070285182797
+32056,Zacatecas,Puerto Vallarta,356.1107836662
+32018,Huanusco,Puerto Vallarta,274.480380689227
+32022,Juan Aldama,Mazatlan,339.75535902016
+32002,Apulco,Puerto Vallarta,283.69768894956
+32001,Apozol,Puerto Vallarta,246.828949548319
+32015,El Plateado de Joaqu�n Amaro,Puerto Vallarta,276.245859289831
+32028,Mezquital del Oro,Puerto Vallarta,211.019733504576
+32026,Mazapil,Altamira,464.732242172829
+32052,Villa Garc�a,Puerto Vallarta,387.962145156972
+32024,Loreto,Puerto Vallarta,389.432211827531
+32004,Benito Ju�rez,Puerto Vallarta,200.332887663746
+32029,Miguel Auza,Mazatlan,315.532653215268
+32053,Villa Gonz�lez Ortega,Puerto Vallarta,404.477227964865
+32023,Juchipila,Puerto Vallarta,238.125686040872
+32039,R�o Grande,Mazatlan,351.728870243388
+32055,Villanueva,Puerto Vallarta,311.956562421272
+32031,Monte Escobedo,Puerto Vallarta,269.939353619834
+32021,Jim�nez del Teul,Mazatlan,252.203681313208
+32008,Cuauht�moc,Puerto Vallarta,360.462686036726
+32007,Concepci�n del Oro,Altamira,409.393164553075
+32047,Te�l de Gonz�lez Ortega,Puerto Vallarta,205.88709574869
+32012,Genaro Codina,Puerto Vallarta,348.017702063368
+32006,Ca�itas de Felipe Pescador,Mazatlan,378.907418435815
+32011,Trinidad Garc�a de la Cadena,Puerto Vallarta,195.112171564606
